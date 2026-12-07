@@ -1,0 +1,205 @@
+paper_line	token	source	source_line	note
+2	2020	scouting/PREREG_B6_D1_GENERIC_BW_20261206.md	46	event window 2020-01-01 to 2025-06-30
+2	2025	scouting/PREREG_B6_D1_GENERIC_BW_20261206.md	46	event window 2020-01-01 to 2025-06-30
+4	7	paper/PAPER.md	4	draft date or run date (America/New_York); not a study result
+4	2026	paper/PAPER.md	4	draft date or run date (America/New_York); not a study result
+6	29	scouting/CR_D1P_20261207.md	33	revised Critic safe sentence, used verbatim in the abstract
+6	2020	scouting/CR_D1P_20261207.md	33	revised Critic safe sentence, used verbatim in the abstract
+6	2025	scouting/CR_D1P_20261207.md	33	revised Critic safe sentence, used verbatim in the abstract
+6	43	scouting/CR_D1P_20261207.md	33	revised Critic safe sentence, used verbatim in the abstract
+6	246	scouting/CR_D1P_20261207.md	33	revised Critic safe sentence, used verbatim in the abstract
+6	17%	scouting/CR_D1P_20261207.md	33	revised Critic safe sentence, used verbatim in the abstract
+6	95%	scouting/CR_D1P_20261207.md	33	revised Critic safe sentence, used verbatim in the abstract
+6	12%	scouting/CR_D1P_20261207.md	33	revised Critic safe sentence, used verbatim in the abstract
+6	9%	scouting/CR_D1P_20261207.md	33	revised Critic safe sentence, used verbatim in the abstract
+6	180	scouting/CR_D1P_20261207.md	33	revised Critic safe sentence, used verbatim in the abstract
+6	24	scouting/CR_D1F1_ADDENDUM_20261207.md	8	top three = 24/43
+6	13	scouting/CR_D1F1_ADDENDUM_20261207.md	6	wording-only 13 of 43
+6	43	scouting/CR_D1P_20261207.md	33	revised Critic safe sentence, used verbatim in the abstract
+6	38	scouting/CR_D1P_20261207.md	33	revised Critic safe sentence, used verbatim in the abstract
+6	46	scouting/CR_D1P_20261207.md	33	revised Critic safe sentence, used verbatim in the abstract
+6	0.67	scouting/CR_D1P_20261207.md	33	revised Critic safe sentence, used verbatim in the abstract
+6	5%	scouting/CR_D1P_20261207.md	33	revised Critic safe sentence, used verbatim in the abstract
+8	29	d1_generic_bw/RESULT_d1b.md	26	F7: 29 changes (25 with any form-matched generic pair)
+8	25	d1_generic_bw/RESULT_d1b.md	9	F7: 29 changes (25 with any form-matched generic pair)
+11	4.0	paper/PAPER.md	11	paper licence CC BY 4.0
+11	2026	paper/PAPER.md	11	copyright year
+17	2013	78 Fed. Reg. 67985	0	proposed 13 Nov 2013; checked Federal Register page 7 Dec 2026
+17	0	78 Fed. Reg. 67985	0	CBE-0 name in the 2013 proposed rule
+17	0	78 Fed. Reg. 67985	0	CBE-0 name in the 2013 proposed rule
+17	30	78 Fed. Reg. 67985	0	proposed clock: submit a CBE-0 supplement within 30 days of FDA posting the approval letter (never finalized)
+17	2018	83 Fed. Reg. 64299	0	withdrawn 14 Dec 2018; checked Federal Register page 7 Dec 2026
+17	21	eCFR Title 21	0	Title 21 heading; checked 7 Dec 2026
+17	314.94	eCFR 21 CFR 314.94	0	(a)(8); checked 7 Dec 2026
+17	8	eCFR 21 CFR 314.94	0	paragraph (a)(8)
+17	21	eCFR Title 21	0	Title 21 heading; checked 7 Dec 2026
+17	314.150	eCFR 21 CFR 314.150	0	(b)(10); checked 7 Dec 2026
+17	10	eCFR 21 CFR 314.150	0	paragraph (b)(10)
+19	180	scouting/PREREG_B6_D1_GENERIC_BW_20261206.md	46	registered lag of at least 180 days
+19	5%	scouting/PREREG_B6_D1_GENERIC_BW_20261206.md	95	registered 5% Wilson LB gate
+23	68%	PubMed 23042584 abstract	0	Duke et al. 2013; opened 7 Dec 2026
+23	77.9%	PubMed 23042584 abstract	0	Duke et al. 2013; opened 7 Dec 2026
+25	26	FDA letter to Rep. J. R. Pitts, 26 Feb 2014	0	letter dated 26 February 2014
+25	2014	FDA letter to Rep. J. R. Pitts, 26 Feb 2014	0	letter dated 26 February 2014
+25	61	FDA letter to Rep. J. R. Pitts, 26 Feb 2014	0	cited prior-work figure: 61 approved brand boxed-warning CBE-0 supplements, 2009-2010
+25	0	78 Fed. Reg. 67985	0	CBE-0 name in the 2013 proposed rule
+25	2009	FDA letter to Rep. J. R. Pitts, 26 Feb 2014	0	cited prior-work window 2009-2010
+25	2010	FDA letter to Rep. J. R. Pitts, 26 Feb 2014	0	cited prior-work window 2009-2010
+25	30	FDA letter to Rep. J. R. Pitts, 26 Feb 2014	0	cited prior-work figure: 30 of 61 ANDA supplements submitted >100 days; third-party re-host
+25	61	FDA letter to Rep. J. R. Pitts, 26 Feb 2014	0	cited prior-work figure: 30 of 61 ANDA supplements submitted >100 days; third-party re-host
+25	100	FDA letter to Rep. J. R. Pitts, 26 Feb 2014	0	cited prior-work figure: submitted over 100 days after NDA change
+25	30	FDA letter to Rep. J. R. Pitts, 26 Feb 2014	0	cited prior-work figure: only seven of 61 submitted within 30 days
+25	2009	FDA letter to Rep. J. R. Pitts, 26 Feb 2014	0	cited prior-work window 2009-2010
+25	2010	FDA letter to Rep. J. R. Pitts, 26 Feb 2014	0	cited prior-work window 2009-2010
+27	12	scouting/PREREG_B6_D1_GENERIC_BW_20261206.md	26	12-month prior-art window in the PREREG
+33	2020	scouting/PREREG_B6_D1_GENERIC_BW_20261206.md	46	event window
+33	01	scouting/PREREG_B6_D1_GENERIC_BW_20261206.md	46	event window dates
+33	01	scouting/PREREG_B6_D1_GENERIC_BW_20261206.md	46	event window dates
+33	2025	scouting/PREREG_B6_D1_GENERIC_BW_20261206.md	46	event window
+33	06	scouting/PREREG_B6_D1_GENERIC_BW_20261206.md	46	event window dates
+33	30	scouting/PREREG_B6_D1_GENERIC_BW_20261206.md	46	event window end date 2025-06-30
+33	180	scouting/PREREG_B6_D1_GENERIC_BW_20261206.md	46	registered lag of at least 180 days
+33	7	paper/PAPER.md	4	draft date or run date (America/New_York); not a study result
+33	2026	paper/PAPER.md	4	draft date or run date (America/New_York); not a study result
+33	20261207	scouting/PREREG_B6_D1_GENERIC_BW_20261206.md	56	draw seed random.Random(20261207)
+33	30	d1_generic_bw/RESULT_d1b.md	30	target 30; 29 allowed because the list ran out
+35	30	d1_generic_bw/AMENDMENTS.md	32	30 prior sampled rulings / seeded 30-pair hand check
+35	7/30	scouting/CR_D1_STAGE2_20261207.md	5	hand-check PPV 7/30
+39	29	d1_generic_bw/RESULT_d1b.md	26	29 events kept
+39	25	d1_generic_bw/RESULT_d1b.md	9	25 events with pairs
+39	732	d1_generic_bw/RESULT_d1b.md	19	289 of 732 ANDA SPLs failed the form match
+39	289	d1_generic_bw/RESULT_d1b.md	19	289 of 732 ANDA SPLs failed the form match
+39	246	d1_generic_bw/RESULT_d1b.md	9	n pairs = 246 (denominator unchanged after F1)
+39	128	d1_generic_bw/RESULT_d1b.md	9	128 labelers
+39	443	d1_generic_bw/RESULT_d1b.md	9	443 form-matched SPLs
+41	200	d1_generic_bw/AMENDMENTS.md	28	A7: first 200 normalised characters
+41	46	d1_generic_bw/blind_f1/F1_AGREEMENT.md	8	46 groups
+47	30	d1_generic_bw/AMENDMENTS.md	32	30 prior sampled rulings / seeded 30-pair hand check
+53	95%	scouting/PREREG_B6_D1_GENERIC_BW_20261206.md	85	Wilson 95% lower bound
+53	0.20	d1_generic_bw/AMENDMENTS.md	34	A7: rho = max(0.20, ICC)
+53	5%	scouting/PREREG_B6_D1_GENERIC_BW_20261206.md	95	registered 5% Wilson LB gate
+53	60	scouting/PREREG_B6_D1_GENERIC_BW_20261206.md	92	n_pairs < 60 -> KILL (infeasible)
+53	5%	scouting/PREREG_B6_D1_GENERIC_BW_20261206.md	95	registered 5% Wilson LB gate
+53	5%	scouting/PREREG_B6_D1_GENERIC_BW_20261206.md	95	registered 5% Wilson LB gate
+57	46	d1_generic_bw/blind_f1/F1_AGREEMENT.md	8	46 groups
+63	1	paper/PAPER.md	63	table number (layout)
+63	95%	scouting/PREREG_B6_D1_GENERIC_BW_20261206.md	85	Wilson 95% lower bound
+67	43/246	scouting/CR_D1F1_20261207.md	24	resolved, carry-over ON
+67	17.5%	scouting/CR_D1F1_20261207.md	24	resolved, carry-over ON
+67	12.3%	scouting/CR_D1F1_20261207.md	24	resolved, carry-over ON
+67	9.4%	scouting/CR_D1F1_20261207.md	24	resolved, carry-over ON
+67	8.1%	scouting/CR_D1F1_20261207.md	24	resolved benzo-collapsed LB 8.1%
+68	42/246	d1_generic_bw/RESULT_d1b.md	12	first-coder A7 primary (also CR_D1F1 first-coder / theirs row)
+68	12.0%	d1_generic_bw/RESULT_d1b.md	12	first-coder A7 primary (also CR_D1F1 first-coder / theirs row)
+68	9.0%	d1_generic_bw/RESULT_d1b.md	12	first-coder A7 primary (also CR_D1F1 first-coder / theirs row)
+68	7.8%	d1_generic_bw/RESULT_d1b.md	12	first-coder A7 primary (also CR_D1F1 first-coder / theirs row)
+69	36/246	scouting/CR_D1F1_20261207.md	26	blind coder only, carry-over ON (also F1_AGREEMENT.md L29)
+69	9.9%	scouting/CR_D1F1_20261207.md	26	blind coder only, carry-over ON (also F1_AGREEMENT.md L29)
+69	6.8%	scouting/CR_D1F1_20261207.md	26	blind coder only, carry-over ON (also F1_AGREEMENT.md L29)
+69	5.8%	scouting/CR_D1F1_20261207.md	26	blind coder only, carry-over ON (also F1_AGREEMENT.md L29)
+71	0.294	scouting/CR_D1F1_20261207.md	24	resolved labeler ICC 0.294
+71	154.2	scouting/CR_D1F1_20261207.md	24	resolved labeler n_eff 154.2
+71	49.4	scouting/CR_D1F1_20261207.md	24	resolved event n_eff 49.4
+71	13.4%	scouting/CR_D1F1_ADDENDUM_20261207.md	5	resolved G+U labeler LB 13.4% (not 13.5%)
+71	10.4%	scouting/CR_D1F1_20261207.md	24	G+U event LB 10.4% (agrees with first coder / replay)
+71	9.1%	scouting/CR_D1F1_ADDENDUM_20261207.md	5	resolved G+U benzo-collapsed LB 9.1%
+71	0.281	d1_generic_bw/RESULT_d1b.md	11	first-coder labeler ICC 0.281
+71	156.8	d1_generic_bw/RESULT_d1b.md	11	first-coder labeler n_eff 156.8
+73	42/246	d1_generic_bw/RESULT_d1b.md	12	first-coder A7 primary (also CR_D1F1 first-coder / theirs row)
+73	9.9%	scouting/CR_D1F1_20261207.md	26	blind coder only, carry-over ON (also F1_AGREEMENT.md L29)
+73	6.8%	scouting/CR_D1F1_20261207.md	26	blind coder only, carry-over ON (also F1_AGREEMENT.md L29)
+73	5.8%	scouting/CR_D1F1_20261207.md	26	blind coder only, carry-over ON (also F1_AGREEMENT.md L29)
+73	5%	scouting/PREREG_B6_D1_GENERIC_BW_20261206.md	95	registered 5% Wilson LB gate
+73	0.665	d1_generic_bw/blind_f1/F1_AGREEMENT.md	8	group kappa 0.665
+73	38/46	d1_generic_bw/blind_f1/F1_AGREEMENT.md	8	raw agreement 38/46
+73	0.630	d1_generic_bw/blind_f1/F1_AGREEMENT.md	11	SPL-level kappa 0.630
+75	24	scouting/CR_D1F1_ADDENDUM_20261207.md	8	top three = 24/43
+75	43	scouting/CR_D1F1_20261207.md	24	resolved k=43
+75	10	d1_generic_bw/RESULT_d1b.md	18	hydroxyurea 10 G pairs (unchanged after G018)
+75	8	d1_generic_bw/RESULT_d1b.md	18	venlafaxine 8 G pairs (carry-over already applied)
+75	6	d1_generic_bw/RESULT_d1b.md	18	clonazepam 6 G pairs
+75	28	scouting/CR_D1F1_ADDENDUM_20261207.md	8	top four = 28/43 with a tie
+75	43	scouting/CR_D1F1_20261207.md	24	resolved k=43
+75	4	scouting/CR_D1F1_ADDENDUM_20261207.md	8	bupivacaine HCl 4 and methylphenidate 4 tied
+75	4	scouting/CR_D1F1_ADDENDUM_20261207.md	8	bupivacaine HCl 4 and methylphenidate 4 tied
+75	13	d1_generic_bw/RESULT_d1b.md	18	13 of 29 events had any G pair (first coder)
+75	29	d1_generic_bw/RESULT_d1b.md	26	29 events kept
+75	28	d1_generic_bw/RESULT_d1b.md	18	four events accounted for 28/42 first-coder G pairs
+75	42	d1_generic_bw/RESULT_d1b.md	10	first-coder k=42
+75	11	d1_generic_bw/RESULT_d1b.md	33	repackagers 11 of 42 first-coder G pairs
+75	42	d1_generic_bw/RESULT_d1b.md	10	first-coder k=42
+77	20	d1_generic_bw/RESULT_d1b.md	23	R5: 20 G SPLs drawn
+77	20/20	d1_generic_bw/RESULT_d1b.md	23	R5: 20/20 G SPLs still on DailyMed
+81	7/30	scouting/CR_D1_STAGE2_20261207.md	5	hand-check PPV 7/30
+81	20	scouting/CR_D1_STAGE2_20261207.md	34	20 of 30 phrase artifacts (also A6 / HANDCHECK)
+81	30	d1_generic_bw/AMENDMENTS.md	32	30 prior sampled rulings / seeded 30-pair hand check
+81	3	d1_generic_bw/AMENDMENTS.md	15	A6: 20/30 artifact; 3 uncertain is in the hand-check record used by CR-D1
+83	30	d1_generic_bw/AMENDMENTS.md	32	30 prior sampled rulings / seeded 30-pair hand check
+87	35/64	d1_generic_bw/RESULT_d1b.md	26	R4: 64 walked, 29 kept, 35 replaced
+87	29	d1_generic_bw/RESULT_d1b.md	26	29 events kept
+87	35	d1_generic_bw/RESULT_d1b.md	26	R4: 64 walked, 29 kept, 35 replaced
+87	28	d1_generic_bw/RESULT_d1b.md	27	28 no-BW-supplement replacements (lowest DrugNameID)
+87	3	d1_generic_bw/RESULT_d1b.md	28	3 no underline
+87	1	d1_generic_bw/RESULT_d1b.md	28	1 no usable changed BW text or 1 neg-control unavailable
+87	2	d1_generic_bw/RESULT_d1b.md	29	2 positive-control fails
+87	1	d1_generic_bw/RESULT_d1b.md	28	1 no usable changed BW text or 1 neg-control unavailable
+87	28	d1_generic_bw/RESULT_d1b.md	27	28 no-BW-supplement replacements (lowest DrugNameID)
+87	30	d1_generic_bw/RESULT_d1b.md	30	target 30; 29 allowed because the list ran out
+89	2020	scouting/CR_D1F1_20261207.md	11	2020 heading change for bupivacaine
+89	2020	scouting/CR_D1F1_20261207.md	11	2020 heading change for bupivacaine
+89	0.75%	scouting/CR_D1F1_20261207.md	10	pre-2020 bupivacaine 0.75% concentration wording (G018/G019)
+89	4	scouting/CR_D1F1_ADDENDUM_20261207.md	6	heading-only bupivacaine 4 of 43
+89	43	scouting/CR_D1F1_20261207.md	24	resolved k=43
+89	3	scouting/CR_D1F1_ADDENDUM_20261207.md	6	3 heading-only bupivacaine HCl labelers (plus 1 epi); Medical Purchasing Solutions is not wording-only
+89	1	replay of analyze_d1b.py + G018	0	1 heading-only bupivacaine+epinephrine G pair (G021)
+93	246	d1_generic_bw/RESULT_d1b.md	9	n pairs = 246 (denominator unchanged after F1)
+93	12.0%	d1_generic_bw/RESULT_d1b.md	12	first-coder A7 primary (also CR_D1F1 first-coder / theirs row)
+93	9.0%	d1_generic_bw/RESULT_d1b.md	12	first-coder A7 primary (also CR_D1F1 first-coder / theirs row)
+93	7.8%	d1_generic_bw/RESULT_d1b.md	12	first-coder A7 primary (also CR_D1F1 first-coder / theirs row)
+95	4.8%	scouting/CR_D1F1_ADDENDUM_20261207.md	7	unregistered event LB 4.8% after resolution, unchanged
+95	13	scouting/CR_D1F1_ADDENDUM_20261207.md	6	wording-only 13 of 43
+95	43	scouting/CR_D1F1_20261207.md	24	resolved k=43
+95	2	scouting/CR_D1F1_ADDENDUM_20261207.md	6	citalopram 2 wording-only G pairs
+95	4	scouting/CR_D1F1_ADDENDUM_20261207.md	6	heading-only bupivacaine 4 of 43
+95	7	scouting/CR_D1F1_ADDENDUM_20261207.md	6	venlafaxine 7 wording-only G pairs
+95	13	scouting/CR_D1F1_ADDENDUM_20261207.md	6	wording-only 13 of 43
+95	30/246	scouting/CR_D1F1_ADDENDUM_20261207.md	7	unregistered rescoring 30/246 after resolution, unchanged
+95	8.1%	scouting/CR_D1F1_ADDENDUM_20261207.md	7	unregistered labeler LB 8.1% after resolution, unchanged
+95	4.8%	scouting/CR_D1F1_ADDENDUM_20261207.md	7	unregistered event LB 4.8% after resolution, unchanged
+95	5%	scouting/PREREG_B6_D1_GENERIC_BW_20261206.md	95	registered 5% Wilson LB gate
+95	9.4%	scouting/CR_D1F1_20261207.md	24	resolved, carry-over ON
+95	9.0%	d1_generic_bw/RESULT_d1b.md	12	first-coder A7 primary (also CR_D1F1 first-coder / theirs row)
+101	17%	scouting/CR_D1P_20261207.md	33	rounded forms in the revised verbatim safe sentence
+101	12%	scouting/CR_D1P_20261207.md	33	rounded forms in the revised verbatim safe sentence
+101	13	scouting/CR_D1F1_ADDENDUM_20261207.md	6	wording-only 13 of 43
+101	43	scouting/CR_D1F1_20261207.md	24	resolved k=43
+101	2	scouting/CR_D1F1_ADDENDUM_20261207.md	6	citalopram 2 wording-only G pairs
+101	4	scouting/CR_D1F1_ADDENDUM_20261207.md	6	heading-only bupivacaine 4 of 43
+101	7	scouting/CR_D1F1_ADDENDUM_20261207.md	6	venlafaxine 7 wording-only G pairs
+101	13	scouting/CR_D1F1_ADDENDUM_20261207.md	6	wording-only 13 of 43
+101	5%	scouting/PREREG_B6_D1_GENERIC_BW_20261206.md	95	registered 5% Wilson LB gate
+101	4.8%	scouting/CR_D1F1_ADDENDUM_20261207.md	7	unregistered event LB 4.8% after resolution, unchanged
+103	2020	scouting/PREREG_B6_D1_GENERIC_BW_20261206.md	46	event window
+103	2025	scouting/PREREG_B6_D1_GENERIC_BW_20261206.md	46	event window
+103	35	d1_generic_bw/RESULT_d1b.md	26	R4: 64 walked, 29 kept, 35 replaced
+103	64	d1_generic_bw/RESULT_d1b.md	26	R4: 64 walked, 29 kept, 35 replaced
+103	28	d1_generic_bw/RESULT_d1b.md	27	28 no-BW-supplement replacements (lowest DrugNameID)
+103	29	d1_generic_bw/RESULT_d1b.md	26	29 events kept
+107	3.14	tools/offline/REPRO_BUILDS_20261126.md	19	pandoc 3.14
+107	0.17	tools/offline/REPRO_BUILDS_20261126.md	19	tectonic 0.17
+107	1796662800	paper/build.sh	0	SOURCE_DATE_EPOCH = 2026-12-07 17:00:00 UTC
+107	4.0	paper/PAPER.md	107	paper licence CC BY 4.0
+107	2026	paper/PAPER.md	107	copyright year on the reproducibility licence line
+109	8	paper/SOURCE_SHA256.txt	0	sha256 prefixes displayed as 8 hex characters
+109	64	d1_generic_bw/RESULT_d1b.md	26	R4: 64 walked, 29 kept, 35 replaced
+111	8	paper/PAPER.md	111	table header: sha256 (8)
+138	29	d1_generic_bw/RESULT_d1b.md	26	29 events kept
+138	2020	scouting/PREREG_B6_D1_GENERIC_BW_20261206.md	46	event window
+138	2025	scouting/PREREG_B6_D1_GENERIC_BW_20261206.md	46	event window
+138	43	scouting/CR_D1F1_20261207.md	24	resolved k=43
+138	246	d1_generic_bw/RESULT_d1b.md	9	n pairs = 246 (denominator unchanged after F1)
+138	180	scouting/PREREG_B6_D1_GENERIC_BW_20261206.md	46	registered lag of at least 180 days
+138	24	scouting/CR_D1F1_ADDENDUM_20261207.md	8	top three = 24/43
+138	13	scouting/CR_D1F1_ADDENDUM_20261207.md	6	wording-only 13 of 43
+138	43	scouting/CR_D1F1_20261207.md	24	resolved k=43
+138	5	replay of analyze_d1b.py + G018	0	heading-only bupivacaine G pairs = 5 (G018-G021, carry-over ON)

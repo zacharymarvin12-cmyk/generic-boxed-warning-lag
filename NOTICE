@@ -1,0 +1,37 @@
+NOTICE — third-party data and attributions
+
+Package code is MIT and the paper text/figures are CC BY 4.0, both
+Copyright © 2026 Zachary Marvin (see LICENSE and LICENSE-paper).
+
+The MIT licence in LICENSE covers this package's own code (analysis
+scripts, tests, and reproduction runners). The CC BY 4.0 licence in
+LICENSE-paper covers the paper text and figures. Neither licence
+covers third-party style files or upstream data. Those keep their
+upstream terms, recorded here.
+
+1. U.S. Food and Drug Administration and U.S. National Library of
+   Medicine public data (openFDA drug-label and NDC directories,
+   DailyMed structured product labels, Drugs@FDA Safety Labeling
+   Changes pages, and related FDA web resources).
+
+   These are works of the United States government. Under 17 U.S.C.
+   § 105 they are not subject to copyright in the United States and
+   are treated here as public domain in the United States. This
+   package ships derived tables built from a 7 December 2026
+   (America/New_York) snapshot, plus a SHA-256 list and fetch script
+   for the original HTTP bodies (about 219 MB; not shipped). See
+   d1_generic_bw/raw/README.md.
+
+   Attribution: U.S. Food and Drug Administration and U.S. National
+   Library of Medicine. A fetch does not accept any click-through
+   terms; it is an ordinary HTTP GET or POST of public pages.
+
+2. ieee.csl (paper/ieee.csl), "IEEE Reference Guide version
+   11.29.2023", from the Citation Style Language repository
+   (http://www.zotero.org/styles/ieee). Licensed under Creative
+   Commons Attribution-ShareAlike 3.0
+   (http://creativecommons.org/licenses/by-sa/3.0/).
+
+3. The PDF is built with pandoc, tectonic, and the DejaVu fonts.
+   Those tools and fonts are not shipped and keep their own licences.
+   DejaVu fonts are typically already installed on the build machine.

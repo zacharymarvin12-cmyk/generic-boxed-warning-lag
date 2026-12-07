@@ -1,0 +1,120 @@
+[0] DEXMETHYLPHENIDATE HYDROCHLORI | Bryant Ranch Prepack | 194bb3a5 | eff 20240110 | brandwild=None
+ P: misuse, which can lead to the development of
+ B: WARNING: ABUSE AND DEPENDENCE CNS stimulants, including dexmethylphenidate hydrochloride, other methylphenidate-containing products, and amphetamines, have a high potential for abuse and dependence. Assess the risk of abuse prior to prescribing, and monitor for signs of abuse and dependence while on therapy [see Warnings and Precautions ( 5.1 ), Drug Abuse and Dependence ( 9.2 , 9.3 )]. WARNING: ABUSE AND DEPENDENCE See full prescribing informati
+
+[1] DEXMETHYLPHENIDATE HYDROCHLORI | Ascend Laboratories, LLC | 830df993 | eff 20240716 | brandwild=None
+ P: misuse, which can lead to the development of
+ B: WARNING: ABUSE AND DEPENDENCE WARNING: ABUSE AND DEPENDENCE CNS stimulants, including Dexmethylphenidate hydrochloride, other methylphenidate-containing products, and amphetamines, have a high potential for abuse and dependence. Assess the risk of abuse prior to prescribing, and monitor for signs of abuse and dependence while on therapy [see Warnings and Precautions ( 5.1 ), Drug Abuse and Dependence ( 9.2 , 9.3 )] . See full prescribing informat
+
+[2] CLONAZEPAM | Aphena Pharma Solutions - Tenn | 263f99eb | eff 20241114 | brandwild=None
+ P: ABUSE, MISUSE, AND ADDICTION; and DEPENDENCE AND WITHDRAWAL
+ B: 
+
+[3] CLONAZEPAM | St Marys Medical Park Pharmacy | 31a7ed52 | eff 20250522 | brandwild=None
+ P: ABUSE, MISUSE, AND ADDICTION; and DEPENDENCE AND WITHDRAWAL
+ B: 
+
+[4] PAROXETINE | Zydus Pharmaceuticals USA Inc. | a6bb4f0a | eff 20250107 | brandwild=None
+ P: WARNING: SUICIDAL THOUGHTS AND BEHAVIORS Selective serotonin reuptake
+ B: BOXED WARNING WARNING: SUICIDAL THOUGHTS AND BEHAVIORS Antidepressants increased the risk of suicidal thoughts and behaviors in pediatric and young adult patients in short-term studies. Closely monitor all antidepressant-treated patients for clinical worsening, and for emergence of suicidal thoughts and behaviors [see Warnings and Precautions ( 5.1 )]. Paroxetine is not approved for use in pediatric patients [see Use in Specific Populations ( 8.4
+
+[5] PAROXETINE | Bryant Ranch Prepack | 07f245c5 | eff 20250321 | brandwild=None
+ P: WARNING: SUICIDAL THOUGHTS AND BEHAVIORS Selective serotonin reuptake
+ B: BOXED WARNING WARNING: SUICIDAL THOUGHTS AND BEHAVIORS Antidepressants increased the risk of suicidal thoughts and behaviors in pediatric and young adult patients in short-term studies. Closely monitor all antidepressant-treated patients for clinical worsening, and for emergence of suicidal thoughts and behaviors [see Warnings and Precautions ( 5.1 )]. Paroxetine is not approved for use in pediatric patients [see Use in Specific Populations ( 8.4
+
+[6] VENLAFAXINE HYDROCHLORIDE | Yaopharma Co., Ltd. | 38fd2c97 | eff 20260707 | brandwild=None
+ P: Closely monitor all antidepressant-treated patients for clinical worsening
+ B: Suicidality and Antidepressant Drugs Antidepressants increased the risk compared to placebo of suicidal thinking and behavior (suicidality) in children, adolescents, and young adults in short-term studies of Major Depressive Disorder (MDD) and other psychiatric disorders. Anyone considering the use of venlafaxine tablets or any other antidepressant in a child, adolescent, or young adult must balance this risk with the clinical need. Short-term st
+
+[7] CLONAZEPAM | Advagen Pharma Ltd | 19fc756c | eff 20260527 | brandwild=None
+ P: ABUSE, MISUSE, AND ADDICTION; and DEPENDENCE AND WITHDRAWAL
+ B: WARNING: RISKS FROM CONCOMITANT USE WITH OPIOIDS; ABUSE, MISUSE, AND ADDICTION, and DEPENDENCE AND WITHDRAWAL REACTIONS Concomitant use of benzodiazepines and opioids may result in profound sedation, respiratory depression, coma, and death. Reserve concomitant prescribing of these drugs in patients for whom alternative treatment options are inadequate. Limit dosages and durations to the minimum required. Follow patients for signs and symptoms of 
+
+[8] METHYLPHENIDATE HYDROCHLORIDE | XLCare Pharmaceuticals Inc | 94dc74d4 | eff 20210818 | brandwild=None
+ P: and misuse, which can lead to the development
+ B: WARNING: ABUSE AND DEPENDENCE CNS stimulants, including methylphenidate hydrochloride tablets, other methylphenidate-containing products, and amphetamines, have a high potential for abuse and dependence. Assess the risk of abuse prior to prescribing, and monitor for signs of abuse and dependence while on therapy [see Warnings and Precautions (5.1), Drug Abuse and Dependence (9.2, 9.3)] . WARNING: ABUSE AND DEPENDENCE See full prescribing informat
+
+[9] CLONAZEPAM | TruPharma LLC | fa50aceb | eff 20260918 | brandwild=None
+ P: ABUSE, MISUSE, AND ADDICTION; and DEPENDENCE AND WITHDRAWAL
+ B: WARNING: RISKS FROM CONCOMITANT USE WITH OPIOIDS; ABUSE, MISUSE, AND ADDICTION, and DEPENDENCE AND WITHDRAWAL REACTIONS Concomitant use of benzodiazepines and opioids may result in profound sedation, respiratory depression, coma, and death. Reserve concomitant prescribing of these drugs for patients for whom alternative treatment options are inadequate. Limit dosages and durations to the minimum required. Follow patients for signs and symptoms of
+
+[10] CITALOPRAM | Advanced Rx of Tennessee, LLC | b3541f26 | eff 20241231 | brandwild=None
+ P: WARNING: Suicidal Thoughts and Behaviors
+ B: Boxed Warning Suicidality and Antidepressant Drugs Antidepressants increased the risk compared to placebo of suicidal thinking and behavior (suicidality) in children, adolescents, and young adults in short-term studies of major depressive disorder (MDD) and other psychiatric disorders. Anyone considering the use of citalopram or any other antidepressant in a child, adolescent, or young adult must balance this risk with the clinical need. Short-te
+
+[11] VENLAFAXINE HYDROCHLORIDE | A-S Medication Solutions | 52319578 | eff 20230722 | brandwild=None
+ P: Closely monitor all antidepressant-treated patients for clinical worsening
+ B: WARNING: SUICIDAL THOUGHTS AND BEHAVIORS Antidepressants increased the risk of suicidal thoughts and behavior in children, adolescents, and young adults in short-term studies. These studies did not show an increase in the risk of suicidal thoughts and behavior with antidepressant use in patients over age 24; there was a reduction in risk with antidepressant use in patients aged 65 and older [see Warnings and Precautions ( 5.1 )]. In patients of a
+
+[12] CITALOPRAM | Chartwell Governmental & Speci | 3114274f | eff 20260113 | brandwild=None
+ P: WARNING: Suicidal Thoughts and Behaviors
+ B: WARNING: SUICIDALITY and ANTIDEPRESSANT DRUGS Antidepressants increased the risk compared to placebo of suicidal thinking and behavior (suicidality) in children, adolescents, and young adults in short-term studies of major depressive disorder (MDD) and other psychiatric disorders. Anyone considering the use of citalopram or any other antidepressant in a child, adolescent, or young adult must balance this risk with the clinical need. Short-term st
+
+[13] PAROXETINE | Yiling Pharmaceutical, Inc. | 4abd94c5 | eff 20251230 | brandwild=None
+ P: WARNING: SUICIDAL THOUGHTS AND BEHAVIORS Selective serotonin reuptake
+ B: WARNING: SUICIDAL THOUGHTS AND BEHAVIORS Antidepressants increased the risk of suicidal thoughts and behaviors in pediatric and young adult patients in short-term studies. Closely monitor all antidepressant-treated patients for clinical worsening, and for emergence of suicidal thoughts and behaviors [see Warnings and Precautions (5.1)] . Paroxetine is not approved for use in pediatric patients [see Use in Specific Populations (8.4)] . WARNING: SU
+
+[14] CLONAZEPAM | REMEDYREPACK INC. | 9c3b1b37 | eff 20260818 | brandwild=None
+ P: ABUSE, MISUSE, AND ADDICTION; and DEPENDENCE AND WITHDRAWAL
+ B: WARNING: RISKS FROM CONCOMITANT USE WITH OPIOIDS; ABUSE, MISUSE, AND ADDICTION, and DEPENDENCE AND WITHDRAWAL REACTIONS Concomitant use of benzodiazepines and opioids may result in profound sedation, respiratory depression, coma, and death. Reserve concomitant prescribing of these drugs for patients for whom alternative treatment options are inadequate. Limit dosages and durations to the minimum required. Follow patients for signs and symptoms of
+
+[15] AMBRISENTAN | Apotex Corp. | 291a782a | eff 20260903 | brandwild=True
+ P: When pregnancy is detected, discontinue Letairis as soon
+ B: WARNING: EMBRYO-FETAL TOXICITY Ambrisentan tablets are contraindicat ed for use during pregnancy because it may cause major birth defects if used by pregnant patients, based on studies in animals [see Contraindications (4.1), Warnings and Precautions (5.1), and Use in Specific Populations (8.1)]. Therefore, for females of reproductive potential, exclude pregnancy before the initiation of treatment must use acceptable methods of contraception duri
+
+[16] PAROXETINE | Westminster Pharmaceuticals, L | f39a2a7a | eff 20210726 | brandwild=None
+ P: WARNING: SUICIDAL THOUGHTS AND BEHAVIORS Selective serotonin reuptake
+ B: WARNING: SUICIDAL THOUGHTS AND BEHAVIORS Antidepressants increased the risk of suicidal thoughts and behaviors in pediatric and young adult patients in short-term studies. Closely monitor all antidepressant-treated patients for clinical worsening, and for emergence of suicidal thoughts and behaviors [see Warnings and Precautions (5.1) ] . Paroxetine extended-release tablets are not approved for use in pediatric patients [see Use in Specific Popul
+
+[17] VENLAFAXINE HYDROCHLORIDE | Dr. Reddy's Laboratories Limit | 106d0d7b | eff 20221223 | brandwild=None
+ P: Closely monitor all antidepressant-treated patients for clinical worsening
+ B: Suicidality and Antidepressant Drugs Antidepressants increased the risk compared to placebo of suicidal thinking and behavior (suicidality) in children, adolescents, and young adults in short-term studies of Major Depressive Disorder (MDD) and other psychiatric disorders. Anyone considering the use of venlafaxine hydrochloride or any other antidepressant in a child, adolescent, or young adult must balance this risk with the clinical need. Short-t
+
+[18] PAROXETINE | HAWAII REPACK, INC. | d5206418 | eff 20260626 | brandwild=None
+ P: WARNING: SUICIDAL THOUGHTS AND BEHAVIORS Selective serotonin reuptake
+ B: BOXED WARNING WARNING: SUICIDAL THOUGHTS AND BEHAVIORS Antidepressants increased the risk of suicidal thoughts and behaviors in pediatric and young adult patients in short-term studies. Closely monitor all antidepressant-treated patients for clinical worsening, and for emergence of suicidal thoughts and behaviors [see Warnings and Precautions ( 5.1 )]. Paroxetine is not approved for use in pediatric patients [see Use in Specific Populations ( 8.4
+
+[19] ARSENIC TRIOXIDE | Gland Pharma Limited | 2cb52683 | eff 20240912 | brandwild=True
+ P: QTc interval. Withhold TRISENOX until resolution and resume
+ B: WARNING: DIFFERENTIATION SYNDROME, CARDIAC CONDUCTION ABNORMALITIES ANDENCEPHALOPATHY INCLUDING WERNICKE’S Differentiation Syndrome: Patients with acute promyelocytic leukemia (APL) treated with arsenic trioxide have experienced differentiation syndrome, which may be life-threatening or fatal. Signs and symptoms may include unexplained fever, dyspnea, hypoxia, acute respiratory distress, pulmonary infiltrates, pleural or pericardial effusions, we
+
+[20] AMBRISENTAN | Zydus Pharmaceuticals USA Inc. | 37af3191 | eff 20260715 | brandwild=True
+ P: When pregnancy is detected, discontinue Letairis as soon
+ B: WARNING: EMBRYO-FETAL TOXICITY WARNING: EMBRYO-FETAL TOXICITY Ambrisentan is contraindicated for use during pregnancy because it may cause major birth defects if used by pregnant patients, based on studies in animals [see Contraindications ( 4.1 ), Warnings and Precautions ( 5.1 ), and Use in Specific Populations ( 8.1 )]. Therefore, for females of reproductive potential, exclude pregnancy before the initiation of treatment with ambrisentan. Advi
+
+[21] PAROXETINE | A-S Medication Solutions | 31e4bb7c | eff 20260220 | brandwild=None
+ P: WARNING: SUICIDAL THOUGHTS AND BEHAVIORS Selective serotonin reuptake
+ B: BOXED WARNING WARNING: SUICIDAL THOUGHTS AND BEHAVIORS Antidepressants increased the risk of suicidal thoughts and behaviors in pediatric and young adult patients in short-term studies. Closely monitor all antidepressant-treated patients for clinical worsening, and for emergence of suicidal thoughts and behaviors [see Warnings and Precautions ( 5.1 )]. Paroxetine is not approved for use in pediatric patients [see Use in Specific Populations ( 8.4
+
+[22] CLONAZEPAM | Coupler LLC | 2cdb55a7 | eff 20250129 | brandwild=None
+ P: ABUSE, MISUSE, AND ADDICTION; and DEPENDENCE AND WITHDRAWAL
+ B: WARNING: RISKS FROM CONCOMITANT USE WITH OPIOIDS; ABUSE, MISUSE, AND ADDICTION, and DEPENDENCE AND WITHDRAWAL REACTIONS Concomitant use of benzodiazepines and opioids may result in profound sedation, respiratory depression, coma, and death. Reserve concomitant prescribing of these drugs for patients for whom alternative treatment options are inadequate. Limit dosages and durations to the minimum required. Follow patients for signs and symptoms of
+
+[23] AMBRISENTAN | Actavis Pharma, Inc. | 32549c43 | eff 20250530 | brandwild=True
+ P: When pregnancy is detected, discontinue Letairis as soon
+ B: WARNING: EMBRYO-FETAL TOXICITY Ambrisentan tablets are contraindicated for use during pregnancy because it may cause major birth defects if used by pregnant patients, based on studies in animals [see Contraindications ( 4.1 ), Warnings and Precautions ( 5.1 ), and Use in Specific Populations ( 8.1 )] . Therefore, for females of reproductive potential, exclude pregnancy before the initiation of treatment with ambrisentan. Advise use of effective c
+
+[24] ARSENIC TRIOXIDE | Sandoz Inc | a9008658 | eff 20220519 | brandwild=True
+ P: QTc interval. Withhold TRISENOX until resolution and resume
+ B: WARNING: DIFFERENTIATION SYNDROME, CARDIAC CONDUCTION ABNORMALITIES AND ENCEPHALOPATHY Differentiation Syndrome: Patients with acute promyelocytic leukemia (APL) treated with arsenic trioxide have experienced differentiation syndrome, which may be life-threatening or fatal. Sign and symptoms may include unexplained fever, dyspnea, hypoxia, acute respiratory distress, pulmonary infiltrates, pleural or pericardial effusions, weight gain, peripheral
+
+[25] CLONAZEPAM | Bryant Ranch Prepack | 19475112 | eff 20260716 | brandwild=None
+ P: ABUSE, MISUSE, AND ADDICTION; and DEPENDENCE AND WITHDRAWAL
+ B: WARNING: RISKS FROM CONCOMITANT USE WITH OPIOIDS; ABUSE, MISUSE, AND ADDICTION, and DEPENDENCE AND WITHDRAWAL REACTIONS Concomitant use of benzodiazepines and opioids may result in profound sedation, respiratory depression, coma, and death. Reserve concomitant prescribing of these drugs for patients for whom alternative treatment options are inadequate. Limit dosages and durations to the minimum required. Follow patients for signs and symptoms of
+
+[26] CLOZAPINE | Safecor Health, LLC | 09231d80 | eff 20260313 | brandwild=True
+ P: obtain baseline ANC(s). VERSACLOZ initiation is not recommended
+ B: WARNING: SEVERE NEUTROPENIA; ORTHOSTATIC HYPOTENSION, BRADYCARDIA, AND SYNCOPE; SEIZURE; MYOCARDITIS, PERICARDITIS, AND CARDIOMYOPATHY; INCREASED MORTALITY IN ELDERLY PATIENTS WITH DEMENTIA-RELATED PSYCHOSIS Severe Neutropenia Clozapine Orally Disintegrating Tablets (Clozapine ODT) have caused severe neutropenia which is associated with an increased risk of serious and fatal infections. Prior to initiating Clozapine ODT treatment, obtain baseline
+
+[27] METHOTREXATE | Alembic Pharmaceuticals Inc. | a63364d5 | eff 20261028 | brandwild=None
+ P: Methotrexate can cause embryo-fetal toxicity, including fetal death
+ B: WARNING: EMBRYO-FETAL TOXICITY, HYPERSENSITIVITY REACTIONS, BENZYL ALCOHOL TOXICITY, andOTHER SERIOUS ADVERSE REACTIONS Methotrexate Injection can cause embryo-fetal toxicity, including fetal death. For non-neoplastic diseases, Methotrexate Injection is contraindicated in pregnancy. Advise females and males of reproductive potential to use effective contraception [see Contraindications ( 4 ), Warnings and Precautions ( 5.1 ), and Use in Specific 
+
+[28] PAROXETINE | Coupler LLC | 598ece4d | eff 20260821 | brandwild=None
+ P: WARNING: SUICIDAL THOUGHTS AND BEHAVIORS Selective serotonin reuptake
+ B: BOXED WARNING WARNING: SUICIDAL THOUGHTS AND BEHAVIORS Antidepressants increased the risk of suicidal thoughts and behaviors in pediatric and young adult patients in short-term studies. Closely monitor all antidepressant-treated patients for clinical worsening, and for emergence of suicidal thoughts and behaviors [see Warnings and Precautions ( 5.1 )]. Paroxetine is not approved for use in pediatric patients [see Use in Specific Populations ( 8.4
+
+[29] CLOZAPINE | REMEDYREPACK INC. | 4bb4e035 | eff 20261111 | brandwild=True
+ P: obtain baseline ANC(s). VERSACLOZ initiation is not recommended
+ B: WARNING: SEVERE NEUTROPENIA; ORTHOSTATIC HYPOTENSION, BRADYCARDIA, AND SYNCOPE; SEIZURE; MYOCARDITIS, PERICARDITIS, AND CARDIOMYOPATHY; INCREASED MORTALITY IN ELDERLY PATIENTS WITH DEMENTIA-RELATED PSYCHOSIS Severe Neutropenia Clozapine has caused severe neutropenia which is associated with an increased risk of serious and potentially fatal infections. Prior to initiating clozapine treatment, obtain baseline ANC(s). Clozapine initiation is not re
+

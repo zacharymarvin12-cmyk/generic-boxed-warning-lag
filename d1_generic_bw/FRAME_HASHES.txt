@@ -1,0 +1,9 @@
+1d2970bcc0cb721bb717325cbf82486cca7aa64b673487cdb03815a0c54a0c60  frame_eligible.tsv
+ac5e9b6c8f5e150d2ece8875fd65c92f115bf1bcbbd88a2d59240ef088f9c5b9  frame_ineligible.tsv
+2493d4adc2e19d387b602b62dd9b71d5fd51bc223ac7690104e1584dc8324edf  draw_order.txt
+e2d31bdfc722267566bf0670c937f80fd55545aa4d640dbf388fdb3c21d5bf6f  srlc_rows.tsv
+f3a3251f994bb4416f81db1c853eb0ce898a741e9a7ebb3edd1b61bbcd4152e8  rld_records.json
+2d895ded7d2d368866b70729da483dfac039a3072e322f9d565a68014be43dea  frame.py
+7b0ee2885e5c6f1d2cd1962b93fae864173535879d0652465b147a3c65027c55  draw.py
+frame hashed 2026-12-07 08:53:38 EST before walk/any ANDA label fetch
+2026-12-07 09:11:07 EST walk rerun after archive-table parser fix (anchor link matched before modal div); pipeline bug, no ANDA label fetched

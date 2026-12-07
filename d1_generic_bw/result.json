@@ -1,0 +1,280 @@
+{
+ "primary": {
+  "call": "GO",
+  "n_pairs": 396,
+  "k": 152,
+  "icc_hat": 0.03848817019127738,
+  "neg_unavail": 1,
+  "walked": 64,
+  "rho": 0.2,
+  "n_eff": 239.4868662186927,
+  "p": 0.3838383838383838,
+  "wilson_lb": 0.3245402193346363,
+  "rule": "Wilson LB at n_eff >= 5%",
+  "events": 29,
+  "frame": "SrLC (primary, not RMC fallback)"
+ },
+ "primary_stats": {
+  "n": 396,
+  "k": 152,
+  "p": 0.3838383838383838,
+  "icc": 0.03848817019127738,
+  "rho": 0.2,
+  "n_eff": 239.4868662186927,
+  "wilson_lb": 0.3245402193346363,
+  "clusters": 172
+ },
+ "top_labeler": {
+  "labeler": "Zydus Lifesciences Limited",
+  "exposed_pairs": 5,
+  "share_of_exposed": 0.03289473684210526
+ },
+ "repackager_share_of_exposed_pairs": 0.21052631578947367,
+ "repackager_share_of_all_pairs": 0.1717171717171717,
+ "S1_spl_iid": {
+  "n": 732,
+  "k": 238,
+  "p": 0.3251366120218579,
+  "wilson": [
+   0.3251366120218579,
+   0.292191996530728,
+   0.3599069754276413
+  ]
+ },
+ "S2_event_clusters": {
+  "n": 396,
+  "k": 152,
+  "p": 0.3838383838383838,
+  "icc": 0.4958550596597974,
+  "rho": 0.4958550596597974,
+  "n_eff": 33.56324353125142,
+  "wilson_lb": 0.23946234965381602,
+  "clusters": 29
+ },
+ "S3_no_repackagers": {
+  "n": 328,
+  "k": 120,
+  "p": 0.36585365853658536,
+  "icc": -0.009010222562867,
+  "rho": 0.2,
+  "n_eff": 213.62986497220015,
+  "wilson_lb": 0.3041623748286233,
+  "clusters": 156
+ },
+ "S4_365d": {
+  "note": "all events <= 2025-06-30, so >= 365 d before 2026-12-07; identical to primary",
+  "n": 396,
+  "k": 152,
+  "p": 0.3838383838383838,
+  "icc": 0.03848817019127738,
+  "rho": 0.2,
+  "n_eff": 239.4868662186927,
+  "wilson_lb": 0.3245402193346363,
+  "clusters": 172
+ },
+ "S5_rho_0.10": {
+  "n": 396,
+  "k": 152,
+  "p": 0.3838383838383838,
+  "icc": 0.03848817019127738,
+  "rho": 0.1,
+  "n_eff": 298.46973734297677,
+  "wilson_lb": 0.3304741402315914,
+  "clusters": 172
+ },
+ "S6_bwfield_absent": {
+  "n": 396,
+  "k": 29,
+  "p": 0.07323232323232323,
+  "icc": 0.21566162987441076,
+  "rho": 0.21566162987441076,
+  "n_eff": 232.29723519531092,
+  "wilson_lb": 0.046229575987570236,
+  "clusters": 172
+ },
+ "S6_agreement_with_phrase": 0.6893939393939394,
+ "A2_fullspl_match_sensitivity": {
+  "n": 396,
+  "k": 136,
+  "p": 0.3434343434343434,
+  "icc": 0.06621757009519869,
+  "rho": 0.2,
+  "n_eff": 239.4868662186927,
+  "wilson_lb": 0.2861908452354347,
+  "clusters": 172
+ },
+ "s7a_exposed_pairs_with_phrase2_present": 0,
+ "A2_exposed_pairs_phrase_in_nonBW_field": 16,
+ "s7b_exposed_spl_effective_before_2021_share": 0.0546218487394958,
+ "nda_ag_log": {
+  "n_spl": 111
+ },
+ "A6a_punct_brand_insensitive": {
+  "n": 396,
+  "k": 105,
+  "p": 0.26515151515151514,
+  "icc": 0.16369097039982705,
+  "rho": 0.2,
+  "n_eff": 239.4868662186927,
+  "wilson_lb": 0.2132730362354,
+  "clusters": 172
+ },
+ "A6b_plus_drop_paroxetine_RLD_mismatch": {
+  "n": 366,
+  "k": 76,
+  "p": 0.20765027322404372,
+  "icc": 0.1682678822110486,
+  "rho": 0.2,
+  "n_eff": 229.21971252566732,
+  "wilson_lb": 0.16017047053262934,
+  "clusters": 165,
+  "decide": "GO"
+ },
+ "A6_by_event": {
+  "ALPRAZOLAM": [
+   31,
+   3,
+   3
+  ],
+  "AMBRISENTAN": [
+   12,
+   12,
+   2
+  ],
+  "ARSENIC TRIOXIDE": [
+   16,
+   16,
+   1
+  ],
+  "BUPIVACAINE HYDROCHLORIDE": [
+   21,
+   5,
+   5
+  ],
+  "BUPIVACAINE HYDROCHLORIDE AND EPINEPHRINE": [
+   1,
+   0,
+   0
+  ],
+  "BUPIVACAINE HYDROCHLORIDE AND EPINEPHRINE BITARTRATE": [
+   2,
+   1,
+   1
+  ],
+  "CHLORDIAZEPOXIDE HYDROCHLORIDE AND CLIDINIUM BROMIDE": [
+   10,
+   1,
+   1
+  ],
+  "CITALOPRAM": [
+   25,
+   5,
+   5
+  ],
+  "CLOBAZAM": [
+   17,
+   0,
+   0
+  ],
+  "CLONAZEPAM": [
+   31,
+   16,
+   9
+  ],
+  "CLOZAPINE": [
+   12,
+   12,
+   1
+  ],
+  "DEXMETHYLPHENIDATE HYDROCHLORIDE": [
+   12,
+   3,
+   3
+  ],
+  "DEXTROAMPHETAMINE SULFATE": [
+   13,
+   1,
+   1
+  ],
+  "DIAZEPAM": [
+   3,
+   0,
+   0
+  ],
+  "DICLOFENAC SODIUM AND MISOPROSTOL": [
+   7,
+   1,
+   1
+  ],
+  "DOCETAXEL": [
+   12,
+   0,
+   0
+  ],
+  "ESTRADIOL": [
+   6,
+   2,
+   2
+  ],
+  "GADOTERATE MEGLUMINE": [
+   3,
+   0,
+   0
+  ],
+  "GADOTERIDOL": [
+   1,
+   0,
+   0
+  ],
+  "HYDROXYUREA": [
+   11,
+   10,
+   10
+  ],
+  "IOHEXOL": [
+   1,
+   1,
+   0
+  ],
+  "LORAZEPAM": [
+   4,
+   0,
+   0
+  ],
+  "MACITENTAN": [
+   14,
+   0,
+   0
+  ],
+  "METHOTREXATE": [
+   3,
+   3,
+   0
+  ],
+  "METHYLPHENIDATE HYDROCHLORIDE": [
+   30,
+   8,
+   8
+  ],
+  "MYCOPHENOLIC ACID": [
+   15,
+   0,
+   0
+  ],
+  "PAROXETINE": [
+   30,
+   29,
+   29
+  ],
+  "TRIAZOLAM": [
+   7,
+   1,
+   1
+  ],
+  "VENLAFAXINE HYDROCHLORIDE": [
+   46,
+   22,
+   22
+  ]
+ }
+}

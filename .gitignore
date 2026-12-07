@@ -1,0 +1,35 @@
+# Virtual environments
+.venv/
+venv/
+env/
+.env/
+
+# Python bytecode and test caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+.mypy_cache/
+
+# Local reproduction scratch (not shipped results)
+.repro-work/
+.bundle_trace
+
+# TeX / tectonic intermediates (the shipped PAPER.pdf is kept)
+*.aux
+*.log
+*.out
+*.toc
+*.xdv
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# Fetched DailyMed/openFDA/FDA bodies (optional; see d1_generic_bw/raw/README.md)
+d1_generic_bw/raw/*.body
+d1_generic_bw/raw/*.body.404
+d1_generic_bw/raw/*.err
+
+# OS
+.DS_Store

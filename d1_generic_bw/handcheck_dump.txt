@@ -1,0 +1,136 @@
+## ALPRAZOLAM | Proficient Rx LP | 969acb29 | eff 20210101
+PHRASE: ABUSE, MISUSE, AND ADDICTION; and DEPENDENCE AND WITHDRAWAL
+BW: 
+
+## ALPRAZOLAM | Proficient Rx LP | 447efe78 | eff 20191101
+PHRASE: ABUSE, MISUSE, AND ADDICTION; and DEPENDENCE AND WITHDRAWAL
+BW: 
+
+## AMBRISENTAN | Actavis Pharma, Inc. | 32549c43 | eff 20250530
+PHRASE: When pregnancy is detected, discontinue Letairis as soon
+BW: WARNING: EMBRYO-FETAL TOXICITY Ambrisentan tablets are contraindicated for use during pregnancy because it may cause major birth defects if used by pregnant patients, based on studies in animals [see Contraindications ( 4.1 ), Warnings and Precautions ( 5.1 ), and Use in Specific Populations ( 8.1 )] . Therefore, for females of reproductive potential, exclude pregnancy before the initiation of treatment with ambrisentan. Advise use of effective contraception before initiation, during treatment, and for one month after treatment with ambrisentan [see Dosage and Administration ( 2.2 ), Contraindications ( 4.1 ), Warnings and Precautions ( 5.1 ), and Use in Specific Populations ( 8.1 , 8.3 )] . When pregnancy is detected, discontinue ambrisentan as soon as possible ( 5.1 ). WARNING: EMBRYO-FETAL TOXICITY See full prescribing information for complete boxed warning. Based on animal data ambri
+
+## AMBRISENTAN | Apotex Corp. | 291a782a | eff 20260903
+PHRASE: When pregnancy is detected, discontinue Letairis as soon
+BW: WARNING: EMBRYO-FETAL TOXICITY Ambrisentan tablets are contraindicat ed for use during pregnancy because it may cause major birth defects if used by pregnant patients, based on studies in animals [see Contraindications (4.1), Warnings and Precautions (5.1), and Use in Specific Populations (8.1)]. Therefore, for females of reproductive potential, exclude pregnancy before the initiation of treatment must use acceptable methods of contraception during treatment with ambrisentan tablets. Advise use of effective contraception before initiation, during treatment, and for one month after treatment with ambrisentan tablets [see Dosage and Administration (2.2), Contraindications (4.1), Warnings and Precautions (5.1), and Use in Specific Populations (8.1, 8.3)]. When pregnancy is detected, discontinue ambrisentan tablets as soon as possible (5.1). WARNING: EMBRYO-FETAL TOXICITY See full prescribin
+
+## ARSENIC TRIOXIDE | Zydus Lifesciences Limited | 25e8295c | eff 20221105
+PHRASE: QTc interval. Withhold TRISENOX until resolution and resume
+BW: 
+
+## ARSENIC TRIOXIDE | Orbicular Pharmaceutical Technologies Private Limited | 3b007d59 | eff 20230504
+PHRASE: QTc interval. Withhold TRISENOX until resolution and resume
+BW: WARNING: DIFFERENTIATION SYNDROME, CARDIAC CONDUCTION ABNORMALITIES AND ENCEPHALOPATHY INCLUDING WERNICKES Differentiation Syndrome: Patients with acute promyelocytic leukemia (APL) treated with arsenic trioxide have experienced differentiation syndrome, which may be life-threatening or fatal. Signs and symptoms may include unexplained fever, dyspnea, hypoxia, acute respiratory distress, pulmonary infiltrates, pleural or pericardial effusions, weight gain, peripheral edema, hypotension, renal insufficiency, hepatopathy, and multi-organ dysfunction, in the presence or absence of leukocytosis. If differentiation syndrome is suspected, immediately initiate high-dose corticosteroids and hemodynamic monitoring until resolution. Temporarily withhold arsenic trioxide [see Dosage and Administration ( 2.3 ), Warnings and Precautions ( 5.1 )] . Cardiac Conduction Abnormalities: Arsenic trioxide ca
+
+## BUPIVACAINE HYDROCHLORIDE | Asclemed USA, Inc. | 3eefbefe | eff 20200409
+PHRASE: WARNING: RISK OF CARDIAC ARREST WITH USE OF
+BW: THE 0.75% CONCENTRATION OF BUPIVACAINE HYDROCHLORIDE IS NOT RECOMMENDED FOR OBSTETRICAL ANESTHESIA. THERE HAVE BEEN REPORTS OF CARDIAC ARREST WITH DIFFICULT RESUSCITATION OR DEATH DURING USE OF BUPIVACAINE HYDROCHLORIDE FOR EPIDURAL ANESTHESIA IN OBSTETRICAL PATIENTS. IN MOST CASES, THIS HAS FOLLOWED USE OF THE 0.75% CONCENTRATION. RESUSCITATION HAS BEEN DIFFICULT OR IMPOSSIBLE DESPITE APPARENTLY ADEQUATE PREPARATION AND APPROPRIATE MANAGEMENT. CARDIAC ARREST HAS OCCURRED AFTER CONVULSIONS RESULTING FROM SYSTEMIC TOXICITY, PRESUMABLY FOLLOWING UNINTENTIONAL INTRAVASCULAR INJECTION. THE 0.75% CONCENTRATION SHOULD BE RESERVED FOR SURGICAL PROCEDURES WHERE A HIGH DEGREE OF MUSCLE RELAXATION AND PROLONGED EFFECT ARE NECESSARY.
+
+## BUPIVACAINE HYDROCHLORIDE | HF Acquisition Co LLC, DBA HealthFirst | 950d82b6 | eff 20240620
+PHRASE: WARNING: RISK OF CARDIAC ARREST WITH USE OF
+BW: BOXED WARNING BOXED WARNING
+
+## BUPIVACAINE HYDROCHLORIDE AND EPINEPHRINE BITARTRATE | Fresenius Kabi USA, LLC | b671015d | eff 20241125
+PHRASE: WARNING: RISK OF CARDIAC ARREST WITH USE OF
+BW: THE 0.75% CONCENTRATION OF SENSORCAINE INJECTION IS NOT RECOMMENDED FOR OBSTETRICAL ANESTHESIA. THERE HAVE BEEN REPORTS OF CARDIAC ARREST WITH DIFFICULT RESUSCITATION OR DEATH DURING USE OF BUPIVACAINE FOR EPIDURAL ANESTHESIA IN OBSTETRICAL PATIENTS. IN MOST CASES, THIS HAS FOLLOWED USE OF THE 0.75% CONCENTRATION. RESUSCITATION HAS BEEN DIFFICULT OR IMPOSSIBLE DESPITE APPARENTLY ADEQUATE PREPARATION AND APPROPRIATE MANAGEMENT. CARDIAC ARREST HAS OCCURRED AFTER CONVULSIONS RESULTING FROM SYSTEMIC TOXICITY, PRESUMABLY FOLLOWING UNINTENTIONAL INTRAVASCULAR INJECTION. THE 0.75% CONCENTRATION SHOULD BE RESERVED FOR SURGICAL PROCEDURES WHERE A HIGH DEGREE OF MUSCLE RELAXATION AND PROLONGED EFFECT ARE NECESSARY. LOCAL ANESTHETICS SHOULD ONLY BE EMPLOYED BY CLINICIANS WHO ARE WELL VERSED IN DIAGNOSIS AND MANAGEMENT OF DOSE-RELATED TOXICITY AND OTHER ACUTE EMERGENCIES WHICH MIGHT ARISE FROM THE B
+
+## CHLORDIAZEPOXIDE HYDROCHLORIDE AND CLIDINIUM BROMIDE | Chartwell RX, LLC | a0d735c2 | eff 20251210
+PHRASE: ABUSE, MISUSE, AND ADDICTION; and DEPENDENCE AND WITHDRAWAL
+BW: WARNING: RISKS FROM CONCOMITANT USE WITH OPIOIDS Concomitant use of benzodiazepines and opioids may result in profound sedation, respiratory depression, coma, and death (see WARNINGS and PRECAUTIONS ). Reserve concomitant prescribing of these drugs for use in patients for whom alternative treatment options are inadequate. Limit dosages and durations to the minimum required. Follow patients for signs and symptoms of respiratory depression and sedation.
+
+## CITALOPRAM | Chartwell RX, LLC | b1f0c6e8 | eff 20260206
+PHRASE: WARNING: Suicidal Thoughts and Behaviors
+BW: WARNING: SUICIDALITY and ANTIDEPRESSANT DRUGS Antidepressants increased the risk compared to placebo of suicidal thinking and behavior (suicidality) in children, adolescents, and young adults in short-term studies of major depressive disorder (MDD) and other psychiatric disorders. Anyone considering the use of citalopram or any other antidepressant in a child, adolescent, or young adult must balance this risk with the clinical need. Short-term studies did not show an increase in the risk of suicidality with antidepressants compared to placebo in adults beyond age 24; there was a reduction in risk with antidepressants compared to placebo in adults aged 65 and older. Depression and certain other psychiatric disorders are themselves associated with increases in the risk of suicide. Patients of all ages who are started on antidepressant therapy should be monitored appropriately and observed 
+
+## CITALOPRAM | Aphena Pharma Solutions - Tennessee, LLC | 3d70380f | eff 20200513
+PHRASE: WARNING: Suicidal Thoughts and Behaviors
+BW: Suicidality and Antidepressant Drugs Antidepressants increased the risk compared to placebo of suicidal thinking and behavior (suicidality) in children, adolescents, and young adults in short-term studies of major depressive disorder (MDD) and other psychiatric disorders. Anyone considering the use of citalopram tablets or any other antidepressant in a child, adolescent, or young adult must balance this risk with the clinical need. Short-term studies did not show an increase in the risk of suicidality with antidepressants compared to placebo in adults beyond age 24; there was a reduction in risk with antidepressants compared to placebo in adults aged 65 and older. Depression and certain other psychiatric disorders are themselves associated with increases in the risk of suicide. Patients of all ages who are started on antidepressant therapy should be monitored appropriately and observed c
+
+## CLONAZEPAM | Preferred Pharmaceuticals Inc. | f803fefc | eff 20260331
+PHRASE: ABUSE, MISUSE, AND ADDICTION; and DEPENDENCE AND WITHDRAWAL
+BW: WARNING: RISKS FROM CONCOMITANT USE WITH OPIOIDS; ABUSE, MISUSE, AND ADDICTION, and DEPENDENCE AND WITHDRAWAL REACTIONS • Concomitant use of benzodiazepines and opioids may result in profound sedation, respiratory depression, coma, and death. Reserve concomitant prescribing of these drugs for patients for whom alternative treatment options are inadequate. Limit dosages and durations to the minimum required. Follow patients for signs and symptoms of respiratory depression and sedation (see WARNINGS and PRECAUTIONS ). • The use of benzodiazepines, including clonazepam tablets, exposes users to risks of abuse, misuse, and addiction, which can lead to overdose or death. Abuse and misuse of benzodiazepines commonly involve concomitant use of other medications, alcohol, and/or illicit substances, which is associated with an increased frequency of serious adverse outcomes. Before prescribing cl
+
+## CLONAZEPAM | Bryant Ranch Prepack | d732be07 | eff 20240109
+PHRASE: ABUSE, MISUSE, AND ADDICTION; and DEPENDENCE AND WITHDRAWAL
+BW: 
+
+## CLOZAPINE | REMEDYREPACK INC. | 4bb4e035 | eff 20261111
+PHRASE: obtain baseline ANC(s). VERSACLOZ initiation is not recommended
+BW: WARNING: SEVERE NEUTROPENIA; ORTHOSTATIC HYPOTENSION, BRADYCARDIA, AND SYNCOPE; SEIZURE; MYOCARDITIS, PERICARDITIS, AND CARDIOMYOPATHY; INCREASED MORTALITY IN ELDERLY PATIENTS WITH DEMENTIA-RELATED PSYCHOSIS Severe Neutropenia Clozapine has caused severe neutropenia which is associated with an increased risk of serious and potentially fatal infections. Prior to initiating clozapine treatment, obtain baseline ANC(s). Clozapine initiation is not recommended in patients with a baseline ANC less than 1500/μL (less than 1000/μL for those with Benign Ethnic Neutropenia (also knownasDuffy-null associated neutrophil count)). See recommendations for dosage modifications based on ANC levels during clozapine treatment [see Dosage and Administration (2.3 , 2.4) ]. Consider a hematology consultation before initiating clozapine or during clozapine treatment [see Warnings and Precautions (5.1) ]. Ortho
+
+## CLOZAPINE | Cardinal Health 107, LLC | 7c748f8a | eff 20260421
+PHRASE: obtain baseline ANC(s). VERSACLOZ initiation is not recommended
+BW: WARNING: SEVERE NEUTROPENIA; ORTHOSTATIC HYPOTENSION, BRADYCARDIA, AND SYNCOPE; SEIZURE; MYOCARDITIS, PERICARDITIS, AND CARDIOMYOPATHY; INCREASED MORTALITY IN ELDERLY PATIENTS WITH DEMENTIA-RELATED PSYCHOSIS Severe Neutropenia Clozapine has caused severe neutropenia which is associated with an increased risk of serious and potentially fatal infections. Prior to initiating clozapine treatment, obtain baseline ANC(s). Clozapine initiation is not recommended in patients with a baseline ANC less than 1500/μL (less than 1000/μL for those with Benign Ethnic Neutropenia (also known as Duffy-null associated neutrophil count)). See recommendations for dosage modifications based on ANC levels during clozapine treatment [see Dosage and Administration (2.3 , 2.4) ]. Consider a hematology consultation before initiating clozapine or during clozapine treatment [see Warnings and Precautions (5.1) ]. Ort
+
+## DEXMETHYLPHENIDATE HYDROCHLORIDE | Bryant Ranch Prepack | 194bb3a5 | eff 20240110
+PHRASE: misuse, which can lead to the development of
+BW: WARNING: ABUSE AND DEPENDENCE CNS stimulants, including dexmethylphenidate hydrochloride, other methylphenidate-containing products, and amphetamines, have a high potential for abuse and dependence. Assess the risk of abuse prior to prescribing, and monitor for signs of abuse and dependence while on therapy [see Warnings and Precautions ( 5.1 ), Drug Abuse and Dependence ( 9.2 , 9.3 )]. WARNING: ABUSE AND DEPENDENCE See full prescribing information for complete boxed warning. CNS stimulants, including dexmethylphenidate hydrochloride, other methylphenidate-containing products, and amphetamines, have a high potential for abuse and dependence ( 5.1 , 9.2 , 9.3 ). Assess the risk of abuse prior to prescribing, and monitor for signs of abuse and dependence while on therapy ( 5.1 , 9.2 ).
+
+## DEXMETHYLPHENIDATE HYDROCHLORIDE | Bryant Ranch Prepack | f930af78 | eff 20240605
+PHRASE: misuse, which can lead to the development of
+BW: WARNING: ABUSE AND DEPENDENCE CNS stimulants, including dexmethylphenidate hydrochloride, other methylphenidate-containing products, and amphetamines, have a high potential for abuse and dependence. Assess the risk of abuse prior to prescribing, and monitor for signs of abuse and dependence while on therapy [see Warnings and Precautions ( 5.1 ), Drug Abuse and Dependence ( 9.2 , 9.3 )]. WARNING: ABUSE AND DEPENDENCE See full prescribing information for complete boxed warning. CNS stimulants, including dexmethylphenidate hydrochloride, other methylphenidate-containing products, and amphetamines, have a high potential for abuse and dependence ( 5.1 , 9.2 , 9.3 ). Assess the risk of abuse prior to prescribing, and monitor for signs of abuse and dependence while on therapy ( 5.1 , 9.2 ).
+
+## DEXTROAMPHETAMINE SULFATE | KVK-Tech, Inc. | 863d66fe | eff 20240117
+PHRASE: misuse, which can lead to the development of
+BW: 
+
+## DICLOFENAC SODIUM AND MISOPROSTOL | Proficient Rx LP | 33f7db0b | eff 20220701
+PHRASE: Uterine Rupture, Abortion, Premature Birth, and Birth Defects
+BW: WARNING: RISK OF UTERINE RUPTURE, ABORTION, PREMATURE BIRTH, BIRTH DEFECTS; AND SERIOUS CARDIOVASCULAR AND GASTROINTESTINAL EVENTS DICLOFENAC SODIUM AND MISOPROSTOL DELAYED-RELEASE TABLETS CONTAIN DICLOFENAC SODIUM AND MISOPROSTOL. ADMINISTRATION OF MISOPROSTOL TO WOMEN WHO ARE PREGNANT CAN CAUSE ABORTION, PREMATURE BIRTH, BIRTH DEFECTS, OR UTERINE RUPTURE. UTERINE RUPTURE HAS BEEN REPORTED WHEN MISOPROSTOL WAS ADMINISTERED IN PREGNANT WOMEN TO INDUCE LABOR OR TO INDUCE ABORTION. THE RISK OF UTERINE RUPTURE INCREASES WITH ADVANCING GESTATIONAL AGES AND WITH PRIOR UTERINE SURGERY, INCLUDING CESAREAN DELIVERY. DICLOFENAC SODIUM AND MISOPROSTOL DELAYED-RELEASE TABLETS SHOULD NOT BE TAKEN BY PREGNANT WOMEN [see Contraindications (4) , Warnings and Precautions (5.11) , and Use in Specific Populations (8.1) ] . PATIENTS MUST BE ADVISED OF THE ABORTIFACIENT PROPERTY AND WARNED NOT TO GIVE THE D
+
+## ESTRADIOL | Mylan Pharmaceuticals Inc. | d28bec8f | eff 20261101
+PHRASE: Only daily oral 0.625 mg CE was studied
+BW: WARNING: ENDOMETRIAL CANCER WITH UNOPPOSED ESTROGEN IN WOMEN WITH A UTERUS • There is an increased risk of endometrial cancer in a woman with a uterus who uses unopposed estrogens. Adding a progestogen to estrogen-only therapy has been shown to reduce the risk of endometrial hyperplasia, which may be a precursor to endometrial cancer. • Perform adequate diagnostic measures, including directed or random endometrial sampling when indicated, to rule out malignancy in menopausal women with abnormal genital bleeding of unknown etiology [see Warnings and Precautions (5.2) ] . WARNING: ENDOMETRIAL CANCER WITH UNOPPOSED ESTROGEN IN WOMEN WITH A UTERUS See full prescribing information for complete boxed warning. There is an increased risk of endometrial cancer in a woman with a uterus who uses unopposed estrogens ( 5.2 )
+
+## ESTRADIOL | Zydus Lifesciences Limited | 8b672c79 | eff 20230421
+PHRASE: Only daily oral 0.625 mg CE was studied
+BW: 
+
+## HYDROXYUREA | Coupler LLC | 44fd5379 | eff 20251202
+PHRASE: Do not give if bone marrow function is
+BW: 
+
+## HYDROXYUREA | AvKARE | 862583ff | eff 20251015
+PHRASE: Do not give if bone marrow function is
+BW: 
+
+## IOHEXOL | Amneal Pharmaceuticals Private Limited | ff9456ef | eff 20260630
+PHRASE: Use only the OMNIPAQUE iodine concentrations and presentations
+BW: WARNING: RISKS ASSOCIATED WITH INTRATHECAL ADMINISTRATION OF IOHEXOL INJECTION 140 mg IODINE/mL and 350 mg IODINE/mL Use only the iohexol, iodine concentrations and presentations recommended for intrathecal procedure [see Dosage and Administration (2.2 , 2.8) ]. Intrathecal administration of iohexol of a wrong iodine concentration, even if inadvertent, may cause death, convulsions, seizures, cerebral hemorrhage, coma, paralysis, arachnoiditis, acute renal failure, cardiac arrest, rhabdomyolysis, hyperthermia and brain edema [see Warnings and Precautions (5.1) ]. WARNING: RISKS ASSOCIATED WITH INTRATHECAL ADMINISTRATION OF IOHEXOL INJECTION 140 mg IODINE/mL and 350 mg IODINE/mL Use only the iodine concentrations and presentations recommended for intrathecal procedures. Intrathecal administration of a wrong iodine concentration, even if inadvertent, may cause death, convulsions, seizures, 
+
+## METHOTREXATE | Alembic Pharmaceuticals Limited | e98b2abd | eff 20260416
+PHRASE: Methotrexate can cause embryo-fetal toxicity, including fetal death
+BW: WARNING: EMBRYO-FETAL TOXICITY, HYPERSENSITIVITY REACTIONS, BENZYL ALCOHOL TOXICITY, andOTHER SERIOUS ADVERSE REACTIONS Methotrexate Injection can cause embryo-fetal toxicity, including fetal death. For non-neoplastic diseases, Methotrexate Injection is contraindicated in pregnancy. Advise females and males of reproductive potential to use effective contraception [see Contraindications ( 4 ), Warnings and Precautions ( 5.1 ), and Use in Specific Populations ( 8.1 , 8.3 )] . Methotrexate Injection is contraindicated in patients with a history of severe hypersensitivity reactions to methotrexate, including anaphylaxis [see Contraindications ( 4 ) and Warnings and Precautions ( 5.2 )]. Formulations with benzyl alcohol can cause severe central nervous toxicity or metabolic acidosis. Use only preservative-free Methotrexate Injection for treatment of neonates or low birth weight infants and fo
+
+## METHOTREXATE | Eugia US LLC | 63bb6fbf | eff 20261102
+PHRASE: Methotrexate can cause embryo-fetal toxicity, including fetal death
+BW: WARNING: EMBRYO-FETAL TOXICITY, HYPERSENSITIVITY REACTIONS, BENZYL ALCOHOL TOXICITY, and OTHER SERIOUS ADVERSE REACTIONS Methotrexate Injection can cause embryo-fetal toxicity, including fetal death. For non-neoplastic diseases, Methotrexate Injection is contraindicated in pregnancy. Advise females and males of reproductive potential to use effective contraception [see Contraindications (4) , Warnings and Precautions (5.1) , and Use in Specific Populations (8.1 , 8.3 )] . Methotrexate Injection is contraindicated in patients with a history of severe hypersensitivity reactions to methotrexate, including anaphylaxis [see Contraindications (4) and Warnings and Precautions (5.2) ] . Formulations with benzyl alcohol can cause severe central nervous toxicity or metabolic acidosis. Use only preservative-free Methotrexate Injection for treatment of neonates or low birth weight infants and for in
+
+## METHYLPHENIDATE HYDROCHLORIDE | SpecGx LLC | ed004cf0 | eff 20251008
+PHRASE: and misuse, which can lead to the development
+BW: WARNING: ABUSE AND DEPENDENCE CNS stimulants, including methylphenidate hydrochloride extended-release tablets, other methylphenidate-containing products, and amphetamines, have a high potential for abuse and dependence. Assess the risk of abuse prior to prescribing, and monitor for signs of abuse and dependence while on therapy [see Warnings and Precautions ( 5.1 ), Drug Abuse and Dependence ( 9.2 , 9.3 )] . WARNING: ABUSE AND DEPENDENCE See full prescribing information for complete boxed warning. CNS stimulants, including methylphenidate hydrochloride extended-release tablets, other methylphenidate-containing products, and amphetamines, have a high potential for abuse and dependence. ( 5.1 , 9.2 , 9.3 ) Assess the risk of abuse prior to prescribing, and monitor for signs of abuse and dependence while on therapy. ( 5.1 , 9.2 )
+
+## METHYLPHENIDATE HYDROCHLORIDE | Ascend Laboratories, LLC | 8e97c9f3 | eff 20240715
+PHRASE: and misuse, which can lead to the development
+BW: WARNING: ABUSE AND DEPENDENCE CNSstimulants,including methylphenidate hydrochloride tablets, other methylphenidate-containing products, and amphetamines, have a highpotentialforabuseanddependence.Assesstherisk of abuse prior to prescribing, and monitor for signs of abuse and dependence while on therapy [see Warnings and Precautions ( 5.1 ), Drug Abuse and Dependence ( 9.2 , 9.3 )] . WARNING: ABUSE AND DEPENDENCE See full prescribing informationforcomplete boxed warning. CNS stimulants, including methylphenidate hydrochloride tablets, other methylphenidate-containing products, and amphetamines, have a high potential for abuse and dependence ( 5.1 , 9.2 , 9.3 ). Assess the risk of abuse prior to prescribing, and monitor for signs of abuse and dependence while on therapy( 5.1 , 9.2 ).
+
+## PAROXETINE | Bryant Ranch Prepack | 0a0f8897 | eff 20250328
+PHRASE: WARNING: SUICIDAL THOUGHTS AND BEHAVIORS Selective serotonin reuptake
+BW: BOXED WARNING WARNING: SUICIDAL THOUGHTS AND BEHAVIORS Antidepressants increased the risk of suicidal thoughts and behaviors in pediatric and young adult patients in short-term studies. Closely monitor all antidepressant-treated patients for clinical worsening, and for emergence of suicidal thoughts and behaviors [see Warnings and Precautions ( 5.1 )]. Paroxetine is not approved for use in pediatric patients [see Use in Specific Populations ( 8.4 )]. WARNING: SUICIDAL THOUGHTS AND BEHAVIORS See full prescribing information for complete boxed warning. Increased risk of suicidal thoughts and behavior in pediatric and young adult patients taking antidepressants. Closely monitor all antidepressant-treated patients for clinical worsening and emergence of suicidal thoughts and behaviors. Paroxetine is not approved for use in pediatric patients. ( 5.1 , 8.4 )
+
+## PAROXETINE | NuCare Pharamceuticals, Inc. | 49dc055c | eff 20260202
+PHRASE: WARNING: SUICIDAL THOUGHTS AND BEHAVIORS Selective serotonin reuptake
+BW: BOXED WARNING WARNING: SUICIDAL THOUGHTS AND BEHAVIORS Antidepressants increased the risk of suicidal thoughts and behaviors in pediatric and young adult patients in short-term studies. Closely monitor all antidepressant-treated patients for clinical worsening, and for emergence of suicidal thoughts and behaviors [see Warnings and Precautions ( 5.1 )]. Paroxetine is not approved for use in pediatric patients [see Use in Specific Populations ( 8.4 )]. WARNING: SUICIDAL THOUGHTS AND BEHAVIORS See full prescribing information for complete boxed warning. Increased risk of suicidal thoughts and behavior in pediatric and young adult patients taking antidepressants. Closely monitor all antidepressant-treated patients for clinical worsening and emergence of suicidal thoughts and behaviors. Paroxetine is not approved for use in pediatric patients. ( 5.1 , 8.4 )
+
+## TRIAZOLAM | Zydus Lifesciences Limited | 4084da13 | eff 20240814
+PHRASE: WARNING: RISKS FROM CONCOMITANT USE WITH OPIOIDS; ABUSE
+BW: 
+
+## VENLAFAXINE HYDROCHLORIDE | Zydus Lifesciences Limited | 51334651 | eff 20240814
+PHRASE: Closely monitor all antidepressant-treated patients for clinical worsening
+BW: 
+
+## VENLAFAXINE HYDROCHLORIDE | Aurobindo Pharma Limited | b23637e5 | eff 20230821
+PHRASE: Closely monitor all antidepressant-treated patients for clinical worsening
+BW: Suicidality and Antidepressant Drugs Antidepressants increased the risk compared to placebo of suicidal thinking and behavior (suicidality) in children, adolescents, and young adults in short-term studies of Major Depressive Disorder (MDD) and other psychiatric disorders. Anyone considering the use of venlafaxine hydrochloride or any other antidepressant in a child, adolescent, or young adult must balance this risk with the clinical need. Short-term studies did not show an increase in the risk of suicidality with antidepressants compared to placebo in adults beyond age 24; there was a reduction in risk with antidepressants compared to placebo in adults aged 65 and older. Depression and certain other psychiatric disorders are themselves associated with increases in the risk of suicide. Patients of all ages who are started on antidepressant therapy should be monitored appropriately and obs
+

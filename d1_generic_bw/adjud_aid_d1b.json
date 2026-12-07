@@ -1,0 +1,1188 @@
+{
+ "G000": {
+  "event": "ALPRAZOLAM",
+  "probe": "abuse misuse and addiction",
+  "spl": [
+   {
+    "set_id": "34631dbf-f817-484d-8bcf-f8efa07178d7",
+    "eff": "20210101",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": ""
+   },
+   {
+    "set_id": "969acb29-3b5c-47ed-8f7d-a960a24e72e3",
+    "eff": "20210101",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": ""
+   }
+  ]
+ },
+ "G001": {
+  "event": "AMBRISENTAN",
+  "probe": "when pregnancy is detected discontinue",
+  "spl": [
+   {
+    "set_id": "0e3e3320-27ac-404f-9f01-3d82696e768a",
+    "eff": "20241125",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": ""
+   }
+  ]
+ },
+ "G002": {
+  "event": "AMBRISENTAN",
+  "probe": "when pregnancy is detected discontinue",
+  "spl": [
+   {
+    "set_id": "82e51c75-fb78-4ad3-8bce-5e0581d60014",
+    "eff": "20250421",
+    "in_bw": true,
+    "anywhere": true,
+    "bw_head": "warning embryo fetal toxicity ambrisentan is contraindicated for use during pregnancy because it may cause major birth defects if used by pregnant patients base"
+   },
+   {
+    "set_id": "a4978a54-1799-43d6-85dd-05fa9de0a5d7",
+    "eff": "20250430",
+    "in_bw": true,
+    "anywhere": true,
+    "bw_head": "warning embryo fetal toxicity ambrisentan is contraindicated for use during pregnancy because it may cause major birth defects if used by pregnant patients base"
+   },
+   {
+    "set_id": "a7dcdea4-d3da-4dc1-9193-6ebdb5b4e690",
+    "eff": "20251008",
+    "in_bw": true,
+    "anywhere": true,
+    "bw_head": "warning embryo fetal toxicity ambrisentan is contraindicated for use during pregnancy because it may cause major birth defects if used by pregnant patients base"
+   },
+   {
+    "set_id": "fda3e8b5-267b-4690-85c2-78626986245c",
+    "eff": "20251008",
+    "in_bw": true,
+    "anywhere": true,
+    "bw_head": "warning embryo fetal toxicity ambrisentan is contraindicated for use during pregnancy because it may cause major birth defects if used by pregnant patients base"
+   }
+  ]
+ },
+ "G003": {
+  "event": "AMBRISENTAN",
+  "probe": "when pregnancy is detected discontinue",
+  "spl": [
+   {
+    "set_id": "291a782a-77e1-8a8e-e1c8-2626f305c2b7",
+    "eff": "20260903",
+    "in_bw": true,
+    "anywhere": true,
+    "bw_head": "warning embryo fetal toxicity ambrisentan tablets are contraindicat ed for use during pregnancy because it may cause major birth defects if used by pregnant pat"
+   },
+   {
+    "set_id": "4396bab5-2851-62ef-e063-6294a90af76e",
+    "eff": "20260921",
+    "in_bw": true,
+    "anywhere": true,
+    "bw_head": "warning embryo fetal toxicity ambrisentan tablets are contraindicat ed for use during pregnancy because it may cause major birth defects if used by pregnant pat"
+   }
+  ]
+ },
+ "G004": {
+  "event": "AMBRISENTAN",
+  "probe": "when pregnancy is detected discontinue",
+  "spl": [
+   {
+    "set_id": "0e418384-cae1-47ae-ac5e-afc845d694f6",
+    "eff": "20250422",
+    "in_bw": true,
+    "anywhere": true,
+    "bw_head": "warning embryo fetal toxicity ambrisentan tablets are contraindicated for use during pregnancy because it may cause major birth defects if used by pregnant pati"
+   },
+   {
+    "set_id": "32549c43-f8ff-422c-b42d-ca0877e661cf",
+    "eff": "20250530",
+    "in_bw": true,
+    "anywhere": true,
+    "bw_head": "warning embryo fetal toxicity ambrisentan tablets are contraindicated for use during pregnancy because it may cause major birth defects if used by pregnant pati"
+   }
+  ]
+ },
+ "G005": {
+  "event": "AMBRISENTAN",
+  "probe": "when pregnancy is detected discontinue",
+  "spl": [
+   {
+    "set_id": "8080b009-361b-4505-b09a-0d91a0e4a2c0",
+    "eff": "20251205",
+    "in_bw": true,
+    "anywhere": true,
+    "bw_head": "warning embryo fetal toxicity ambrisentan tablets are contraindicated for use during pregnancy because they may cause major birth defects if used by pregnant pa"
+   }
+  ]
+ },
+ "G006": {
+  "event": "AMBRISENTAN",
+  "probe": "when pregnancy is detected discontinue",
+  "spl": [
+   {
+    "set_id": "e20ab2fe-bc9f-48a3-b15a-e4bc9532c2ac",
+    "eff": "20230110",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": "warning embryo fetal toxicity do not administer ambrisentan to a pregnant female because it may cause fetal harm ambrisentan is very likely to produce serious b"
+   }
+  ]
+ },
+ "G007": {
+  "event": "AMBRISENTAN",
+  "probe": "when pregnancy is detected discontinue",
+  "spl": [
+   {
+    "set_id": "37af3191-0ed3-4783-8747-065f1462f2d2",
+    "eff": "20260715",
+    "in_bw": true,
+    "anywhere": true,
+    "bw_head": "warning embryo fetal toxicity warning embryo fetal toxicity ambrisentan is contraindicated for use during pregnancy because it may cause major birth defects if "
+   },
+   {
+    "set_id": "6fc6032f-94dc-4067-8b24-01990ec99db0",
+    "eff": "20260105",
+    "in_bw": true,
+    "anywhere": true,
+    "bw_head": "warning embryo fetal toxicity warning embryo fetal toxicity ambrisentan is contraindicated for use during pregnancy because it may cause major birth defects if "
+   }
+  ]
+ },
+ "G008": {
+  "event": "ARSENIC TRIOXIDE",
+  "probe": "resume at reduced dose for qtc",
+  "spl": [
+   {
+    "set_id": "25e8295c-b5d9-4322-a093-d907ab1d1d35",
+    "eff": "20221105",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": ""
+   },
+   {
+    "set_id": "2ad7bb19-6152-4158-a179-2388e86a981f",
+    "eff": "20221105",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": ""
+   }
+  ]
+ },
+ "G009": {
+  "event": "ARSENIC TRIOXIDE",
+  "probe": "resume at reduced dose for qtc",
+  "spl": [
+   {
+    "set_id": "c99b01b4-67ff-4793-8375-fe3a21c6c9be",
+    "eff": "20230124",
+    "in_bw": true,
+    "anywhere": true,
+    "bw_head": "boxed warning differentiation syndrome patients with acute promyelocytic leukemia apl treated with arsenic trioxide injection have experienced differentiation s"
+   }
+  ]
+ },
+ "G010": {
+  "event": "ARSENIC TRIOXIDE",
+  "probe": "resume at reduced dose for qtc",
+  "spl": [
+   {
+    "set_id": "e1ad5d87-e65e-402f-86b5-e641fc4e61ab",
+    "eff": "20250221",
+    "in_bw": true,
+    "anywhere": true,
+    "bw_head": "boxed warning warning differentiation syndrome cardiac conduction abnormalities and encephalopathy including wernicke s differentiation syndrome patients with a"
+   },
+   {
+    "set_id": "e9d27f88-de82-4379-b143-4b94b3dd8bbe",
+    "eff": "20250221",
+    "in_bw": true,
+    "anywhere": true,
+    "bw_head": "boxed warning warning differentiation syndrome cardiac conduction abnormalities and encephalopathy including wernicke s differentiation syndrome patients with a"
+   }
+  ]
+ },
+ "G011": {
+  "event": "ARSENIC TRIOXIDE",
+  "probe": "resume at reduced dose for qtc",
+  "spl": [
+   {
+    "set_id": "3e1d2b63-ccb2-4e97-a009-5983eabf65e4",
+    "eff": "20250514",
+    "in_bw": true,
+    "anywhere": true,
+    "bw_head": "boxed warning warning differentiation syndrome cardiac conduction abnormalities and encephalopathy including wernicke s differentiation syndrome patients with a"
+   },
+   {
+    "set_id": "ae5cae02-ca57-4da5-8940-81253fdb8679",
+    "eff": "20250512",
+    "in_bw": true,
+    "anywhere": true,
+    "bw_head": "boxed warning warning differentiation syndrome cardiac conduction abnormalities and encephalopathy including wernicke s differentiation syndrome patients with a"
+   }
+  ]
+ },
+ "G012": {
+  "event": "ARSENIC TRIOXIDE",
+  "probe": "resume at reduced dose for qtc",
+  "spl": [
+   {
+    "set_id": "a9008658-c2dd-49f4-b1c4-26e232c81957",
+    "eff": "20220519",
+    "in_bw": true,
+    "anywhere": true,
+    "bw_head": "warning differentiation syndrome cardiac conduction abnormalities and encephalopathy differentiation syndrome patients with acute promyelocytic leukemia apl tre"
+   }
+  ]
+ },
+ "G013": {
+  "event": "ARSENIC TRIOXIDE",
+  "probe": "resume at reduced dose for qtc",
+  "spl": [
+   {
+    "set_id": "2a999752-f350-4eff-97e7-e7106dfa85b5",
+    "eff": "20250630",
+    "in_bw": true,
+    "anywhere": true,
+    "bw_head": "warning differentiation syndrome cardiac conduction abnormalities and encephalopathy including wernicke s differentiation syndrome patients with acute promyeloc"
+   },
+   {
+    "set_id": "2b2a7ed9-5ed3-42fc-b19b-d50700396233",
+    "eff": "20250303",
+    "in_bw": true,
+    "anywhere": true,
+    "bw_head": "warning differentiation syndrome cardiac conduction abnormalities and encephalopathy including wernicke s differentiation syndrome patients with acute promyeloc"
+   },
+   {
+    "set_id": "48388282-3768-4309-8982-2766cbc9fd59",
+    "eff": "20241007",
+    "in_bw": true,
+    "anywhere": true,
+    "bw_head": "warning differentiation syndrome cardiac conduction abnormalities and encephalopathy including wernicke s differentiation syndrome patients with acute promyeloc"
+   },
+   {
+    "set_id": "5845022e-8c01-451b-ae49-a28e58c5f845",
+    "eff": "20210723",
+    "in_bw": true,
+    "anywhere": true,
+    "bw_head": "warning differentiation syndrome cardiac conduction abnormalities and encephalopathy including wernicke s differentiation syndrome patients with acute promyeloc"
+   },
+   {
+    "set_id": "7fe0fe9f-e87b-44ab-b92c-9b3d23942063",
+    "eff": "20261020",
+    "in_bw": true,
+    "anywhere": true,
+    "bw_head": "warning differentiation syndrome cardiac conduction abnormalities and encephalopathy including wernicke s differentiation syndrome patients with acute promyeloc"
+   },
+   {
+    "set_id": "8849c8f9-ee41-4ccd-8a62-67b04e80a276",
+    "eff": "20240206",
+    "in_bw": true,
+    "anywhere": true,
+    "bw_head": "warning differentiation syndrome cardiac conduction abnormalities and encephalopathy including wernicke s differentiation syndrome patients with acute promyeloc"
+   },
+   {
+    "set_id": "a482eccd-8837-47ea-904d-2f2c294d10fa",
+    "eff": "20250821",
+    "in_bw": true,
+    "anywhere": true,
+    "bw_head": "warning differentiation syndrome cardiac conduction abnormalities and encephalopathy including wernicke s differentiation syndrome patients with acute promyeloc"
+   },
+   {
+    "set_id": "d1e2107c-26c3-40fc-978e-0ba5b84098ac",
+    "eff": "20261029",
+    "in_bw": true,
+    "anywhere": true,
+    "bw_head": "warning differentiation syndrome cardiac conduction abnormalities and encephalopathy including wernicke s differentiation syndrome patients with acute promyeloc"
+   }
+  ]
+ },
+ "G014": {
+  "event": "ARSENIC TRIOXIDE",
+  "probe": "resume at reduced dose for qtc",
+  "spl": [
+   {
+    "set_id": "3b007d59-99ad-409f-a71e-7f4e7d6f6b12",
+    "eff": "20230504",
+    "in_bw": true,
+    "anywhere": true,
+    "bw_head": "warning differentiation syndrome cardiac conduction abnormalities and encephalopathy including wernickes differentiation syndrome patients with acute promyelocy"
+   },
+   {
+    "set_id": "d921f52f-2f38-4300-ae40-31f00b3a500a",
+    "eff": "20231115",
+    "in_bw": true,
+    "anywhere": true,
+    "bw_head": "warning differentiation syndrome cardiac conduction abnormalities and encephalopathy including wernickes differentiation syndrome patients with acute promyelocy"
+   }
+  ]
+ },
+ "G015": {
+  "event": "ARSENIC TRIOXIDE",
+  "probe": "resume at reduced dose for qtc",
+  "spl": [
+   {
+    "set_id": "2cb52683-1e74-4831-a771-55a78536cfe5",
+    "eff": "20240912",
+    "in_bw": true,
+    "anywhere": true,
+    "bw_head": "warning differentiation syndrome cardiac conduction abnormalities andencephalopathy including wernicke s differentiation syndrome patients with acute promyelocy"
+   }
+  ]
+ },
+ "G016": {
+  "event": "ARSENIC TRIOXIDE",
+  "probe": "resume at reduced dose for qtc",
+  "spl": [
+   {
+    "set_id": "8dddfe9e-06bf-4983-9c55-71b19da8fcdc",
+    "eff": "20251107",
+    "in_bw": true,
+    "anywhere": true,
+    "bw_head": "warning differentiation syndrome cardiac conduction abnormalities and encephalopathy including wernicke s differentiation syndrome patients with acute promyeloc"
+   }
+  ]
+ },
+ "G017": {
+  "event": "BUPIVACAINE HYDROCHLORIDE",
+  "probe": "risk of cardiac arrest with use of",
+  "spl": [
+   {
+    "set_id": "3335dabe-66d5-440b-a59a-b62993030e0f",
+    "eff": "20230609",
+    "in_bw": false,
+    "anywhere": true,
+    "bw_head": ""
+   },
+   {
+    "set_id": "ada6a9bf-f7cb-035a-e053-2a95a90a6a3d",
+    "eff": "20230503",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": ""
+   }
+  ]
+ },
+ "G018": {
+  "event": "BUPIVACAINE HYDROCHLORIDE",
+  "probe": "risk of cardiac arrest with use of",
+  "spl": [
+   {
+    "set_id": "950d82b6-76a1-0c08-e053-2a95a90a3a92",
+    "eff": "20240620",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": "boxed warning boxed warning"
+   }
+  ]
+ },
+ "G019": {
+  "event": "BUPIVACAINE HYDROCHLORIDE",
+  "probe": "risk of cardiac arrest with use of",
+  "spl": [
+   {
+    "set_id": "3eefbefe-78ae-4f2d-9be6-3f79eadcff86",
+    "eff": "20200409",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": "the 0 75 concentration of bupivacaine hydrochloride is not recommended for obstetrical anesthesia there have been reports of cardiac arrest with difficult resus"
+   },
+   {
+    "set_id": "694926ac-aff0-aa1f-e053-2991aa0a9588",
+    "eff": "20230522",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": "the 0 75 concentration of bupivacaine hydrochloride is not recommended for obstetrical anesthesia there have been reports of cardiac arrest with difficult resus"
+   },
+   {
+    "set_id": "a60303c2-5217-41db-855b-83fa2a749da2",
+    "eff": "20221012",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": "the 0 75 concentration of bupivacaine hydrochloride is not recommended for obstetrical anesthesia there have been reports of cardiac arrest with difficult resus"
+   },
+   {
+    "set_id": "d1642239-4230-b679-e053-2a95a90a3b7c",
+    "eff": "20230502",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": "the 0 75 concentration of bupivacaine hydrochloride is not recommended for obstetrical anesthesia there have been reports of cardiac arrest with difficult resus"
+   }
+  ]
+ },
+ "G020": {
+  "event": "BUPIVACAINE HYDROCHLORIDE",
+  "probe": "risk of cardiac arrest with use of",
+  "spl": [
+   {
+    "set_id": "b6bfc04a-1868-4630-9ca1-8c027af97ce3",
+    "eff": "20241118",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": "the 0 75 concentration of sensorcaine injection is not recommended for obstetrical anesthesia there have been reports of cardiac arrest with difficult resuscita"
+   }
+  ]
+ },
+ "G021": {
+  "event": "BUPIVACAINE HYDROCHLORIDE AND EPINEPHRINE BITARTRATE",
+  "probe": "risk of cardiac arrest with use of",
+  "spl": [
+   {
+    "set_id": "b671015d-f620-4930-a890-5e27a40ae42f",
+    "eff": "20241125",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": "the 0 75 concentration of sensorcaine injection is not recommended for obstetrical anesthesia there have been reports of cardiac arrest with difficult resuscita"
+   }
+  ]
+ },
+ "G022": {
+  "event": "CHLORDIAZEPOXIDE HYDROCHLORIDE AND CLIDINIUM BROMIDE",
+  "probe": "abuse misuse and addiction",
+  "spl": [
+   {
+    "set_id": "a0d735c2-e7a9-4843-a78d-203c9598682d",
+    "eff": "20251210",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": "warning risks from concomitant use with opioids concomitant use of benzodiazepines and opioids may result in profound sedation respiratory depression coma and d"
+   }
+  ]
+ },
+ "G023": {
+  "event": "CITALOPRAM",
+  "probe": "warning suicidal thoughts and behaviors",
+  "spl": [
+   {
+    "set_id": "b3541f26-dc8d-6591-e053-2995a90a23d9",
+    "eff": "20241231",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": "boxed warning suicidality and antidepressant drugs antidepressants increased the risk compared to placebo of suicidal thinking and behavior suicidality in child"
+   }
+  ]
+ },
+ "G024": {
+  "event": "CITALOPRAM",
+  "probe": "warning suicidal thoughts and behaviors",
+  "spl": [
+   {
+    "set_id": "0867140e-a483-4bf7-8326-4a9730cc9d9d",
+    "eff": "20200422",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": "suicidality and antidepressant drugs antidepressants increased the risk compared to placebo of suicidal thinking and behavior suicidality in children adolescent"
+   },
+   {
+    "set_id": "3d70380f-ef97-4de9-a8f8-44ef9ba7e5a7",
+    "eff": "20200513",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": "suicidality and antidepressant drugs antidepressants increased the risk compared to placebo of suicidal thinking and behavior suicidality in children adolescent"
+   },
+   {
+    "set_id": "7307df53-d570-4e26-971d-e97522ccce7f",
+    "eff": "20260304",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": "suicidality and antidepressant drugs antidepressants increased the risk compared to placebo of suicidal thinking and behavior suicidality in children adolescent"
+   },
+   {
+    "set_id": "d05f4e71-95f3-4f22-8b01-b21e5c19e0f2",
+    "eff": "20180716",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": "suicidality and antidepressant drugs antidepressants increased the risk compared to placebo of suicidal thinking and behavior suicidality in children adolescent"
+   }
+  ]
+ },
+ "G025": {
+  "event": "CLONAZEPAM",
+  "probe": "abuse misuse and addiction",
+  "spl": [
+   {
+    "set_id": "254a03c9-070c-40e6-83ac-524c1aec3b6b",
+    "eff": "20240805",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": ""
+   },
+   {
+    "set_id": "263f99eb-9744-5601-e063-6394a90a47b1",
+    "eff": "20241114",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": ""
+   },
+   {
+    "set_id": "31a7ed52-48a6-1c87-e054-00144ff88e88",
+    "eff": "20250522",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": ""
+   },
+   {
+    "set_id": "4dcb6785-e16b-4692-89b3-f905979ca5ae",
+    "eff": "20221101",
+    "in_bw": false,
+    "anywhere": true,
+    "bw_head": ""
+   },
+   {
+    "set_id": "555061d4-276a-4716-e054-00144ff88e88",
+    "eff": "20241016",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": ""
+   },
+   {
+    "set_id": "56175c25-3fde-43ea-89bf-22dcf3278b6b",
+    "eff": "20221101",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": ""
+   },
+   {
+    "set_id": "5ae98718-9da5-4edc-8efb-67b212577548",
+    "eff": "20231018",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": ""
+   },
+   {
+    "set_id": "5f3a2f64-57ed-475c-9d8c-b2094bf1d79e",
+    "eff": "20231026",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": ""
+   },
+   {
+    "set_id": "63286201-4b79-45b8-8f48-7e21dadc1408",
+    "eff": "20210201",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": ""
+   },
+   {
+    "set_id": "66bf60fa-61ac-47a7-a081-36077af9007e",
+    "eff": "20241014",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": ""
+   },
+   {
+    "set_id": "6960e994-e9ea-4a4a-b674-7e6124d8b381",
+    "eff": "20230525",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": ""
+   },
+   {
+    "set_id": "7b0d716c-8f51-47a7-8bf2-07c6f9732a05",
+    "eff": "20240929",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": ""
+   },
+   {
+    "set_id": "96518266-8f75-4301-b8fd-d2995a7f486d",
+    "eff": "20240806",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": ""
+   },
+   {
+    "set_id": "a821f647-be5f-274c-e053-2a95a90a23ce",
+    "eff": "20250117",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": ""
+   },
+   {
+    "set_id": "b12661a6-2141-42a9-bcb0-c0aef81395ce",
+    "eff": "20240823",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": ""
+   },
+   {
+    "set_id": "b83009c2-26ed-45fa-819e-164cdac264e6",
+    "eff": "20240823",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": ""
+   },
+   {
+    "set_id": "c68420a9-b646-4a4f-99f7-43d652312eb0",
+    "eff": "20180214",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": ""
+   },
+   {
+    "set_id": "cc14bb7b-d0c8-4f41-bcd9-a0c860b45a43",
+    "eff": "20231018",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": ""
+   },
+   {
+    "set_id": "d65c9a1e-f2f4-46d2-9b28-ba0e5c67e542",
+    "eff": "20231001",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": ""
+   },
+   {
+    "set_id": "d732be07-6eb7-48f2-b6cd-28baad46aca5",
+    "eff": "20240109",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": ""
+   },
+   {
+    "set_id": "f06dc5fc-94e0-496e-bdf0-11f2b6ffc786",
+    "eff": "20240806",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": ""
+   },
+   {
+    "set_id": "f2662808-01c4-330c-e053-2a95a90aa335",
+    "eff": "20260224",
+    "in_bw": false,
+    "anywhere": true,
+    "bw_head": ""
+   }
+  ]
+ },
+ "G026": {
+  "event": "CLONAZEPAM",
+  "probe": "abuse misuse and addiction",
+  "spl": [
+   {
+    "set_id": "a4882077-694d-d46c-e053-2a95a90a217d",
+    "eff": "20240717",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": "warning risks from concomitant use with opioids concomitant use of benzodiazepines and opioids may result in profound sedation respiratory depression coma and d"
+   }
+  ]
+ },
+ "G027": {
+  "event": "CLONAZEPAM",
+  "probe": "abuse misuse and addiction",
+  "spl": [
+   {
+    "set_id": "429a15d1-1675-42cc-97f1-c49b03747416",
+    "eff": "20240109",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": "warning risks from concomitant use with opioids concomitant use of benzodiazepines and opioids may result in profound sedation respiratory depression coma and d"
+   }
+  ]
+ },
+ "G028": {
+  "event": "CLONAZEPAM",
+  "probe": "abuse misuse and addiction",
+  "spl": [
+   {
+    "set_id": "017534e6-49ff-45f3-b88f-2f34cf0cf8fd",
+    "eff": "20260102",
+    "in_bw": true,
+    "anywhere": true,
+    "bw_head": "warning risks from concomitant use with opioids abuse misuse and addiction and dependence and withdrawal reactions concomitant use of benzodiazepines and opioid"
+   },
+   {
+    "set_id": "19475112-60da-4d53-b330-70afe28ebaf3",
+    "eff": "20260716",
+    "in_bw": true,
+    "anywhere": true,
+    "bw_head": "warning risks from concomitant use with opioids abuse misuse and addiction and dependence and withdrawal reactions concomitant use of benzodiazepines and opioid"
+   },
+   {
+    "set_id": "2cdb55a7-54e4-17b6-e063-6294a90ac827",
+    "eff": "20250129",
+    "in_bw": true,
+    "anywhere": true,
+    "bw_head": "warning risks from concomitant use with opioids abuse misuse and addiction and dependence and withdrawal reactions concomitant use of benzodiazepines and opioid"
+   },
+   {
+    "set_id": "2e970dc2-cd78-bcdf-e063-6294a90ad3e0",
+    "eff": "20250220",
+    "in_bw": true,
+    "anywhere": true,
+    "bw_head": "warning risks from concomitant use with opioids abuse misuse and addiction and dependence and withdrawal reactions concomitant use of benzodiazepines and opioid"
+   },
+   {
+    "set_id": "30d674f9-f1b3-4c2d-a8e9-3bc8e476f1ec",
+    "eff": "20260625",
+    "in_bw": true,
+    "anywhere": true,
+    "bw_head": "warning risks from concomitant use with opioids abuse misuse and addiction and dependence and withdrawal reactions concomitant use of benzodiazepines and opioid"
+   },
+   {
+    "set_id": "401cb3c0-4a5b-4ff9-baea-53095e60263d",
+    "eff": "20240801",
+    "in_bw": true,
+    "anywhere": true,
+    "bw_head": "warning risks from concomitant use with opioids abuse misuse and addiction and dependence and withdrawal reactions concomitant use of benzodiazepines and opioid"
+   },
+   {
+    "set_id": "54789918-cc0c-7090-e063-6394a90aeba7",
+    "eff": "20260617",
+    "in_bw": true,
+    "anywhere": true,
+    "bw_head": "warning risks from concomitant use with opioids abuse misuse and addiction and dependence and withdrawal reactions concomitant use of benzodiazepines and opioid"
+   },
+   {
+    "set_id": "8891c5aa-f42a-4206-92b9-f0ed0631dfcb",
+    "eff": "20241023",
+    "in_bw": true,
+    "anywhere": true,
+    "bw_head": "warning risks from concomitant use with opioids abuse misuse and addiction and dependence and withdrawal reactions concomitant use of benzodiazepines and opioid"
+   },
+   {
+    "set_id": "8bb69bbe-07e1-4123-9b70-fde78d1d0a34",
+    "eff": "20260715",
+    "in_bw": true,
+    "anywhere": true,
+    "bw_head": "warning risks from concomitant use with opioids abuse misuse and addiction and dependence and withdrawal reactions concomitant use of benzodiazepines and opioid"
+   },
+   {
+    "set_id": "9c3b1b37-8bc0-427a-8c7a-14da7bd49a7f",
+    "eff": "20260818",
+    "in_bw": true,
+    "anywhere": true,
+    "bw_head": "warning risks from concomitant use with opioids abuse misuse and addiction and dependence and withdrawal reactions concomitant use of benzodiazepines and opioid"
+   },
+   {
+    "set_id": "c4b87c17-efcd-4b66-96e7-159a04c808b5",
+    "eff": "20260715",
+    "in_bw": true,
+    "anywhere": true,
+    "bw_head": "warning risks from concomitant use with opioids abuse misuse and addiction and dependence and withdrawal reactions concomitant use of benzodiazepines and opioid"
+   },
+   {
+    "set_id": "fa50aceb-a113-4c07-98e0-f1824d4ff30e",
+    "eff": "20260918",
+    "in_bw": true,
+    "anywhere": true,
+    "bw_head": "warning risks from concomitant use with opioids abuse misuse and addiction and dependence and withdrawal reactions concomitant use of benzodiazepines and opioid"
+   }
+  ]
+ },
+ "G029": {
+  "event": "CLONAZEPAM",
+  "probe": "abuse misuse and addiction",
+  "spl": [
+   {
+    "set_id": "f803fefc-69ff-4963-950b-48c13998bc2c",
+    "eff": "20260331",
+    "in_bw": true,
+    "anywhere": true,
+    "bw_head": "warning risks from concomitant use with opioids abuse misuse and addiction and dependence and withdrawal reactions concomitant use of benzodiazepines and opioid"
+   }
+  ]
+ },
+ "G030": {
+  "event": "DEXMETHYLPHENIDATE HYDROCHLORIDE",
+  "probe": "substance use disorder",
+  "spl": [
+   {
+    "set_id": "194bb3a5-5f6c-49e3-85ab-ac557b3f8bbd",
+    "eff": "20240110",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": "warning abuse and dependence cns stimulants including dexmethylphenidate hydrochloride other methylphenidate containing products and amphetamines have a high po"
+   },
+   {
+    "set_id": "f88da72d-c22f-413b-9dce-60871299b06a",
+    "eff": "20240110",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": "warning abuse and dependence cns stimulants including dexmethylphenidate hydrochloride other methylphenidate containing products and amphetamines have a high po"
+   },
+   {
+    "set_id": "f930af78-760b-42c7-af30-ffcc64c4d35d",
+    "eff": "20240605",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": "warning abuse and dependence cns stimulants including dexmethylphenidate hydrochloride other methylphenidate containing products and amphetamines have a high po"
+   }
+  ]
+ },
+ "G031": {
+  "event": "DEXMETHYLPHENIDATE HYDROCHLORIDE",
+  "probe": "substance use disorder",
+  "spl": [
+   {
+    "set_id": "830df993-db01-40df-beef-90af6b86f561",
+    "eff": "20240716",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": "warning abuse and dependence warning abuse and dependence cns stimulants including dexmethylphenidate hydrochloride other methylphenidate containing products an"
+   }
+  ]
+ },
+ "G032": {
+  "event": "HYDROXYUREA",
+  "probe": "bone marrow function is markedly depressed",
+  "spl": [
+   {
+    "set_id": "1b42f2b4-3880-e7a9-e063-6294a90a5fd0",
+    "eff": "20241125",
+    "in_bw": false,
+    "anywhere": true,
+    "bw_head": ""
+   },
+   {
+    "set_id": "44fd5379-5fb0-ff62-e063-6294a90ac792",
+    "eff": "20251202",
+    "in_bw": false,
+    "anywhere": true,
+    "bw_head": ""
+   },
+   {
+    "set_id": "4c4e1c2f-2143-44f3-8825-aeba42e755e4",
+    "eff": "20241029",
+    "in_bw": false,
+    "anywhere": true,
+    "bw_head": ""
+   },
+   {
+    "set_id": "4cd244d4-bd4a-41c8-b072-c2135787d412",
+    "eff": "20240430",
+    "in_bw": false,
+    "anywhere": true,
+    "bw_head": ""
+   },
+   {
+    "set_id": "862583ff-6d5c-3f7d-e3bd-352fb0400928",
+    "eff": "20251015",
+    "in_bw": false,
+    "anywhere": true,
+    "bw_head": ""
+   },
+   {
+    "set_id": "9752a347-b42c-44d5-8fd1-c538f7f239dc",
+    "eff": "20240923",
+    "in_bw": false,
+    "anywhere": true,
+    "bw_head": ""
+   },
+   {
+    "set_id": "9e1bdd4b-043a-4cf6-b1ff-8de49e02b7a6",
+    "eff": "20260507",
+    "in_bw": false,
+    "anywhere": true,
+    "bw_head": ""
+   },
+   {
+    "set_id": "b9514ae5-79ae-4cc2-9d7f-c8f7806d1694",
+    "eff": "20240530",
+    "in_bw": false,
+    "anywhere": true,
+    "bw_head": ""
+   },
+   {
+    "set_id": "c84a2241-6c05-480f-8a5b-049e08c27d73",
+    "eff": "20260302",
+    "in_bw": false,
+    "anywhere": true,
+    "bw_head": ""
+   },
+   {
+    "set_id": "e76fd60e-7644-48c5-9857-3608a045000b",
+    "eff": "20260527",
+    "in_bw": false,
+    "anywhere": true,
+    "bw_head": ""
+   }
+  ]
+ },
+ "G033": {
+  "event": "IOHEXOL",
+  "probe": "iodine concentrations and presentations",
+  "spl": [
+   {
+    "set_id": "ff9456ef-c45a-450d-9004-a684af2bcc59",
+    "eff": "20260630",
+    "in_bw": true,
+    "anywhere": true,
+    "bw_head": "warning risks associated with intrathecal administration of iohexol injection 140 mg iodine ml and 350 mg iodine ml use only the iohexol iodine concentrations a"
+   }
+  ]
+ },
+ "G034": {
+  "event": "METHOTREXATE",
+  "probe": "embryo fetal toxicity including fetal death",
+  "spl": [
+   {
+    "set_id": "63bb6fbf-dd59-4edc-af8f-d0c397ca1262",
+    "eff": "20261102",
+    "in_bw": true,
+    "anywhere": true,
+    "bw_head": "warning embryo fetal toxicity hypersensitivity reactions benzyl alcohol toxicity and other serious adverse reactions methotrexate injection can cause embryo fet"
+   }
+  ]
+ },
+ "G035": {
+  "event": "METHOTREXATE",
+  "probe": "embryo fetal toxicity including fetal death",
+  "spl": [
+   {
+    "set_id": "a63364d5-4dfa-49d7-8a5e-c8959ae1d37a",
+    "eff": "20261028",
+    "in_bw": true,
+    "anywhere": true,
+    "bw_head": "warning embryo fetal toxicity hypersensitivity reactions benzyl alcohol toxicity andother serious adverse reactions methotrexate injection can cause embryo feta"
+   },
+   {
+    "set_id": "e98b2abd-8068-482e-9ce3-1ab262f0838e",
+    "eff": "20260416",
+    "in_bw": true,
+    "anywhere": true,
+    "bw_head": "warning embryo fetal toxicity hypersensitivity reactions benzyl alcohol toxicity andother serious adverse reactions methotrexate injection can cause embryo feta"
+   }
+  ]
+ },
+ "G036": {
+  "event": "METHYLPHENIDATE HYDROCHLORIDE",
+  "probe": "substance use disorder",
+  "spl": [
+   {
+    "set_id": "45ebb59c-9603-4df6-b1be-3295ba2db1e7",
+    "eff": "20210129",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": ""
+   },
+   {
+    "set_id": "b49863bd-20ba-44d5-8dab-96fcbd276a5c",
+    "eff": "20240110",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": ""
+   }
+  ]
+ },
+ "G037": {
+  "event": "METHYLPHENIDATE HYDROCHLORIDE",
+  "probe": "substance use disorder",
+  "spl": [
+   {
+    "set_id": "59de488c-c3f8-415d-9e9f-9102c090aac8",
+    "eff": "20230202",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": "drug abuse and dependence methylphenidate hcl oral solution should be given cautiously to emotionally unstable patients such as those with a history of drug dep"
+   }
+  ]
+ },
+ "G038": {
+  "event": "METHYLPHENIDATE HYDROCHLORIDE",
+  "probe": "substance use disorder",
+  "spl": [
+   {
+    "set_id": "5fa3da25-13aa-4ee3-acf5-cd505f4688d0",
+    "eff": "20211229",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": "warning abuse and dependence cns stimulants including methylphenidate hydrochloride oral solution other methylphenidate containing products and amphetamines hav"
+   }
+  ]
+ },
+ "G039": {
+  "event": "TRIAZOLAM",
+  "probe": "abuse misuse and addiction",
+  "spl": [
+   {
+    "set_id": "4084da13-5825-4399-ad69-de701508c71d",
+    "eff": "20240814",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": ""
+   }
+  ]
+ },
+ "G040": {
+  "event": "VENLAFAXINE HYDROCHLORIDE",
+  "probe": "closely monitor all antidepressant treated patients",
+  "spl": [
+   {
+    "set_id": "1349bace-d2cb-4c8f-8cbd-c09e67a2ca1b",
+    "eff": "20230519",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": ""
+   },
+   {
+    "set_id": "1be1be3a-304b-4e31-8732-335247029191",
+    "eff": "20230928",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": ""
+   }
+  ]
+ },
+ "G041": {
+  "event": "VENLAFAXINE HYDROCHLORIDE",
+  "probe": "closely monitor all antidepressant treated patients",
+  "spl": [
+   {
+    "set_id": "7f224c88-9425-9ef0-01bc-dcf3bdafbd89",
+    "eff": "20260116",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": "antidepressants increased the risk of suicidal thoughts and behavior in children adolescents and young adults in short term studies these studies did not show a"
+   }
+  ]
+ },
+ "G042": {
+  "event": "VENLAFAXINE HYDROCHLORIDE",
+  "probe": "closely monitor all antidepressant treated patients",
+  "spl": [
+   {
+    "set_id": "613658d3-7eb5-4822-961f-f4c6f6b2a2c1",
+    "eff": "20241001",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": "suicidality and antidepressant drugs antidepressants increased the risk compared to placebo of suicidal thinking and behavior suicidality in children adolescent"
+   },
+   {
+    "set_id": "9f697c00-f5ec-454a-a66c-503aef5fc609",
+    "eff": "20241001",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": "suicidality and antidepressant drugs antidepressants increased the risk compared to placebo of suicidal thinking and behavior suicidality in children adolescent"
+   },
+   {
+    "set_id": "adeba7dd-bd15-4d8f-b703-24c3a208e740",
+    "eff": "20241001",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": "suicidality and antidepressant drugs antidepressants increased the risk compared to placebo of suicidal thinking and behavior suicidality in children adolescent"
+   }
+  ]
+ },
+ "G043": {
+  "event": "VENLAFAXINE HYDROCHLORIDE",
+  "probe": "closely monitor all antidepressant treated patients",
+  "spl": [
+   {
+    "set_id": "7027be98-61d6-a986-c9df-60ceef5f7ff0",
+    "eff": "20181206",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": "warning suicidal thoughts and behaviors a n tidepressants increased the risk of suicidal thoughts and behavior in children adolescents and young adults in short"
+   }
+  ]
+ },
+ "G044": {
+  "event": "VENLAFAXINE HYDROCHLORIDE",
+  "probe": "closely monitor all antidepressant treated patients",
+  "spl": [
+   {
+    "set_id": "18e77a42-6552-4042-9ed3-046c94f4f921",
+    "eff": "20220601",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": "warning suicidal thoughts and behaviors antidepressants increased the risk of suicidal thoughts and behavior in children adolescents and young adults in short t"
+   },
+   {
+    "set_id": "52319578-f7cc-4b87-b532-f341854e40b4",
+    "eff": "20230722",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": "warning suicidal thoughts and behaviors antidepressants increased the risk of suicidal thoughts and behavior in children adolescents and young adults in short t"
+   },
+   {
+    "set_id": "8906ed5a-f69c-0eac-e053-2995a90ae600",
+    "eff": "20241120",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": "warning suicidal thoughts and behaviors antidepressants increased the risk of suicidal thoughts and behavior in children adolescents and young adults in short t"
+   },
+   {
+    "set_id": "8f9d3d30-e9a6-6c85-e053-2a95a90a5524",
+    "eff": "20240619",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": "warning suicidal thoughts and behaviors antidepressants increased the risk of suicidal thoughts and behavior in children adolescents and young adults in short t"
+   },
+   {
+    "set_id": "922388b3-fc1c-46c6-b314-9049bd042df7",
+    "eff": "20230601",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": "warning suicidal thoughts and behaviors antidepressants increased the risk of suicidal thoughts and behavior in children adolescents and young adults in short t"
+   },
+   {
+    "set_id": "9d38eac0-9d64-1274-e053-2995a90a189a",
+    "eff": "20240620",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": "warning suicidal thoughts and behaviors antidepressants increased the risk of suicidal thoughts and behavior in children adolescents and young adults in short t"
+   },
+   {
+    "set_id": "aaa14e95-904e-45c6-be4d-c94167b20300",
+    "eff": "20220701",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": "warning suicidal thoughts and behaviors antidepressants increased the risk of suicidal thoughts and behavior in children adolescents and young adults in short t"
+   },
+   {
+    "set_id": "c0fa9a3b-692e-2c2e-e053-2995a90aa83a",
+    "eff": "20260305",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": "warning suicidal thoughts and behaviors antidepressants increased the risk of suicidal thoughts and behavior in children adolescents and young adults in short t"
+   },
+   {
+    "set_id": "df7e0982-3eb0-4bdf-8f7f-4f4a48476ed7",
+    "eff": "20231124",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": "warning suicidal thoughts and behaviors antidepressants increased the risk of suicidal thoughts and behavior in children adolescents and young adults in short t"
+   },
+   {
+    "set_id": "e901e476-58bd-4204-baaa-a4634ae65ab3",
+    "eff": "20201118",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": "warning suicidal thoughts and behaviors antidepressants increased the risk of suicidal thoughts and behavior in children adolescents and young adults in short t"
+   },
+   {
+    "set_id": "f7a9741b-2dd3-d8f3-e053-6294a90a4d73",
+    "eff": "20241231",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": "warning suicidal thoughts and behaviors antidepressants increased the risk of suicidal thoughts and behavior in children adolescents and young adults in short t"
+   }
+  ]
+ },
+ "G045": {
+  "event": "VENLAFAXINE HYDROCHLORIDE",
+  "probe": "closely monitor all antidepressant treated patients",
+  "spl": [
+   {
+    "set_id": "6cb943a8-5972-292f-e053-2991aa0ae3ee",
+    "eff": "20240610",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": "warning suicidal thoughts and behaviors see full prescribing information for complete boxed warning increased risk of suicidal thinking and behavior in children"
+   },
+   {
+    "set_id": "f02cc6e8-186f-46e8-9675-70fd55d002c4",
+    "eff": "20230330",
+    "in_bw": false,
+    "anywhere": false,
+    "bw_head": "warning suicidal thoughts and behaviors see full prescribing information for complete boxed warning increased risk of suicidal thinking and behavior in children"
+   }
+  ]
+ }
+}

@@ -1,0 +1,6037 @@
+{
+ "ANDA209713": [
+  {
+   "dosage_form": null,
+   "effective_time": "20240523",
+   "generic_name": [
+    "LEVOTHYROXINE SODIUM"
+   ],
+   "has_bw": true,
+   "id": "1922dbd9-96de-8652-e063-6294a90a0afe",
+   "manufacturer": [
+    "DIRECT RX"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "a5f15022-1166-09fe-e053-2a95a90aa218"
+  }
+ ],
+ "BLA022575": [
+  {
+   "dosage_form": null,
+   "effective_time": "20241126",
+   "generic_name": [
+    "VELAGLUCERASE ALFA"
+   ],
+   "has_bw": true,
+   "id": "27f96d8e-a6e0-4743-a76c-00f979bfb5f7",
+   "manufacturer": [
+    "Takeda Pharmaceuticals America, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAVENOUS"
+   ],
+   "set_id": "ca02f7a4-ae4f-43c1-a06a-259fe4fcf9cf"
+  }
+ ],
+ "BLA103705": [
+  {
+   "dosage_form": null,
+   "effective_time": "20250106",
+   "generic_name": [
+    "RITUXIMAB"
+   ],
+   "has_bw": true,
+   "id": "3a716937-c2af-4bf9-976c-c34746b22ff0",
+   "manufacturer": [
+    "Genentech, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAVENOUS"
+   ],
+   "set_id": "b172773b-3905-4a1c-ad95-bab4b6126563"
+  }
+ ],
+ "BLA103948": [
+  {
+   "dosage_form": null,
+   "effective_time": "20251105",
+   "generic_name": [
+    "ALEMTUZUMAB"
+   ],
+   "has_bw": true,
+   "id": "db03295a-9939-43bb-92c5-768721d27a8b",
+   "manufacturer": [
+    "Genzyme Corporation"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAVENOUS"
+   ],
+   "set_id": "4f5f7255-7abc-4328-bd1a-ceaf139ef3e0"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20251103",
+   "generic_name": [
+    "ALEMTUZUMAB"
+   ],
+   "has_bw": true,
+   "id": "e9b870b2-1ea2-433f-991a-721c3cf582b1",
+   "manufacturer": [
+    "Genzyme Corporation"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAVENOUS"
+   ],
+   "set_id": "6236b0bc-82e9-4447-9a78-f57d94770269"
+  }
+ ],
+ "BLA103964": [
+  {
+   "dosage_form": null,
+   "effective_time": "20261016",
+   "generic_name": [
+    "PEGINTERFERON ALFA-2A"
+   ],
+   "has_bw": true,
+   "id": "5df7144e-dde3-c0ef-e063-6394a90a99c7",
+   "manufacturer": [
+    "pharmaand GmbH"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "SUBCUTANEOUS"
+   ],
+   "set_id": "d9290e5b-6d40-2318-e053-2995a90a9916"
+  }
+ ],
+ "BLA103979": [
+  {
+   "dosage_form": null,
+   "effective_time": "20250822",
+   "generic_name": [
+    "AGALSIDASE BETA"
+   ],
+   "has_bw": true,
+   "id": "9b786f81-f4d8-4bc6-8f5f-68adbbfb60d1",
+   "manufacturer": [
+    "Genzyme Corporation"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAVENOUS"
+   ],
+   "set_id": "988513ab-b06f-4dd0-93f7-d2d4531dcce4"
+  }
+ ],
+ "BLA125058": [
+  {
+   "dosage_form": null,
+   "effective_time": "20260911",
+   "generic_name": [
+    "LARONIDASE"
+   ],
+   "has_bw": true,
+   "id": "c37ec1bf-5497-45ca-a204-915b91bff0f6",
+   "manufacturer": [
+    "Genzyme Corporation"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAVENOUS"
+   ],
+   "set_id": "a80ac249-cae4-41f3-88bb-344088b20e60"
+  }
+ ],
+ "BLA125084": [
+  {
+   "dosage_form": null,
+   "effective_time": "20260416",
+   "generic_name": [
+    "CETUXIMAB"
+   ],
+   "has_bw": true,
+   "id": "1cd448bd-5230-450c-ad4c-359e6d54cd2b",
+   "manufacturer": [
+    "ImClone LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAVENOUS"
+   ],
+   "set_id": "8bc6397e-4bd8-4d37-a007-a327e4da34d9"
+  }
+ ],
+ "BLA125085": [
+  {
+   "dosage_form": null,
+   "effective_time": "20250106",
+   "generic_name": [
+    "BEVACIZUMAB"
+   ],
+   "has_bw": false,
+   "id": "8debebf6-af94-4ba7-8d67-c801f4ea27eb",
+   "manufacturer": [
+    "Genentech, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAVENOUS"
+   ],
+   "set_id": "939b5d1f-9fb2-4499-80ef-0607aa6b114e"
+  }
+ ],
+ "BLA125104": [
+  {
+   "dosage_form": null,
+   "effective_time": "20261009",
+   "generic_name": [
+    "NATALIZUMAB"
+   ],
+   "has_bw": true,
+   "id": "f9d13db7-cf1c-44b8-85fa-54d58261fe53",
+   "manufacturer": [
+    "Biogen Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAVENOUS"
+   ],
+   "set_id": "c5fdde91-1989-4dd2-9129-4f3323ea2962"
+  }
+ ],
+ "BLA125117": [
+  {
+   "dosage_form": null,
+   "effective_time": "20240918",
+   "generic_name": [
+    "GALSULFASE"
+   ],
+   "has_bw": true,
+   "id": "02482a8a-8333-4e9c-a9dc-ff7780f40363",
+   "manufacturer": [
+    "BioMarin Pharmaceutical Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAVENOUS"
+   ],
+   "set_id": "59341250-deac-ed71-3823-a4f5d64dbd77"
+  }
+ ],
+ "BLA125166": [
+  {
+   "dosage_form": null,
+   "effective_time": "20260708",
+   "generic_name": [
+    "ECULIZUMAB"
+   ],
+   "has_bw": true,
+   "id": "acc88f23-0e1f-44f9-be2f-059565a5e25e",
+   "manufacturer": [
+    "Alexion Pharmaceuticals Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAVENOUS"
+   ],
+   "set_id": "ebcd67fa-b4d1-4a22-b33d-ee8bf6b9c722"
+  }
+ ],
+ "BLA125291": [
+  {
+   "dosage_form": null,
+   "effective_time": "20250110",
+   "generic_name": [
+    "ALGLUCOSIDASE ALFA"
+   ],
+   "has_bw": true,
+   "id": "26b8bca9-7139-453b-afaa-2474ca711fc2",
+   "manufacturer": [
+    "Genzyme Corporation"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAVENOUS"
+   ],
+   "set_id": "d6bfbc45-2d34-439e-8aad-59ee2d53d4df"
+  }
+ ],
+ "BLA125293": [
+  {
+   "dosage_form": null,
+   "effective_time": "20261102",
+   "generic_name": [
+    "PEGLOTICASE"
+   ],
+   "has_bw": true,
+   "id": "49d36b89-e57e-4d9e-92ca-4b3176fa612d",
+   "manufacturer": [
+    "Horizon Therapeutics USA, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAVENOUS"
+   ],
+   "set_id": "6e566303-d93a-4130-b764-25749829aa95"
+  }
+ ],
+ "BLA125349": [
+  {
+   "dosage_form": null,
+   "effective_time": "20260828",
+   "generic_name": [
+    "RAXIBACUMAB"
+   ],
+   "has_bw": true,
+   "id": "5b24ce09-93c6-115b-e063-6394a90aa9f2",
+   "manufacturer": [
+    "Emergent BioDefense Operations Lansing"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAVENOUS"
+   ],
+   "set_id": "f6927e91-bb46-47b3-ab66-f9d8a9d7b12a"
+  }
+ ],
+ "BLA125418": [
+  {
+   "dosage_form": null,
+   "effective_time": "20251006",
+   "generic_name": [
+    "ZIV-AFLIBERCEPT"
+   ],
+   "has_bw": false,
+   "id": "14431dcb-cda7-4ae4-aa2b-6480d6ac459f",
+   "manufacturer": [
+    "sanofi-aventis U.S. LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAVENOUS"
+   ],
+   "set_id": "f6725df6-50ee-4b0a-b900-d02ba634395d"
+  }
+ ],
+ "BLA125427": [
+  {
+   "dosage_form": null,
+   "effective_time": "20260401",
+   "generic_name": [
+    "ADO-TRASTUZUMAB EMTANSINE"
+   ],
+   "has_bw": true,
+   "id": "27ab596b-f625-4866-b65a-54508ffce760",
+   "manufacturer": [
+    "Genentech, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAVENOUS"
+   ],
+   "set_id": "23f3c1f4-0fc8-4804-a9e3-04cf25dd302e"
+  }
+ ],
+ "BLA125513": [
+  {
+   "dosage_form": null,
+   "effective_time": "20251212",
+   "generic_name": [
+    "ASFOTASE ALFA"
+   ],
+   "has_bw": true,
+   "id": "404d99e5-991e-4353-bb9f-29dfa00a43b3",
+   "manufacturer": [
+    "Alexion Pharmaceuticals, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "SUBCUTANEOUS"
+   ],
+   "set_id": "3387574f-5eaa-4501-a71d-4cbfbd563031"
+  }
+ ],
+ "BLA125516": [
+  {
+   "dosage_form": null,
+   "effective_time": "20260706",
+   "generic_name": [
+    "DINUTUXIMAB"
+   ],
+   "has_bw": true,
+   "id": "27169364-7492-47e7-b2f5-7dc7d20e36a7",
+   "manufacturer": [
+    "United Therapeutics Corporation"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAVENOUS"
+   ],
+   "set_id": "d66bdf0d-9d65-45de-ae5b-a58617c27492"
+  }
+ ],
+ "BLA125545": [
+  {
+   "dosage_form": null,
+   "effective_time": "20250622",
+   "generic_name": [
+    "EPOETIN ALFA-EPBX"
+   ],
+   "has_bw": true,
+   "id": "a2e74269-0093-454f-963e-35c7c2f4f1ba",
+   "manufacturer": [
+    "Pfizer Laboratories Div Pfizer Inc"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAVENOUS",
+    "SUBCUTANEOUS"
+   ],
+   "set_id": "3af26b0d-8ad0-44e1-a538-8bdb5ab39374"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20250622",
+   "generic_name": [
+    "EPOETIN ALFA-EPBX"
+   ],
+   "has_bw": true,
+   "id": "5626304b-344f-4155-9afa-d7cfe733d819",
+   "manufacturer": [
+    "Vifor (International) Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAVENOUS",
+    "SUBCUTANEOUS"
+   ],
+   "set_id": "e6e4dd0c-25ca-40b2-ba6b-6138a68621fe"
+  }
+ ],
+ "BLA125561": [
+  {
+   "dosage_form": null,
+   "effective_time": "20261023",
+   "generic_name": [
+    "SEBELIPASE ALFA"
+   ],
+   "has_bw": true,
+   "id": "d31fb20e-0978-407f-8e73-5b64a2897e36",
+   "manufacturer": [
+    "Alexion Pharmaceuticals Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAVENOUS"
+   ],
+   "set_id": "83a77b9d-42f0-4645-8420-786285da7326"
+  }
+ ],
+ "BLA761052": [
+  {
+   "dosage_form": null,
+   "effective_time": "20240805",
+   "generic_name": [
+    "CERLIPONASE ALFA"
+   ],
+   "has_bw": true,
+   "id": "1ebeb049-90ec-42ff-9361-b6fa38d79515",
+   "manufacturer": [
+    "BioMarin Pharmaceutical Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [],
+   "set_id": "485ab3c5-0359-4878-872f-2fe1e7df4047"
+  }
+ ],
+ "BLA761108": [
+  {
+   "dosage_form": null,
+   "effective_time": "20261029",
+   "generic_name": [
+    "RAVULIZUMAB"
+   ],
+   "has_bw": true,
+   "id": "d58a5077-e563-4aad-990b-82303eedf048",
+   "manufacturer": [
+    "Alexion Pharmaceuticals Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAVENOUS"
+   ],
+   "set_id": "a9a590d9-0217-43c7-908d-e62a71279791"
+  }
+ ],
+ "BLA761261": [
+  {
+   "dosage_form": null,
+   "effective_time": "20251211",
+   "generic_name": [
+    "OLIPUDASE ALFA-RPCP"
+   ],
+   "has_bw": true,
+   "id": "ce8d4153-ce95-43c4-9672-e1e951ebcdaa",
+   "manufacturer": [
+    "Genzyme Corporation"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAVENOUS"
+   ],
+   "set_id": "01a910ee-a33e-4be3-ac41-322d64c34311"
+  }
+ ],
+ "NDA010187": [
+  {
+   "dosage_form": null,
+   "effective_time": "20250205",
+   "generic_name": [
+    "METHYLPHENIDATE HYDROCHLORIDE"
+   ],
+   "has_bw": true,
+   "id": "3cf2c541-a65c-4651-ab30-3451a5581f8f",
+   "manufacturer": [
+    "Sandoz Inc"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "d6fb2750-cdab-4749-ba0d-7534840a5892"
+  }
+ ],
+ "NDA012750": [
+  {
+   "dosage_form": null,
+   "effective_time": "20230113",
+   "generic_name": [
+    "CHLORDIAZEPOXIDE HYDROCHLORIDE AND CLIDINIUM BROMIDE"
+   ],
+   "has_bw": true,
+   "id": "98fd8b52-2fc3-4540-8333-75b5c853aee2",
+   "manufacturer": [
+    "Bausch Health US, LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "f99ebf66-f207-4a97-9666-4da1d72b061c"
+  }
+ ],
+ "NDA016295": [
+  {
+   "dosage_form": null,
+   "effective_time": "20250912",
+   "generic_name": [
+    "HYDROXYUREA"
+   ],
+   "has_bw": true,
+   "id": "3feae4e9-790a-41c7-94df-6baf3ec503ff",
+   "manufacturer": [
+    "Waylis Therapeutics LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "4ad13dc6-a2ab-4308-96b3-7c642c92cc23"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20260126",
+   "generic_name": [
+    "HYDROXYUREA"
+   ],
+   "has_bw": false,
+   "id": "936d1231-1661-44c9-9eb9-0de1d3bf48cb",
+   "manufacturer": [
+    "H2-Pharma LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "6053c775-68de-45e4-9af9-33b18fd0e140"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20250915",
+   "generic_name": [
+    "HYDROXYUREA"
+   ],
+   "has_bw": false,
+   "id": "d30874b9-8639-44b3-a91b-4fcce90ca484",
+   "manufacturer": [
+    "Waylis Therapeutics LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "8d41152f-a98a-4abc-afdf-a909012434a0"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20260126",
+   "generic_name": [
+    "HYDROXYUREA"
+   ],
+   "has_bw": true,
+   "id": "f57fbea0-8124-4877-b7c6-f1b154d8c659",
+   "manufacturer": [
+    "H2-Pharma LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "a9494409-3571-4a81-9ad3-15ef7cb636a2"
+  }
+ ],
+ "NDA016885": [
+  {
+   "dosage_form": null,
+   "effective_time": "20260303",
+   "generic_name": [
+    "MITOTANE"
+   ],
+   "has_bw": true,
+   "id": "58257b74-15bb-d5d5-e063-6394a90accc7",
+   "manufacturer": [
+    "ESTEVE PHARMACEUTICALS, S.A."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "4046a224-8832-daa2-e063-6294a90a11d7"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20251008",
+   "generic_name": [
+    "MITOTANE"
+   ],
+   "has_bw": true,
+   "id": "40a4cc96-c834-c03b-e063-6394a90a01d1",
+   "manufacturer": [
+    "HRA Pharma Rare Diseases"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "f0cd76e9-460c-450e-b094-172e636f340a"
+  }
+ ],
+ "NDA016964": [
+  {
+   "dosage_form": null,
+   "effective_time": "20260624",
+   "generic_name": [
+    "BUPIVACAINE HYDROCHLORIDE"
+   ],
+   "has_bw": false,
+   "id": "f409e143-4846-458d-8e71-092dc985b15e",
+   "manufacturer": [
+    "Henry Schein, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "EPIDURAL",
+    "INTRACAUDAL",
+    "PERINEURAL"
+   ],
+   "set_id": "2c6f9b85-e783-4ad4-a804-a0ff1a32ec2c"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20260630",
+   "generic_name": [
+    "BUPIVACAINE HYDROCHLORIDE"
+   ],
+   "has_bw": true,
+   "id": "230b8bfd-7c0f-4d70-8229-93c3a67eda86",
+   "manufacturer": [
+    "Henry Schein, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "EPIDURAL",
+    "INFILTRATION",
+    "INTRACAUDAL",
+    "PERINEURAL"
+   ],
+   "set_id": "562f4499-f3b7-4d9e-b022-61172176c883"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20261023",
+   "generic_name": [
+    "BUPIVACAINE HYDROCHLORIDE",
+    "BUPIVACAINE HYDROCHLORIDE AND EPINEPHRINE BITARTRATE"
+   ],
+   "has_bw": true,
+   "id": "b57ce3de-b2db-496b-99f8-3f42c637c5ea",
+   "manufacturer": [
+    "Hospira, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "PERINEURAL",
+    "EPIDURAL",
+    "INTRACAUDAL",
+    "INFILTRATION",
+    "RETROBULBAR"
+   ],
+   "set_id": "67578b56-7540-487e-1fba-481255620e78"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20260126",
+   "generic_name": [
+    "BUPIVACINE HYDROCHLORIDE"
+   ],
+   "has_bw": false,
+   "id": "fc5fd272-2b75-47c6-a1cd-7201ca102030",
+   "manufacturer": [
+    "Henry Schein, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "EPIDURAL",
+    "INTRACAUDAL",
+    "PERINEURAL"
+   ],
+   "set_id": "7d94e8e0-0d1e-4af3-973a-a480d7d51737"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20240202",
+   "generic_name": [
+    "BUPIVACAINE HYDROCHLORIDE AND EPINEPHRINE"
+   ],
+   "has_bw": true,
+   "id": "14ec85dc-0263-44d1-9267-66fa072cff8d",
+   "manufacturer": [
+    "Hospira, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "EPIDURAL",
+    "INFILTRATION",
+    "INTRACAUDAL",
+    "PERINEURAL"
+   ],
+   "set_id": "93cf0914-de08-4ec6-8f8c-d663243b9958"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20260128",
+   "generic_name": [
+    "BUPIVACAINE HYDROCHLORIDE AND EPINEPHRINE BITARTRATE"
+   ],
+   "has_bw": true,
+   "id": "2950b33e-2ee2-4f43-9c08-3c5edef9caae",
+   "manufacturer": [
+    "Henry Schein, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "EPIDURAL",
+    "INFILTRATION",
+    "INTRACAUDAL",
+    "PERINEURAL"
+   ],
+   "set_id": "d0d51133-882c-4f9e-ba1c-f037226305a1"
+  }
+ ],
+ "NDA017078": [
+  {
+   "dosage_form": null,
+   "effective_time": "20231231",
+   "generic_name": [
+    "DEXTROAMPHETAMINE SULFATE"
+   ],
+   "has_bw": true,
+   "id": "42b19d09-cffd-4772-bc84-76c2066d6f00",
+   "manufacturer": [
+    "Amneal Pharmaceuticals of New York LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "2ec5c30f-4eb8-48a5-83c4-236450413464"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20250925",
+   "generic_name": [
+    "DEXTROAMPHETAMINE SULFATE"
+   ],
+   "has_bw": true,
+   "id": "d5d5a976-872f-4849-b222-1fb433511511",
+   "manufacturer": [
+    "Amneal Pharmaceuticals LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "cc717b9b-22ea-4c60-a1d4-ee38a40bce78"
+  }
+ ],
+ "NDA017533": [
+  {
+   "dosage_form": null,
+   "effective_time": "20251201",
+   "generic_name": [
+    "CLONAZEPAM"
+   ],
+   "has_bw": true,
+   "id": "63cfdab9-fb3d-4c2b-bf88-8ba841dba839",
+   "manufacturer": [
+    "H2-Pharma, LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "cfa0d79a-843c-4b88-95a1-e9511d649ca1"
+  }
+ ],
+ "NDA017794": [
+  {
+   "dosage_form": null,
+   "effective_time": "20250709",
+   "generic_name": [
+    "LORAZEPAM"
+   ],
+   "has_bw": true,
+   "id": "93bdf2de-1222-44a4-b4d5-2280f9ce58d8",
+   "manufacturer": [
+    "Bausch Health US LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "89057c93-8155-4040-acec-64e877bd2b4c"
+  }
+ ],
+ "NDA017892": [
+  {
+   "dosage_form": null,
+   "effective_time": "20260710",
+   "generic_name": [
+    "TRIAZOLAM"
+   ],
+   "has_bw": true,
+   "id": "27655a51-bab0-4bde-bd82-c15aa61f4705",
+   "manufacturer": [
+    "Mylan Pharmaceuticals Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "5add318e-11b9-42f8-b052-0d8cebb32fcf"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20171116",
+   "generic_name": [
+    "TRIAZOLAM"
+   ],
+   "has_bw": true,
+   "id": "fe714ed3-35c9-4c0c-b64c-d6e1ba0e685f",
+   "manufacturer": [
+    "Aphena Pharma Solutions - Tennessee, LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "97164a9c-4bc7-4f15-829e-5f9e653c7fa5"
+  }
+ ],
+ "NDA018140": [
+  {
+   "dosage_form": null,
+   "effective_time": "20240410",
+   "generic_name": [
+    "LORAZEPAM"
+   ],
+   "has_bw": true,
+   "id": "329ddfc8-cf47-4584-a101-4727751e1005",
+   "manufacturer": [
+    "Hikma Pharmaceuticals USA Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAMUSCULAR",
+    "INTRAVENOUS"
+   ],
+   "set_id": "4084fa74-9fd2-45ef-9d56-27bfa31d4e46"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20261109",
+   "generic_name": [
+    "LORAZEPAM"
+   ],
+   "has_bw": true,
+   "id": "4cd65837-5279-48e4-a1ac-a31d17a64e46",
+   "manufacturer": [
+    "Civica, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAMUSCULAR",
+    "INTRAVENOUS"
+   ],
+   "set_id": "5140798d-8571-41fb-84a4-e182aac3f64c"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20260916",
+   "generic_name": [
+    "LORAZEPAM"
+   ],
+   "has_bw": true,
+   "id": "fb40dcce-9da3-49b4-9bde-e01a17abeae6",
+   "manufacturer": [
+    "Hikma Pharmaceuticals USA Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAMUSCULAR",
+    "INTRAVENOUS"
+   ],
+   "set_id": "5fc0e987-61c9-40c4-b0d5-fcea07c8733e"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20220426",
+   "generic_name": [
+    "LORAZEPAM"
+   ],
+   "has_bw": true,
+   "id": "4f2988b1-2854-4051-962f-07cc925608ab",
+   "manufacturer": [
+    "Hikma Pharmaceuticals USA Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAMUSCULAR",
+    "INTRAVENOUS"
+   ],
+   "set_id": "b79b38ee-c29d-4099-964f-000031f47f5a"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20240409",
+   "generic_name": [
+    "LORAZEPAM"
+   ],
+   "has_bw": true,
+   "id": "7c73dbc6-2623-4443-9b05-97dec7a0be2e",
+   "manufacturer": [
+    "Hikma Pharmaceuticals USA Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAMUSCULAR",
+    "INTRAVENOUS"
+   ],
+   "set_id": "e9b54e42-04cf-4c62-90e1-36f7b31a4e81"
+  }
+ ],
+ "NDA018163": [
+  {
+   "dosage_form": null,
+   "effective_time": "20190326",
+   "generic_name": [
+    "TEMAZEPAM"
+   ],
+   "has_bw": true,
+   "id": "a14e308f-61dd-47d4-bb0f-c69f9704c46b",
+   "manufacturer": [
+    "Aphena Pharma Solutions - Tennessee, LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "405b1ee2-777b-4fd3-b4ee-bd2aacbe1dc1"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20261006",
+   "generic_name": [
+    "TEMAZEPAM"
+   ],
+   "has_bw": true,
+   "id": "5d3329de-db3b-717d-e063-6394a90a3164",
+   "manufacturer": [
+    "PD-Rx Pharmaceuticals, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "97afda58-4daf-4192-bd87-3ccbb000ee52"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20240618",
+   "generic_name": [
+    "TEMAZEPAM"
+   ],
+   "has_bw": true,
+   "id": "1b2a670e-edfd-4ce9-e063-6294a90aaf23",
+   "manufacturer": [
+    "Aphena Pharma Solutions - Tennessee, LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "a8deb28b-c5a3-4775-8bec-3f276698d064"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20260609",
+   "generic_name": [
+    "TEMAZEPAM"
+   ],
+   "has_bw": true,
+   "id": "f0ee4fa9-cdff-4111-83a5-0885c81de4e4",
+   "manufacturer": [
+    "SpecGx LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "bc56f7fd-1aaf-48ff-8aa7-d467e59e1015"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20260604",
+   "generic_name": [
+    "TEMAZEPAM"
+   ],
+   "has_bw": true,
+   "id": "973fc0b9-31b8-4958-9cb6-bd1ae12538e9",
+   "manufacturer": [
+    "SpecGx LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "c9bc61b4-a579-4003-98da-b6f6e381c150"
+  }
+ ],
+ "NDA018276": [
+  {
+   "dosage_form": null,
+   "effective_time": "20230804",
+   "generic_name": [
+    "ALPRAZOLAM"
+   ],
+   "has_bw": true,
+   "id": "0221ed96-545d-7ceb-e063-6394a90a528a",
+   "manufacturer": [
+    "Proficient Rx LP"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "10de2b3b-3b3f-4a5a-a9e7-a8401f53b8cc"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20250115",
+   "generic_name": [
+    "ALPRAZOLAM"
+   ],
+   "has_bw": true,
+   "id": "0deddc26-2764-4879-a0e4-a29fff246244",
+   "manufacturer": [
+    "Mylan Pharmaceuticals Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "13930c94-d83a-414f-be35-b1fef35f738d"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20230118",
+   "generic_name": [
+    "ALPRAZOLAM"
+   ],
+   "has_bw": true,
+   "id": "f5323eac-81d0-4096-ac15-2f25220c5c28",
+   "manufacturer": [
+    "PHARMACIA & UPJOHN COMPANY LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "388e249d-b9b6-44c3-9f8f-880eced0239f"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20220401",
+   "generic_name": [
+    "ALPRAZOLAM"
+   ],
+   "has_bw": true,
+   "id": "4579facb-b225-4108-a5ef-dada926ef7cf",
+   "manufacturer": [
+    "Proficient Rx LP"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "4579facb-b225-4108-a5ef-dada926ef7cf"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20231001",
+   "generic_name": [
+    "ALPRAZOLAM"
+   ],
+   "has_bw": true,
+   "id": "60c90b4b-174f-4fd2-b65f-fc166c16bdc1",
+   "manufacturer": [
+    "Proficient Rx LP"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "60c90b4b-174f-4fd2-b65f-fc166c16bdc1"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20180205",
+   "generic_name": [
+    "ALPRAZOLAM"
+   ],
+   "has_bw": true,
+   "id": "51152b89-539c-4c80-bb84-d7f2dc082953",
+   "manufacturer": [
+    "Aphena Pharma Solutions - Tennessee, LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "964d7f43-34a6-45af-a95f-3b9ade17c6a5"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20240415",
+   "generic_name": [
+    "ALPRAZOLAM"
+   ],
+   "has_bw": true,
+   "id": "690b6f9b-ffce-4da0-bf82-11905b66d5b7",
+   "manufacturer": [
+    "Viatris Specialty LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "bb5cf72e-3a41-41a8-9a38-80f974eca33f"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20240111",
+   "generic_name": [
+    "ALPRAZOLAM"
+   ],
+   "has_bw": true,
+   "id": "0ea9692e-7d75-80f3-e063-6294a90ad6f9",
+   "manufacturer": [
+    "Asclemed USA, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "e3245259-024f-4bd9-9ec6-94aa11febfd7"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20191101",
+   "generic_name": [
+    "ALPRAZOLAM"
+   ],
+   "has_bw": true,
+   "id": "8d04300a-7984-48c4-9c26-e214bff97de7",
+   "manufacturer": [
+    "Proficient Rx LP"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "f6990b57-7011-4cdf-8abc-1794e2e0c7f1"
+  }
+ ],
+ "NDA018332": [
+  {
+   "dosage_form": null,
+   "effective_time": "20241216",
+   "generic_name": [
+    "INDOMETHACIN"
+   ],
+   "has_bw": true,
+   "id": "58959f55-f324-4433-97fc-c3b1b7c199be",
+   "manufacturer": [
+    "Zyla Life Sciences US LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "73878376-1d24-423b-9f37-3666e83c95da"
+  }
+ ],
+ "NDA018708": [
+  {
+   "dosage_form": null,
+   "effective_time": "20251023",
+   "generic_name": [
+    "QUAZEPAM"
+   ],
+   "has_bw": true,
+   "id": "41da82ab-fab6-7eba-e063-6394a90a037e",
+   "manufacturer": [
+    "Atland Pharmaceuticals, LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "f7d63f3f-5303-48ab-bce2-35fd62c45799"
+  }
+ ],
+ "NDA018829": [
+  {
+   "dosage_form": null,
+   "effective_time": "20250326",
+   "generic_name": [
+    "INDOMETHACIN"
+   ],
+   "has_bw": true,
+   "id": "3143c8a1-9d17-9eb6-e063-6394a90ab16b",
+   "manufacturer": [
+    "Chartwell RX, LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "9607920c-4d25-40b9-957e-87e9ca5574e8"
+  }
+ ],
+ "NDA018956": [
+  {
+   "dosage_form": null,
+   "effective_time": "20260428",
+   "generic_name": [
+    "IOHEXOL"
+   ],
+   "has_bw": true,
+   "id": "5088a472-5f1b-f365-e063-6394a90afb82",
+   "manufacturer": [
+    "Medical Purchasing Solutions, LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRA-ARTICULAR",
+    "INTRATHECAL",
+    "INTRAVASCULAR",
+    "INTRAVENOUS",
+    "ORAL",
+    "RECTAL"
+   ],
+   "set_id": "5088be1d-a708-1cac-e063-6394a90a2aff"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20260428",
+   "generic_name": [
+    "IOHEXOL"
+   ],
+   "has_bw": true,
+   "id": "508c3891-4ffc-31df-e063-6394a90a99b6",
+   "manufacturer": [
+    "Medical Purchasing Solutions, LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRA-ARTICULAR",
+    "INTRATHECAL",
+    "INTRAVASCULAR",
+    "INTRAVENOUS",
+    "ORAL",
+    "RECTAL"
+   ],
+   "set_id": "508c42eb-f5e5-44f1-e063-6294a90a4d1f"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20260407",
+   "generic_name": [
+    "IOHEXOL"
+   ],
+   "has_bw": true,
+   "id": "61f3e388-89bf-43d6-ad51-b620fff561fb",
+   "manufacturer": [
+    "GE Healthcare Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAVASCULAR",
+    "INTRAVENOUS",
+    "INTRATHECAL",
+    "ORAL",
+    "RECTAL",
+    "INTRA-ARTICULAR"
+   ],
+   "set_id": "eee15ebe-d349-4497-acef-6abe7a8247fb"
+  }
+ ],
+ "NDA018965": [
+  {
+   "dosage_form": null,
+   "effective_time": "20260105",
+   "generic_name": [
+    "NAPROXEN"
+   ],
+   "has_bw": true,
+   "id": "47a98b71-a338-b13d-e063-6394a90a96f6",
+   "manufacturer": [
+    "Acella Pharmaceuticals, LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "7e6f03fb-4b36-4418-9684-f45637abbb78"
+  }
+ ],
+ "NDA019414": [
+  {
+   "dosage_form": null,
+   "effective_time": "20260514",
+   "generic_name": [
+    "RUBIDIUM CHLORIDE RB-82"
+   ],
+   "has_bw": true,
+   "id": "754d36d0-0bf7-4bb2-8864-1667468b9116",
+   "manufacturer": [
+    "Bracco Diagnostics Inc"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAVENOUS"
+   ],
+   "set_id": "ee95aa18-9f2f-40eb-9b4c-583bea6f36bf"
+  }
+ ],
+ "NDA019537": [
+  {
+   "dosage_form": null,
+   "effective_time": "20260302",
+   "generic_name": [
+    "CIPROFLOXACIN HYDROCHLORIDE",
+    "CIPROFLOXACIN"
+   ],
+   "has_bw": true,
+   "id": "1b112839-6cf0-466a-9188-86fc5b1549f9",
+   "manufacturer": [
+    "Bayer HealthCare Pharmaceuticals Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "888dc7f9-ad9c-4c00-8d50-8ddfd9bd27c0"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20260302",
+   "generic_name": [
+    "CIPROFLOXACIN HYDROCHLORIDE",
+    "CIPROFLOXACIN"
+   ],
+   "has_bw": true,
+   "id": "1b112839-6cf0-466a-9188-86fc5b1549f9",
+   "manufacturer": [
+    "Bayer HealthCare Pharmaceuticals Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "888dc7f9-ad9c-4c00-8d50-8ddfd9bd27c0"
+  }
+ ],
+ "NDA019710": [
+  {
+   "dosage_form": null,
+   "effective_time": "20230217",
+   "generic_name": [
+    "IOVERSOL"
+   ],
+   "has_bw": true,
+   "id": "1884aaeb-c174-4df7-a710-82d2b1869ad2",
+   "manufacturer": [
+    "Liebel-Flarsheim Company LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRA-ARTERIAL",
+    "INTRAVENOUS"
+   ],
+   "set_id": "549d38db-d4ed-4708-8f76-7cdaa157063f"
+  }
+ ],
+ "NDA019758": [
+  {
+   "dosage_form": null,
+   "effective_time": "20250606",
+   "generic_name": [
+    "CLOZAPINE"
+   ],
+   "has_bw": true,
+   "id": "14601465-eda2-4063-b606-cb6cfcaaca3d",
+   "manufacturer": [
+    "HLS Therapeutics (USA), Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "90876802-0e3a-44c9-9ff7-1754dfbe736a"
+  }
+ ],
+ "NDA019839": [
+  {
+   "dosage_form": null,
+   "effective_time": "20230808",
+   "generic_name": [
+    "SERTRALINE HYDROCHLORIDE"
+   ],
+   "has_bw": true,
+   "id": "fd27d2f5-1ade-4dbf-b2d2-bb98daf7da3a",
+   "manufacturer": [
+    "Viatris Specialty LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "fda754f6-d0f3-4dce-a17a-927d64f912f7"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20230808",
+   "generic_name": [
+    "SERTRALINE HYDROCHLORIDE"
+   ],
+   "has_bw": true,
+   "id": "fd27d2f5-1ade-4dbf-b2d2-bb98daf7da3a",
+   "manufacturer": [
+    "Viatris Specialty LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "fda754f6-d0f3-4dce-a17a-927d64f912f7"
+  }
+ ],
+ "NDA019908": [
+  {
+   "dosage_form": null,
+   "effective_time": "20250207",
+   "generic_name": [
+    "ZOLPIDEM TARTRATE"
+   ],
+   "has_bw": true,
+   "id": "2d934208-e709-2948-e063-6294a90aa9b6",
+   "manufacturer": [
+    "Cosette Pharmaceuticals, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "747949c5-2c91-4909-8a07-71b6826f8e97"
+  }
+ ],
+ "NDA019962": [
+  {
+   "dosage_form": null,
+   "effective_time": "20260303",
+   "generic_name": [
+    "METOPROLOL SUCCINATE"
+   ],
+   "has_bw": false,
+   "id": "a9037cc4-2d8d-45d5-9b89-2cd22c50d0a2",
+   "manufacturer": [
+    "Melinta Therapeutics, LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "496ddfaa-7c9c-4888-b747-a210249b367a"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20180220",
+   "generic_name": [
+    "METOPROLOL SUCCINATE"
+   ],
+   "has_bw": true,
+   "id": "f94f454a-2f40-4d6b-8936-57fad107a20b",
+   "manufacturer": [
+    "Aphena Pharma Solutions - Tennessee, LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "a07891a5-152e-4a38-8179-e05a90458a7d"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20191001",
+   "generic_name": [
+    "METOPROLOL SUCCINATE"
+   ],
+   "has_bw": true,
+   "id": "cc58a663-d683-41fb-bf47-1e07ffaa0fe0",
+   "manufacturer": [
+    "Proficient Rx LP"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "e236f1ed-b400-4854-81c7-64964422a2f7"
+  }
+ ],
+ "NDA020067": [
+  {
+   "dosage_form": null,
+   "effective_time": "20250823",
+   "generic_name": [
+    "NAPROXEN"
+   ],
+   "has_bw": true,
+   "id": "1e574b03-a038-453b-b84f-9437fc2df0f8",
+   "manufacturer": [
+    "Zameer Pharmaceuticals LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "d2e5553a-7c90-407c-9f07-3be65560c23a"
+  }
+ ],
+ "NDA020123": [
+  {
+   "dosage_form": null,
+   "effective_time": "20250418",
+   "generic_name": [
+    "GADODIAMIDE"
+   ],
+   "has_bw": true,
+   "id": "dfe2f58c-7a8f-408a-9690-6300a49eda17",
+   "manufacturer": [
+    "GE Healthcare Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAVENOUS"
+   ],
+   "set_id": "1e9a37e2-f28a-4373-bf0f-3e9b60f42d8a"
+  }
+ ],
+ "NDA020124": [
+  {
+   "dosage_form": null,
+   "effective_time": "20231218",
+   "generic_name": [
+    "DIAZEPAM"
+   ],
+   "has_bw": true,
+   "id": "9e08d47f-b706-44b2-9e2f-9ca972592050",
+   "manufacturer": [
+    "Meridian Medical Technologies LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAMUSCULAR"
+   ],
+   "set_id": "fa352464-14c8-49e9-b8b7-5a968b1cfa93"
+  }
+ ],
+ "NDA020131": [
+  {
+   "dosage_form": null,
+   "effective_time": "20250314",
+   "generic_name": [
+    "GADOTERIDOL"
+   ],
+   "has_bw": true,
+   "id": "2124d0de-8f96-6f0d-6c42-7296def2661f",
+   "manufacturer": [
+    "BRACCO DIAGNOSTICS INC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAVENOUS"
+   ],
+   "set_id": "778aee03-7d4c-481a-be8a-a75db0702f5a"
+  }
+ ],
+ "NDA020353": [
+  {
+   "dosage_form": null,
+   "effective_time": "20190423",
+   "generic_name": [
+    "NAPROXEN SODIUM"
+   ],
+   "has_bw": true,
+   "id": "f34d9d85-4a82-43b6-bf5b-3b2893c6b009",
+   "manufacturer": [
+    "SA3, LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "313dd447-4b9f-4e5b-8ca9-4a2a5a1a53d9"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20261014",
+   "generic_name": [
+    "NAPROXEN SODIUM"
+   ],
+   "has_bw": true,
+   "id": "ec5f0e2a-09d9-4764-ba18-7cbe29c959ee",
+   "manufacturer": [
+    "Upsher-Smith Laboratories, LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "7c22a2d6-821c-4f83-aead-e756aed930e5"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20240715",
+   "generic_name": [
+    "NAPROXEN SODIUM"
+   ],
+   "has_bw": true,
+   "id": "6a207289-a8f0-9db1-548f-b55af6131677",
+   "manufacturer": [
+    "Alvogen Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "9225acaa-209f-958b-2c51-9a46995dec33"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20260108",
+   "generic_name": [
+    "NAPROXEN SODIUM"
+   ],
+   "has_bw": true,
+   "id": "1ae3fb8f-0340-45e5-9f71-fe284c0a6037",
+   "manufacturer": [
+    "Upsher-Smith Laboratories, LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "b8a51c9a-488e-4377-a041-436f6a2f8893"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20240715",
+   "generic_name": [
+    "NAPROXEN SODIUM"
+   ],
+   "has_bw": true,
+   "id": "cc98185d-7e2e-eea6-8bbd-08585361b654",
+   "manufacturer": [
+    "Almatica Pharma LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "e633ff0b-eab7-f167-8d08-e9236e54042b"
+  }
+ ],
+ "NDA020375": [
+  {
+   "dosage_form": null,
+   "effective_time": "20260326",
+   "generic_name": [
+    "ESTRADIOL"
+   ],
+   "has_bw": true,
+   "id": "c092f921-73f7-45be-b928-744cfdd24b49",
+   "manufacturer": [
+    "Bayer HealthCare Pharmaceuticals Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "TRANSDERMAL"
+   ],
+   "set_id": "1e9702c4-f2d7-4ea8-b6e8-7dca31671864"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20260312",
+   "generic_name": [
+    "ESTRADIOL"
+   ],
+   "has_bw": true,
+   "id": "2ace4c5d-880e-4ac1-a5e9-ff8028afc282",
+   "manufacturer": [
+    "Bayer HealthCare Pharmaceuticals Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "TRANSDERMAL"
+   ],
+   "set_id": "a78708cd-04d4-4221-a4e4-53680bbe2912"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20260304",
+   "generic_name": [
+    "ESTRADIOL"
+   ],
+   "has_bw": true,
+   "id": "1f2a1b63-ca41-4695-a296-542c1dc04b79",
+   "manufacturer": [
+    "Sandoz Inc"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "TRANSDERMAL"
+   ],
+   "set_id": "c714974b-766f-42f2-a846-b0c1f5a60560"
+  }
+ ],
+ "NDA020427": [
+  {
+   "dosage_form": null,
+   "effective_time": "20211020",
+   "generic_name": [
+    "VIGABATRIN"
+   ],
+   "has_bw": true,
+   "id": "09c27a1b-5916-4e16-a9a3-924099661be6",
+   "manufacturer": [
+    "Lundbeck Pharmaceuticals LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "a5d389d2-d0e1-4395-a2a2-b552808e7f98"
+  }
+ ],
+ "NDA020449": [
+  {
+   "dosage_form": null,
+   "effective_time": "20241206",
+   "generic_name": [
+    "DOCETAXEL"
+   ],
+   "has_bw": true,
+   "id": "7c9667b2-3981-4256-a6a5-0c862549f837",
+   "manufacturer": [
+    "Sanofi-Aventis U.S. LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAVENOUS"
+   ],
+   "set_id": "dd0ca36d-1f54-4568-8d19-a7152addcd52"
+  }
+ ],
+ "NDA020450": [
+  {
+   "dosage_form": null,
+   "effective_time": "20250828",
+   "generic_name": [
+    "FOSPHENYTOIN SODIUM"
+   ],
+   "has_bw": true,
+   "id": "c2767f24-e5ac-4d94-8bff-faf0a6eaf7c4",
+   "manufacturer": [
+    "Pfizer Laboratories Div Pfizer Inc"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAMUSCULAR",
+    "INTRAVENOUS"
+   ],
+   "set_id": "d4c36fad-0ba2-4cd4-9c5e-dcf843f38a5a"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20250518",
+   "generic_name": [
+    "FOSPHENYTOIN SODIUM"
+   ],
+   "has_bw": true,
+   "id": "fcfe3e97-071d-44d8-8235-bb6b67567c18",
+   "manufacturer": [
+    "Pfizer Laboratories Div Pfizer Inc"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAMUSCULAR",
+    "INTRAVENOUS"
+   ],
+   "set_id": "de5a6711-4abb-4c3d-a18b-266b094ace11"
+  }
+ ],
+ "NDA020607": [
+  {
+   "dosage_form": null,
+   "effective_time": "20240223",
+   "generic_name": [
+    "DICLOFENAC SODIUM AND MISOPROSTOL"
+   ],
+   "has_bw": true,
+   "id": "1213898d-dffc-ce28-e063-6394a90a1a28",
+   "manufacturer": [
+    "Advanced Rx Pharmacy of Tennessee, LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "1213d3eb-9870-f144-e063-6394a90a6088"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20250814",
+   "generic_name": [
+    "DICLOFENAC SODIUM AND MISOPROSTOL"
+   ],
+   "has_bw": true,
+   "id": "2b1bf1d7-4399-46bd-8654-2590513da5c2",
+   "manufacturer": [
+    "Pfizer Laboratories Div Pfizer Inc"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "600fe842-45d9-4d68-9ef2-456dbbebaa11"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20260831",
+   "generic_name": [
+    "DICLOFENAC SODIUM AND MISOPROSTOL"
+   ],
+   "has_bw": true,
+   "id": "354b9b31-a5f4-4f05-b476-2759945ed43e",
+   "manufacturer": [
+    "Mylan Pharmaceuticals Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "a7701e8c-4e16-4165-8b83-de2c08d5ded3"
+  }
+ ],
+ "NDA020608": [
+  {
+   "dosage_form": null,
+   "effective_time": "20260407",
+   "generic_name": [
+    "IOHEXOL"
+   ],
+   "has_bw": true,
+   "id": "9a933ab3-1b7c-4746-aac5-20f814ac50ea",
+   "manufacturer": [
+    "GE Healthcare"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAVENOUS"
+   ],
+   "set_id": "164b27b9-97ae-4279-896f-1c4afa583dd1"
+  }
+ ],
+ "NDA020648": [
+  {
+   "dosage_form": null,
+   "effective_time": "20240104",
+   "generic_name": [
+    "DIAZEPAM"
+   ],
+   "has_bw": true,
+   "id": "0e23d654-d8b9-af1c-e063-6294a90a6f14",
+   "manufacturer": [
+    "Oceanside Pharmaceuticals"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "RECTAL"
+   ],
+   "set_id": "b1b2848b-b265-4f6f-9141-bf106dec0726"
+  }
+ ],
+ "NDA020699": [
+  {
+   "dosage_form": null,
+   "effective_time": "20230815",
+   "generic_name": [
+    "VENLAFAXINE HYDROCHLORIDE"
+   ],
+   "has_bw": true,
+   "id": "2319042f-5d24-42d3-9b0a-8893bed66813",
+   "manufacturer": [
+    "Viatris Specialty LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "c848a5d8-ba94-4c84-80e3-0bf35fb8e32e"
+  }
+ ],
+ "NDA020780": [
+  {
+   "dosage_form": null,
+   "effective_time": "20260302",
+   "generic_name": [
+    "CIPROFLOXACIN HYDROCHLORIDE",
+    "CIPROFLOXACIN"
+   ],
+   "has_bw": true,
+   "id": "1b112839-6cf0-466a-9188-86fc5b1549f9",
+   "manufacturer": [
+    "Bayer HealthCare Pharmaceuticals Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "888dc7f9-ad9c-4c00-8d50-8ddfd9bd27c0"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20260302",
+   "generic_name": [
+    "CIPROFLOXACIN HYDROCHLORIDE",
+    "CIPROFLOXACIN"
+   ],
+   "has_bw": true,
+   "id": "1b112839-6cf0-466a-9188-86fc5b1549f9",
+   "manufacturer": [
+    "Bayer HealthCare Pharmaceuticals Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "888dc7f9-ad9c-4c00-8d50-8ddfd9bd27c0"
+  }
+ ],
+ "NDA020822": [
+  {
+   "dosage_form": null,
+   "effective_time": "20231009",
+   "generic_name": [
+    "CITALOPRAM"
+   ],
+   "has_bw": true,
+   "id": "7a584cdb-dfe3-4360-a36d-7e8b93d7d7db",
+   "manufacturer": [
+    "Allergan, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "4259d9b1-de34-43a4-85a8-41dd214e9177"
+  }
+ ],
+ "NDA020825": [
+  {
+   "dosage_form": null,
+   "effective_time": "20250113",
+   "generic_name": [
+    "ZIPRASIDONE"
+   ],
+   "has_bw": true,
+   "id": "47ba0a29-e695-4b74-b0c4-8510214c9057",
+   "manufacturer": [
+    "ROERIG"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "8326928a-2cb6-4f7f-9712-03a425a14c37"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20250115",
+   "generic_name": [
+    "ZIPRASIDONE",
+    "ZIPRASIDONE MESYLATE"
+   ],
+   "has_bw": true,
+   "id": "7de78970-8d3e-44eb-8e4b-32810ff35c51",
+   "manufacturer": [
+    "Viatris Specialty LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL",
+    "INTRAMUSCULAR"
+   ],
+   "set_id": "a2b4cc65-6a6d-49c4-adfc-a4458562a167"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20250115",
+   "generic_name": [
+    "ZIPRASIDONE",
+    "ZIPRASIDONE MESYLATE"
+   ],
+   "has_bw": true,
+   "id": "7de78970-8d3e-44eb-8e4b-32810ff35c51",
+   "manufacturer": [
+    "Viatris Specialty LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL",
+    "INTRAMUSCULAR"
+   ],
+   "set_id": "a2b4cc65-6a6d-49c4-adfc-a4458562a167"
+  }
+ ],
+ "NDA020829": [
+  {
+   "dosage_form": null,
+   "effective_time": "20261019",
+   "generic_name": [
+    "MONTELUKAST SODIUM"
+   ],
+   "has_bw": true,
+   "id": "6d2d638e-9167-4f3f-a4e2-2b680d8b728e",
+   "manufacturer": [
+    "Organon LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "482dcc92-b47f-4ea6-854a-f5ac2aea7842"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20261019",
+   "generic_name": [
+    "MONTELUKAST SODIUM"
+   ],
+   "has_bw": true,
+   "id": "6d2d638e-9167-4f3f-a4e2-2b680d8b728e",
+   "manufacturer": [
+    "Organon LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "482dcc92-b47f-4ea6-854a-f5ac2aea7842"
+  }
+ ],
+ "NDA020830": [
+  {
+   "dosage_form": null,
+   "effective_time": "20261019",
+   "generic_name": [
+    "MONTELUKAST SODIUM"
+   ],
+   "has_bw": true,
+   "id": "6d2d638e-9167-4f3f-a4e2-2b680d8b728e",
+   "manufacturer": [
+    "Organon LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "482dcc92-b47f-4ea6-854a-f5ac2aea7842"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20261019",
+   "generic_name": [
+    "MONTELUKAST SODIUM"
+   ],
+   "has_bw": true,
+   "id": "6d2d638e-9167-4f3f-a4e2-2b680d8b728e",
+   "manufacturer": [
+    "Organon LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "482dcc92-b47f-4ea6-854a-f5ac2aea7842"
+  }
+ ],
+ "NDA020839": [
+  {
+   "dosage_form": null,
+   "effective_time": "20250530",
+   "generic_name": [
+    "CLOPIDOGREL"
+   ],
+   "has_bw": true,
+   "id": "ed60a9e7-49f4-469c-bb7a-08e1bb6057e2",
+   "manufacturer": [
+    "Sanofi-Aventis U.S. LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "de8b0b67-eb25-4684-83b5-7ad785314227"
+  }
+ ],
+ "NDA020908": [
+  {
+   "dosage_form": null,
+   "effective_time": "20250210",
+   "generic_name": [
+    "ESTRADIOL"
+   ],
+   "has_bw": true,
+   "id": "9564f4b5-dbf2-429a-b058-f240e296cec9",
+   "manufacturer": [
+    "Novo Nordisk"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "VAGINAL"
+   ],
+   "set_id": "e5ad3cf6-dd96-4e64-af21-c1eee38d0b88"
+  }
+ ],
+ "NDA020919": [
+  {
+   "dosage_form": null,
+   "effective_time": "20250115",
+   "generic_name": [
+    "ZIPRASIDONE",
+    "ZIPRASIDONE MESYLATE"
+   ],
+   "has_bw": true,
+   "id": "7de78970-8d3e-44eb-8e4b-32810ff35c51",
+   "manufacturer": [
+    "Viatris Specialty LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL",
+    "INTRAMUSCULAR"
+   ],
+   "set_id": "a2b4cc65-6a6d-49c4-adfc-a4458562a167"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20250115",
+   "generic_name": [
+    "ZIPRASIDONE",
+    "ZIPRASIDONE MESYLATE"
+   ],
+   "has_bw": true,
+   "id": "7de78970-8d3e-44eb-8e4b-32810ff35c51",
+   "manufacturer": [
+    "Viatris Specialty LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL",
+    "INTRAMUSCULAR"
+   ],
+   "set_id": "a2b4cc65-6a6d-49c4-adfc-a4458562a167"
+  }
+ ],
+ "NDA020923": [
+  {
+   "dosage_form": null,
+   "effective_time": "20251229",
+   "generic_name": [
+    "IOVERSOL"
+   ],
+   "has_bw": true,
+   "id": "471b67c4-92c2-de51-e063-6394a90ada6c",
+   "manufacturer": [
+    "Liebel-Flarsheim Company LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRA-ARTERIAL",
+    "INTRAVENOUS"
+   ],
+   "set_id": "6cb6ca5f-b249-49b0-a9eb-8aa583da7c74"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20251229",
+   "generic_name": [
+    "IOVERSOL"
+   ],
+   "has_bw": true,
+   "id": "471b778f-d9cc-ff10-e063-6394a90a27c9",
+   "manufacturer": [
+    "Liebel-Flarsheim Company LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRA-ARTERIAL",
+    "INTRAVENOUS"
+   ],
+   "set_id": "cd718d1c-f813-4114-a50d-c744ff7eb1bf"
+  }
+ ],
+ "NDA020978": [
+  {
+   "dosage_form": null,
+   "effective_time": "20230929",
+   "generic_name": [
+    "ABACAVIR SULFATE"
+   ],
+   "has_bw": true,
+   "id": "35c3ae9e-3f9a-4e7f-b6b7-8674fd29f695",
+   "manufacturer": [
+    "ViiV Healthcare Company"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "ca73b519-015a-436d-aa3c-af53492825a1"
+  }
+ ],
+ "NDA020990": [
+  {
+   "dosage_form": null,
+   "effective_time": "20230808",
+   "generic_name": [
+    "SERTRALINE HYDROCHLORIDE"
+   ],
+   "has_bw": true,
+   "id": "fd27d2f5-1ade-4dbf-b2d2-bb98daf7da3a",
+   "manufacturer": [
+    "Viatris Specialty LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "fda754f6-d0f3-4dce-a17a-927d64f912f7"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20240915",
+   "generic_name": [
+    "SERTRALINE HYDROCHLORIDE"
+   ],
+   "has_bw": true,
+   "id": "a0edcebe-af2d-463c-aad8-fa5fb77f0828",
+   "manufacturer": [
+    "Mylan Pharmaceuticals Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "1a58062b-e635-431a-908d-2651c6a4a21c"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20230808",
+   "generic_name": [
+    "SERTRALINE HYDROCHLORIDE"
+   ],
+   "has_bw": true,
+   "id": "fd27d2f5-1ade-4dbf-b2d2-bb98daf7da3a",
+   "manufacturer": [
+    "Viatris Specialty LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "fda754f6-d0f3-4dce-a17a-927d64f912f7"
+  }
+ ],
+ "NDA020998": [
+  {
+   "dosage_form": null,
+   "effective_time": "20241122",
+   "generic_name": [
+    "CELECOXIB"
+   ],
+   "has_bw": true,
+   "id": "0c321a7b-89e4-48cc-ab0b-1bd7620d7799",
+   "manufacturer": [
+    "Viatris Specialty LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "2d6675e4-5859-4be2-8037-a20ce9f707aa"
+  }
+ ],
+ "NDA021116": [
+  {
+   "dosage_form": null,
+   "effective_time": "20251001",
+   "generic_name": [
+    "LEVOTHYROXINE SODIUM"
+   ],
+   "has_bw": true,
+   "id": "f62f1fc7-cc68-45c6-bfdd-bce15cb526f5",
+   "manufacturer": [
+    "Proficient Rx LP"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "00a4fc0b-7162-455e-8ed3-56efdbbe182e"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20201201",
+   "generic_name": [
+    "LEVOTHYROXINE SODIUM"
+   ],
+   "has_bw": true,
+   "id": "12ccf2fd-ccf0-4bcf-8eee-e2a16c8b44d6",
+   "manufacturer": [
+    "Proficient Rx LP"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "12ccf2fd-ccf0-4bcf-8eee-e2a16c8b44d6"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20210301",
+   "generic_name": [
+    "LEVOTHYROXINE SODIUM"
+   ],
+   "has_bw": true,
+   "id": "2daab9ce-0570-4fdf-a7bd-01c3178f8cf3",
+   "manufacturer": [
+    "Proficient Rx LP"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "2daab9ce-0570-4fdf-a7bd-01c3178f8cf3"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20191101",
+   "generic_name": [
+    "LEVOTHYROXINE SODIUM"
+   ],
+   "has_bw": true,
+   "id": "3019762c-d480-4530-a3b2-762b523e7961",
+   "manufacturer": [
+    "Proficient Rx LP"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "3019762c-d480-4530-a3b2-762b523e7961"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20260521",
+   "generic_name": [
+    "LEVOTHYROXINE SODIUM"
+   ],
+   "has_bw": true,
+   "id": "cbb13358-54ac-4b7e-81dd-f188bc96174a",
+   "manufacturer": [
+    "Preferred Pharmaceuticals, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "3519c765-2077-4f23-8644-a6242ddbf743"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20261123",
+   "generic_name": [
+    "LEVOTHYROXINE SODIUM"
+   ],
+   "has_bw": true,
+   "id": "a0cd947a-0321-4954-8d56-c8eeca1a8f1c",
+   "manufacturer": [
+    "Preferred Pharmaceuticals, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "398a00d0-1247-4f6f-b4c1-dade399cc417"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20261105",
+   "generic_name": [
+    "LEVOTHYROXINE SODIUM"
+   ],
+   "has_bw": true,
+   "id": "569db4ba-0027-491c-839e-4c52023fe7cb",
+   "manufacturer": [
+    "Bryant Ranch Prepack"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "3b282e57-1009-4d2c-8ca2-9cca9f791937"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20250714",
+   "generic_name": [
+    "LEVOTHYROXINE SODIUM"
+   ],
+   "has_bw": true,
+   "id": "bd78156a-c5ec-4686-8b61-d97bf0bafae0",
+   "manufacturer": [
+    "Preferred Pharmaceuticals Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "412fc3f4-d9e0-49c5-b042-a6010aea7e5e"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20261104",
+   "generic_name": [
+    "LEVOTHYROXINE SODIUM"
+   ],
+   "has_bw": true,
+   "id": "2fa737f4-5955-457a-8fe0-c3f2eaaa433e",
+   "manufacturer": [
+    "Bryant Ranch Prepack"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "48c29432-a36c-4787-a05f-8d25a0abcc37"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20261130",
+   "generic_name": [
+    "LEVOTHYROXINE SODIUM"
+   ],
+   "has_bw": true,
+   "id": "f928d30a-517f-e2ab-7a18-fc839a783ff9",
+   "manufacturer": [
+    "Alvogen, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "4ddcaec1-a58f-340b-9bc1-bbe048b8c885"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20260113",
+   "generic_name": [
+    "LEVOTHYROXINE SODIUM"
+   ],
+   "has_bw": true,
+   "id": "3cf443bf-17d9-42a7-a285-5c6aa8301903",
+   "manufacturer": [
+    "Preferred Pharmaceuticals, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "4e6dce46-cbf5-4353-9d0c-36b6f857197a"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20260113",
+   "generic_name": [
+    "LEVOTHYROXINE SODIUM"
+   ],
+   "has_bw": true,
+   "id": "21fcb98b-6940-4d93-86df-66ccd02b9c34",
+   "manufacturer": [
+    "Preferred Pharmaceuticals, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "579b1935-77f5-4381-9cb0-e0130e4834e8"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20260113",
+   "generic_name": [
+    "LEVOTHYROXINE SODIUM"
+   ],
+   "has_bw": true,
+   "id": "0a8d16fa-f48c-44c3-b0b4-5e16b7e59421",
+   "manufacturer": [
+    "Preferred Pharmaceuticals, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "59a99739-2da5-46a7-8811-1169123bed9b"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20260520",
+   "generic_name": [
+    "LEVOTHYROXINE SODIUM"
+   ],
+   "has_bw": true,
+   "id": "e36975eb-d44a-401c-b9de-5e3f2a92de97",
+   "manufacturer": [
+    "Preferred Pharmaceuticals, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "645c52bb-c46e-426e-91d4-151aeac975a7"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20260520",
+   "generic_name": [
+    "LEVOTHYROXINE SODIUM"
+   ],
+   "has_bw": true,
+   "id": "e6a4bb3c-e423-493f-ad11-b9dff1167fd1",
+   "manufacturer": [
+    "Preferred Pharmaceuticals, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "65c8b305-8ffb-4aa5-aca1-f4e4ead71a9c"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20261109",
+   "generic_name": [
+    "LEVOTHYROXINE SODIUM"
+   ],
+   "has_bw": true,
+   "id": "a6daf6fb-933e-4234-81a4-6d4a5471b433",
+   "manufacturer": [
+    "Bryant Ranch Prepack"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "8849620a-5e8d-4031-884f-9a2817b050f2"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20260123",
+   "generic_name": [
+    "LEVOTHYROXINE SODIUM"
+   ],
+   "has_bw": true,
+   "id": "f2ee3fc5-4e2b-4b13-bd7c-7cbbf520ac1f",
+   "manufacturer": [
+    "A-S Medication Solutions"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "8f7dc71e-4a48-4ba5-945b-f340ff51636e"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20250729",
+   "generic_name": [
+    "LEVOTHYROXINE SODIUM"
+   ],
+   "has_bw": true,
+   "id": "5dd258ee-53fd-4e60-b3c9-b3cfacd622bf",
+   "manufacturer": [
+    "Bryant Ranch Prepack"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "9e3bffb9-f66e-4c73-befc-e60d769f6610"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20240620",
+   "generic_name": [
+    "LEVOTHYROXINE SODIUM"
+   ],
+   "has_bw": true,
+   "id": "1b59050f-08e5-7b37-e063-6294a90a72cc",
+   "manufacturer": [
+    "NuCare Pharmaceuticals,Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "a2157cf0-5c8f-7e69-e053-2a95a90aa083"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20240620",
+   "generic_name": [
+    "LEVOTHYROXINE SODIUM"
+   ],
+   "has_bw": true,
+   "id": "1b592020-c769-2381-e063-6394a90a74b7",
+   "manufacturer": [
+    "NuCare Pharmaceuticals,Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "a215da96-acd9-6b8d-e053-2995a90a7e0d"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20240620",
+   "generic_name": [
+    "LEVOTHYROXINE SODIUM"
+   ],
+   "has_bw": true,
+   "id": "1b593159-b796-10ad-e063-6294a90abd25",
+   "manufacturer": [
+    "NuCar Pharmaceuticals,Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "a2194c58-b755-e6b5-e053-2a95a90a36d4"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20240523",
+   "generic_name": [
+    "LEVOTHYROXINE SODIUM"
+   ],
+   "has_bw": true,
+   "id": "1922dbd9-96de-8652-e063-6294a90a0afe",
+   "manufacturer": [
+    "DIRECT RX"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "a5f15022-1166-09fe-e053-2a95a90aa218"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20260520",
+   "generic_name": [
+    "LEVOTHYROXINE SODIUM"
+   ],
+   "has_bw": true,
+   "id": "9c57b8f2-c84e-4b5b-ada0-8e7056a6fe6e",
+   "manufacturer": [
+    "Preferred Pharmaceuticals, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "ac10b751-5195-4987-a841-400ae79730f0"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20261102",
+   "generic_name": [
+    "LEVOTHYROXINE SODIUM"
+   ],
+   "has_bw": true,
+   "id": "c484f0a4-6e38-49d1-8919-4bbf0672da08",
+   "manufacturer": [
+    "Bryant Ranch Prepack"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "c1b0fbad-5816-4152-ab59-05079e8c2148"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20261026",
+   "generic_name": [
+    "LEVOTHYROXINE SODIUM"
+   ],
+   "has_bw": true,
+   "id": "2ba90f2b-f30e-4997-8d53-028055e2dd0b",
+   "manufacturer": [
+    "Bryant Ranch Prepack"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "c22af2e0-fb36-4645-a911-3d293af5bd88"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20260101",
+   "generic_name": [
+    "LEVOTHYROXINE SODIUM"
+   ],
+   "has_bw": true,
+   "id": "49511675-a6e5-2e5a-e063-6394a90a1007",
+   "manufacturer": [
+    "Northwind Health Company, LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "c9f4923e-5625-1d4f-e053-2a95a90aabc9"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20261105",
+   "generic_name": [
+    "LEVOTHYROXINE SODIUM"
+   ],
+   "has_bw": true,
+   "id": "91f911bd-a2b1-4751-b78b-d283cf0fa1e2",
+   "manufacturer": [
+    "Bryant Ranch Prepack"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "d35b5250-c26d-4d67-8a33-2f993b13e3e9"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20261026",
+   "generic_name": [
+    "LEVOTHYROXINE SODIUM"
+   ],
+   "has_bw": true,
+   "id": "8ca59418-04f0-4fa9-b000-6efba268db14",
+   "manufacturer": [
+    "Bryant Ranch Prepack"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "d79526e0-d327-4545-a50c-99678766d817"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20260101",
+   "generic_name": [
+    "LEVOTHYROXINE SODIUM"
+   ],
+   "has_bw": true,
+   "id": "4950fdd9-cc2c-be63-e063-6294a90a8ac9",
+   "manufacturer": [
+    "Northwind Health Company, LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "db5dd9d2-4f96-25d0-e053-2995a90af9dc"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20260101",
+   "generic_name": [
+    "LEVOTHYROXINE SODIUM"
+   ],
+   "has_bw": true,
+   "id": "4951182c-df9e-ecd4-e063-6294a90a8afe",
+   "manufacturer": [
+    "Northwind Health Company, LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "db89c58f-9dd0-b6d6-e053-2a95a90ae2e7"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20260521",
+   "generic_name": [
+    "LEVOTHYROXINE SODIUM"
+   ],
+   "has_bw": true,
+   "id": "a37c137a-7387-41e8-9310-4fae2c981e80",
+   "manufacturer": [
+    "Preferred Pharmaceuticals, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "eb53dc23-8337-497e-b466-192f905563ed"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20260123",
+   "generic_name": [
+    "LEVOTHYROXINE SODIUM"
+   ],
+   "has_bw": true,
+   "id": "88966775-272d-476f-90f3-e35741b82811",
+   "manufacturer": [
+    "A-S Medication Solutions"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "f2bed4e7-86e9-430e-80d9-7bd7cfcf9bf5"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20261105",
+   "generic_name": [
+    "LEVOTHYROXINE SODIUM"
+   ],
+   "has_bw": true,
+   "id": "3fd297dd-9949-4353-aa20-99f006a74f11",
+   "manufacturer": [
+    "Bryant Ranch Prepack"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "fc803107-aaa2-4753-ab97-7b4ed5cf4be5"
+  }
+ ],
+ "NDA021166": [
+  {
+   "dosage_form": null,
+   "effective_time": "20260529",
+   "generic_name": [
+    "ESTRADIOL"
+   ],
+   "has_bw": true,
+   "id": "55240d4b-c38e-43ed-9d58-a9f5d453d2c2",
+   "manufacturer": [
+    "ASCEND Therapeutics US, LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "TOPICAL"
+   ],
+   "set_id": "762ac371-bb8b-47e7-b48f-e80d452c9dd4"
+  }
+ ],
+ "NDA021196": [
+  {
+   "dosage_form": null,
+   "effective_time": "20250701",
+   "generic_name": [
+    "SODIUM OXYBATE"
+   ],
+   "has_bw": true,
+   "id": "3839d447-e97d-496d-8e9d-aaef53f1484f",
+   "manufacturer": [
+    "Jazz Pharmaceuticals, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "926eb076-a4a8-45e4-91ef-411f0aa4f3ca"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20230425",
+   "generic_name": [
+    "SODIUM OXYBATE"
+   ],
+   "has_bw": true,
+   "id": "599719a1-b644-4ece-b0c0-ce8d85378e01",
+   "manufacturer": [
+    "Hikma Pharmaceuticals USA Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "bcef2c95-35e9-464d-9025-652acff769e7"
+  }
+ ],
+ "NDA021234": [
+  {
+   "dosage_form": null,
+   "effective_time": "20241231",
+   "generic_name": [
+    "DICLOFENAC EPOLAMINE"
+   ],
+   "has_bw": true,
+   "id": "2a994ea2-2577-6513-e063-6394a90a7bc2",
+   "manufacturer": [
+    "Advanced Rx of Tennessee, LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "TOPICAL"
+   ],
+   "set_id": "08b8737f-b6d2-77da-e063-6294a90a1a3e"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20260608",
+   "generic_name": [
+    "DICLOFENAC EPOLAMINE"
+   ],
+   "has_bw": true,
+   "id": "1a5c4d2d-a819-4749-b4d4-7f2c099175a4",
+   "manufacturer": [
+    "Preferred Pharmaceuticals Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "TOPICAL"
+   ],
+   "set_id": "1a5c4d2d-a819-4749-b4d4-7f2c099175a4"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20240619",
+   "generic_name": [
+    "DICLOFENAC EPOLAMINE"
+   ],
+   "has_bw": true,
+   "id": "1b563e42-3b07-5320-e063-6294a90a30e5",
+   "manufacturer": [
+    "Advanced Rx Pharmacy of Tennessee, LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "TOPICAL"
+   ],
+   "set_id": "1b563e42-3b06-5320-e063-6294a90a30e5"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20251021",
+   "generic_name": [
+    "DICLOFENAC EPOLAMINE"
+   ],
+   "has_bw": true,
+   "id": "41a95307-60af-f937-e063-6394a90aa82a",
+   "manufacturer": [
+    "IBSA Pharma Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "TOPICAL"
+   ],
+   "set_id": "1f19a016-c4fc-43c5-9990-e5f2e2776a82"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20251021",
+   "generic_name": [
+    "DICLOFENAC EPOLAMINE"
+   ],
+   "has_bw": true,
+   "id": "41a96431-3fd8-a73e-e063-6294a90a5ec5",
+   "manufacturer": [
+    "YARAL Pharma Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "TOPICAL"
+   ],
+   "set_id": "2d9bfacc-1b0c-4fab-b949-cd0c914089f9"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20250925",
+   "generic_name": [
+    "DICLOFENAC EPOLAMINE"
+   ],
+   "has_bw": true,
+   "id": "3fa49a37-12fb-5f02-e063-6394a90a75cd",
+   "manufacturer": [
+    "Phoenix RX LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "TOPICAL"
+   ],
+   "set_id": "3fa49554-d85f-a1d5-e063-6294a90a8baf"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20240226",
+   "generic_name": [
+    "DICLOFENAC EPOLAMINE"
+   ],
+   "has_bw": true,
+   "id": "1244caf6-4b25-dd22-e063-6294a90a81bd",
+   "manufacturer": [
+    "Asclemed USA, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "TOPICAL"
+   ],
+   "set_id": "45e191b6-c6c9-45f9-96d5-cf30f8aa910c"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20260522",
+   "generic_name": [
+    "DICLOFENAC EPOLAMINE 1.3% PATCH"
+   ],
+   "has_bw": true,
+   "id": "526cfe9e-0e23-60c5-e063-6294a90a697f",
+   "manufacturer": [
+    "Injecta Medcial LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "TOPICAL"
+   ],
+   "set_id": "526cfe9e-0e22-60c5-e063-6294a90a697f"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20241219",
+   "generic_name": [
+    "DICLOFENAC EPOLAMINE"
+   ],
+   "has_bw": true,
+   "id": "13160a07-29ea-418e-8130-3b14756166c2",
+   "manufacturer": [
+    "Quality Care Products, LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "TOPICAL"
+   ],
+   "set_id": "73182d59-97ad-44d4-ad9e-680dc575ab86"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20260703",
+   "generic_name": [
+    "DICLOFENAC EPOLAMINE"
+   ],
+   "has_bw": true,
+   "id": "55af5777-cc85-48d2-e063-6394a90a8ae1",
+   "manufacturer": [
+    "HAWAII REPACK, INC."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "TOPICAL"
+   ],
+   "set_id": "861907f7-a338-41c4-899e-48bd9a7e4749"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20260824",
+   "generic_name": [
+    "DICLOFENAC EPOLAMINE"
+   ],
+   "has_bw": true,
+   "id": "59c5650a-7c1a-8817-e063-6294a90a1b2b",
+   "manufacturer": [
+    "Sportpharm LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "TOPICAL"
+   ],
+   "set_id": "a4146abc-814d-4d55-b51d-a3cb57603325"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20260105",
+   "generic_name": [
+    "DICLOFENAC EPOLAMINE"
+   ],
+   "has_bw": true,
+   "id": "47a76d8a-64d3-1948-e063-6294a90aab74",
+   "manufacturer": [
+    "Teva Pharmaceuticals USA Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "TOPICAL"
+   ],
+   "set_id": "d7bfe17d-e88e-4792-bfba-cea56ed96c3b"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20250625",
+   "generic_name": [
+    "DICLOFENAC EPOLAMINE"
+   ],
+   "has_bw": true,
+   "id": "38629bad-eb8c-eeae-e063-6294a90a4863",
+   "manufacturer": [
+    "ASCLEMED USA INC."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "TOPICAL"
+   ],
+   "set_id": "f4471245-83d0-49f5-9cd5-3f7e76c799c4"
+  }
+ ],
+ "NDA021248": [
+  {
+   "dosage_form": null,
+   "effective_time": "20220630",
+   "generic_name": [
+    "ARSENIC TRIOXIDE"
+   ],
+   "has_bw": true,
+   "id": "075b9658-a8e1-4b62-a786-6670159252c2",
+   "manufacturer": [
+    "Cephalon, LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAVENOUS"
+   ],
+   "set_id": "101fc347-d0ad-4aee-8b06-9feb187fd741"
+  }
+ ],
+ "NDA021278": [
+  {
+   "dosage_form": null,
+   "effective_time": "20240530",
+   "generic_name": [
+    "DEXMETHYLPHENIDATE HYDROCHLORIDE"
+   ],
+   "has_bw": true,
+   "id": "b5989bf2-41d3-4bd9-82aa-d89923911cd1",
+   "manufacturer": [
+    "Sandoz Inc"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "2016f5c2-95d2-4655-af65-c588c2bf5e6d"
+  }
+ ],
+ "NDA021355": [
+  {
+   "dosage_form": null,
+   "effective_time": "20260302",
+   "generic_name": [
+    "DROSPIRENONE AND ESTRADIOL"
+   ],
+   "has_bw": true,
+   "id": "261d4ace-5c4e-48f6-b793-354492017e89",
+   "manufacturer": [
+    "Bayer HealthCare Pharmaceuticals Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "761834c2-6b61-4583-84c2-f1ca4a97c4f2"
+  }
+ ],
+ "NDA021357": [
+  {
+   "dosage_form": null,
+   "effective_time": "20250314",
+   "generic_name": [
+    "GADOBENATE DIMEGLUMINE"
+   ],
+   "has_bw": true,
+   "id": "0e7d3da8-78fa-b4ae-4a43-15919e900ebe",
+   "manufacturer": [
+    "BRACCO DIAGNOSTICS INC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAVENOUS"
+   ],
+   "set_id": "59077a3e-5f03-4342-ae24-856267545631"
+  }
+ ],
+ "NDA021358": [
+  {
+   "dosage_form": null,
+   "effective_time": "20250316",
+   "generic_name": [
+    "GADOBENATE DIMEGLUMINE"
+   ],
+   "has_bw": true,
+   "id": "42adc803-ceea-22aa-459c-f8617b2d8e56",
+   "manufacturer": [
+    "BRACCO DIAGNOSTICS INC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAVENOUS"
+   ],
+   "set_id": "f63abe56-46d9-4e32-afb1-f4e22370717d"
+  }
+ ],
+ "NDA021409": [
+  {
+   "dosage_form": null,
+   "effective_time": "20261019",
+   "generic_name": [
+    "MONTELUKAST SODIUM"
+   ],
+   "has_bw": true,
+   "id": "6d2d638e-9167-4f3f-a4e2-2b680d8b728e",
+   "manufacturer": [
+    "Organon LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "482dcc92-b47f-4ea6-854a-f5ac2aea7842"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20261019",
+   "generic_name": [
+    "MONTELUKAST SODIUM"
+   ],
+   "has_bw": true,
+   "id": "6d2d638e-9167-4f3f-a4e2-2b680d8b728e",
+   "manufacturer": [
+    "Organon LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "482dcc92-b47f-4ea6-854a-f5ac2aea7842"
+  }
+ ],
+ "NDA021419": [
+  {
+   "dosage_form": null,
+   "effective_time": "20231101",
+   "generic_name": [
+    "METHYLPHENIDATE HYDROCHLORIDE"
+   ],
+   "has_bw": true,
+   "id": "64c7c464-4ef5-401a-ab3c-c0443e5e31a5",
+   "manufacturer": [
+    "SHIONOGI INC."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "9e3c22d9-71d9-46a7-b315-8021c94c4bec"
+  }
+ ],
+ "NDA021434": [
+  {
+   "dosage_form": null,
+   "effective_time": "20250211",
+   "generic_name": [
+    "ALPRAZOLAM"
+   ],
+   "has_bw": true,
+   "id": "70f0098e-50b5-4e61-b4e0-141a55d92267",
+   "manufacturer": [
+    "Mylan Pharmaceuticals Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "1338d1c9-7c75-42ed-95f3-9eb1b6fc51d3"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20230412",
+   "generic_name": [
+    "ALPRAZOLAM"
+   ],
+   "has_bw": true,
+   "id": "763e16da-feeb-4631-91c3-2694b1bb0f39",
+   "manufacturer": [
+    "Viatris Specialty LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "c8990714-c2f5-4b0c-9f1c-91d77156d962"
+  }
+ ],
+ "NDA021438": [
+  {
+   "dosage_form": null,
+   "effective_time": "20260827",
+   "generic_name": [
+    "PROPRANOLOL HYDROCHLORIDE"
+   ],
+   "has_bw": false,
+   "id": "63e1eabb-6c51-4088-bfa7-4a1cdcab4cef",
+   "manufacturer": [
+    "ANI Pharmaceuticals, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "ac196ff5-9215-402b-bc57-69aa87f8bade"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20260827",
+   "generic_name": [
+    "PROPRANOLOL HYDROCHLORIDE"
+   ],
+   "has_bw": false,
+   "id": "6fe5d83e-6354-4d56-aa20-ff364432a6ad",
+   "manufacturer": [
+    "ANI Pharmaceuticals, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "cd5601b3-4d87-4c3b-acac-b476e787609d"
+  }
+ ],
+ "NDA021489": [
+  {
+   "dosage_form": null,
+   "effective_time": "20250314",
+   "generic_name": [
+    "GADOTERIDOL"
+   ],
+   "has_bw": true,
+   "id": "ecd7e9ad-58e6-b31c-0b80-cce5b07fcad2",
+   "manufacturer": [
+    "Bracco Diagnostics Inc"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAVENOUS"
+   ],
+   "set_id": "e8b76200-c0aa-491b-aad7-e22d2f68496f"
+  }
+ ],
+ "NDA021530": [
+  {
+   "dosage_form": null,
+   "effective_time": "20260925",
+   "generic_name": [
+    "MELOXICAM"
+   ],
+   "has_bw": true,
+   "id": "be6cddab-0bd4-4edf-9c3b-934744ad848c",
+   "manufacturer": [
+    "Avondale Pharmaceuticals, LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "4ddf5a4d-8e84-419d-8e3a-c91b85501885"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20260529",
+   "generic_name": [
+    "MELOXICAM"
+   ],
+   "has_bw": true,
+   "id": "99836a73-8344-4ed4-a0d5-b813619da5b1",
+   "manufacturer": [
+    "Emerald Therapeutics, LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "55af77dd-2abc-49a6-990c-399d5a5e7a91"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20260925",
+   "generic_name": [
+    "MELOXICAM"
+   ],
+   "has_bw": true,
+   "id": "3f2896a2-b565-4d93-972e-4ff77d40fff2",
+   "manufacturer": [
+    "Redmont Pharmaceuticals, LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "a1c2d65f-ebb1-48bf-8fa1-c216f7d570ec"
+  }
+ ],
+ "NDA021544": [
+  {
+   "dosage_form": null,
+   "effective_time": "20241031",
+   "generic_name": [
+    "LEVONORGESTREL / ETHINYL ESTRADIOL"
+   ],
+   "has_bw": true,
+   "id": "2b5bb263-c949-4464-b59a-49e78ba3d94c",
+   "manufacturer": [
+    "Teva Pharmaceuticals USA, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [],
+   "set_id": "f1076019-6f2c-4c90-9f3c-ab0c7cdd9315"
+  }
+ ],
+ "NDA021618": [
+  {
+   "dosage_form": null,
+   "effective_time": "20211227",
+   "generic_name": [
+    "TINIDAZOLE"
+   ],
+   "has_bw": true,
+   "id": "d423971d-34c8-c7d2-e053-2a95a90abe74",
+   "manufacturer": [
+    "Mission Pharmacal Company"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "a0d01539-8413-4703-94cc-d221918630a1"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20251201",
+   "generic_name": [
+    "TINIDAZOLE"
+   ],
+   "has_bw": true,
+   "id": "44ecbffa-e4aa-9dd3-e063-6394a90a4d48",
+   "manufacturer": [
+    "BioComp Pharma, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "f55bcc41-2e8d-4ee5-9993-05c7d86f2d2c"
+  }
+ ],
+ "NDA021774": [
+  {
+   "dosage_form": null,
+   "effective_time": "20250207",
+   "generic_name": [
+    "ZOLPIDEM TARTRATE"
+   ],
+   "has_bw": true,
+   "id": "2d9350bd-56ea-7273-e063-6394a90a0e61",
+   "manufacturer": [
+    "Cosette Pharmaceuticals, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "2d934da3-bd77-4470-e063-6294a90a64f5"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20240123",
+   "generic_name": [
+    "ZOLPIDEM TARTRATE"
+   ],
+   "has_bw": true,
+   "id": "4602534f-29d4-4797-95d1-479735045513",
+   "manufacturer": [
+    "Aphena Pharma Solutions - Tennessee, LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "39d91478-ea0e-407e-b5cb-0eeb592e0aa4"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20251119",
+   "generic_name": [
+    "ZOLPIDEM TARTRATE"
+   ],
+   "has_bw": true,
+   "id": "43faa293-f5ec-ef0b-e063-6294a90a755c",
+   "manufacturer": [
+    "Golden State Medical Supply, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "41124767-8ff7-da5d-e063-6394a90a5203"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20191101",
+   "generic_name": [
+    "ZOLPIDEM TARTRATE"
+   ],
+   "has_bw": false,
+   "id": "16ffd293-15a1-4014-9b06-6772decd7651",
+   "manufacturer": [
+    "Proficient Rx LP"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "facfc337-3447-4052-a9aa-8aa55282a3e3"
+  }
+ ],
+ "NDA021813": [
+  {
+   "dosage_form": null,
+   "effective_time": "20231215",
+   "generic_name": [
+    "ESTRADIOL"
+   ],
+   "has_bw": true,
+   "id": "1246f55c-8c45-4fbd-af2c-91bb74e8310b",
+   "manufacturer": [
+    "Viatris Specialty LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "TOPICAL"
+   ],
+   "set_id": "eff2dea1-f117-11e3-ac10-0800200c9a66"
+  }
+ ],
+ "NDA021882": [
+  {
+   "dosage_form": null,
+   "effective_time": "20260128",
+   "generic_name": [
+    "DEFERASIROX"
+   ],
+   "has_bw": true,
+   "id": "17c39217-5502-420d-8d2e-799626756189",
+   "manufacturer": [
+    "Novartis Pharmaceuticals Corporation"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "3495a70c-870c-4968-940e-8baea152cf85"
+  }
+ ],
+ "NDA021926": [
+  {
+   "dosage_form": null,
+   "effective_time": "20241223",
+   "generic_name": [
+    "SUMATRIPTAN SUCCINATE AND NAPROXEN SODIUM"
+   ],
+   "has_bw": true,
+   "id": "ed866a98-f50a-48af-8ad7-9b139a8a6bc5",
+   "manufacturer": [
+    "Currax Pharmaceuticals LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "42ddf376-8dc0-4236-be2a-0c6ae92ece04"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20241224",
+   "generic_name": [
+    "SUMATRIPTAN SUCCINATE AND NAPROXEN SODIUM"
+   ],
+   "has_bw": true,
+   "id": "e0a82608-7b67-4d15-a04a-16e6c341c621",
+   "manufacturer": [
+    "Currax Pharmaceuticals LLC dba Cypress, Hawthorn, Macoven"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "5762bbe6-bddf-495c-adf8-9096f98a3a9c"
+  }
+ ],
+ "NDA021995": [
+  {
+   "dosage_form": null,
+   "effective_time": "20260708",
+   "generic_name": [
+    "SITAGLIPTIN"
+   ],
+   "has_bw": false,
+   "id": "5e9c2adc-02b6-452b-8c25-12cdaf989152",
+   "manufacturer": [
+    "A-S Medication Solutions"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "194c3718-5eb5-4cf5-85d0-2bb1ed8293b8"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20260708",
+   "generic_name": [
+    "SITAGLIPTIN"
+   ],
+   "has_bw": false,
+   "id": "a8fb9fdc-d34e-45db-8ecf-f9de43c069ad",
+   "manufacturer": [
+    "A-S Medication Solutions"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "1b03c82f-b52e-4092-b9dc-f2c9b0d6ab40"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20261124",
+   "generic_name": [
+    "SITAGLIPTIN"
+   ],
+   "has_bw": false,
+   "id": "c86d53a9-68f5-468f-bfc1-0d774e6be026",
+   "manufacturer": [
+    "Cardinal Health 107, LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "39253ddd-0245-43b1-ad28-d5923983afb4"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20260708",
+   "generic_name": [
+    "SITAGLIPTIN"
+   ],
+   "has_bw": false,
+   "id": "97b5b77b-766b-4f55-b7f8-21a0214e6ee5",
+   "manufacturer": [
+    "A-S Medication Solutions"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "4a758211-8af1-449b-9a10-f3d67d7ec8b6"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20260708",
+   "generic_name": [
+    "SITAGLIPTIN"
+   ],
+   "has_bw": false,
+   "id": "527a68da-18ba-4618-80ab-269746c1070b",
+   "manufacturer": [
+    "A-S Medication Solutions"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "62c4f58b-2b28-4825-aeb6-213ab9b7a026"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20261124",
+   "generic_name": [
+    "SITAGLIPTIN"
+   ],
+   "has_bw": false,
+   "id": "8b2a7874-4bd7-4bc9-a4d3-15b266d0a05e",
+   "manufacturer": [
+    "Cardinal Health 107, LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "9d558f96-24a5-4788-8933-38256c17384b"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20240131",
+   "generic_name": [
+    "SITAGLIPTIN"
+   ],
+   "has_bw": false,
+   "id": "57d5a9ab-a804-4a69-bdec-60a319ad8700",
+   "manufacturer": [
+    "A-S Medication Solutions"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "e2e576e6-6181-4178-b989-61d0e795e559"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20260708",
+   "generic_name": [
+    "SITAGLIPTIN"
+   ],
+   "has_bw": false,
+   "id": "de43e296-456d-415e-b29b-86c5a9c7c174",
+   "manufacturer": [
+    "A-S Medication Solutions"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "eb81a45f-05b8-49de-99ce-5089bd360d9b"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20241114",
+   "generic_name": [
+    "SITAGLIPTIN"
+   ],
+   "has_bw": false,
+   "id": "71d449de-955b-4711-9a44-1e1f66e2e9eb",
+   "manufacturer": [
+    "Merck Sharp & Dohme LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "f85a48d0-0407-4c50-b0fa-7673a160bf01"
+  }
+ ],
+ "NDA022006": [
+  {
+   "dosage_form": null,
+   "effective_time": "20211020",
+   "generic_name": [
+    "VIGABATRIN"
+   ],
+   "has_bw": true,
+   "id": "d2901195-e325-4ca5-8453-b020a77ba6aa",
+   "manufacturer": [
+    "Lundbeck Pharmaceuticals LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "a88ac1b4-e2c9-45c0-b321-4785902172e3"
+  }
+ ],
+ "NDA022014": [
+  {
+   "dosage_form": null,
+   "effective_time": "20241029",
+   "generic_name": [
+    "ESTRADIOL"
+   ],
+   "has_bw": true,
+   "id": "2da3b881-d6b1-4996-889b-cd882108af38",
+   "manufacturer": [
+    "Padagis US LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "TRANSDERMAL"
+   ],
+   "set_id": "9a0aa631-133d-406b-9d32-8a1a99af4e50"
+  }
+ ],
+ "NDA022081": [
+  {
+   "dosage_form": null,
+   "effective_time": "20260622",
+   "generic_name": [
+    "AMBRISENTAN"
+   ],
+   "has_bw": true,
+   "id": "2808f55e-aed5-40c7-832b-630e1408951c",
+   "manufacturer": [
+    "Gilead Sciences, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "725d4e73-6c83-477a-adc6-0ae4a133a844"
+  }
+ ],
+ "NDA022110": [
+  {
+   "dosage_form": null,
+   "effective_time": "20251219",
+   "generic_name": [
+    "TELAVANCIN HYDROCHLORIDE"
+   ],
+   "has_bw": true,
+   "id": "7664f8a4-33c4-4f30-998e-86333640c44d",
+   "manufacturer": [
+    "Cumberland Pharmaceuticals Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAVENOUS"
+   ],
+   "set_id": "5359b759-db7c-4672-9e8a-59c93869bd91"
+  }
+ ],
+ "NDA022165": [
+  {
+   "dosage_form": null,
+   "effective_time": "20240104",
+   "generic_name": [
+    "DICLOFENAC POTASSIUM"
+   ],
+   "has_bw": true,
+   "id": "9c24af27-0a21-4fb7-a8fb-55c92373b852",
+   "manufacturer": [
+    "Leading Pharma, LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "9dd418b2-4b0e-498c-b453-f580c69ddc6d"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20241211",
+   "generic_name": [
+    "DICLOFENAC POTASSIUM"
+   ],
+   "has_bw": true,
+   "id": "b9a3d927-3dc3-4860-ac3b-3dd20df47dd6",
+   "manufacturer": [
+    "Assertio Therapeutics, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "d249ced1-4ca0-4f57-adcb-23440f58f659"
+  }
+ ],
+ "NDA022192": [
+  {
+   "dosage_form": null,
+   "effective_time": "20260506",
+   "generic_name": [
+    "ILOPERIDONE"
+   ],
+   "has_bw": true,
+   "id": "2609a5b3-d7ec-48a9-a32b-54a9b207f9aa",
+   "manufacturer": [
+    "Vanda Pharmaceuticals Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "33f60b40-3fca-11de-8f56-0002a5d5c51b"
+  }
+ ],
+ "NDA022202": [
+  {
+   "dosage_form": null,
+   "effective_time": "20250314",
+   "generic_name": [
+    "DICLOFENAC POTASSIUM"
+   ],
+   "has_bw": true,
+   "id": "9f4d938d-3f9c-41b0-bb9b-82fd4487cf66",
+   "manufacturer": [
+    "Leading Pharma, LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "698690a7-4978-4457-b123-0a670bbab481"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20250121",
+   "generic_name": [
+    "DICLOFENAC POTASSIUM"
+   ],
+   "has_bw": true,
+   "id": "464b7132-9a4f-4fcf-9338-38fb2cf0056d",
+   "manufacturer": [
+    "Bryant Ranch Prepack"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "69ab6f91-5770-480c-8bd1-8c1f1f8bfdb5"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20250903",
+   "generic_name": [
+    "DICLOFENAC POTASSIUM"
+   ],
+   "has_bw": true,
+   "id": "73f6a60d-3089-4936-84df-8c28c49cb441",
+   "manufacturer": [
+    "Assertio Therapeutics, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "c982eca0-fc41-11e1-a9c8-0002a5d5c51b"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20260301",
+   "generic_name": [
+    "DICLOFENAC POTASSIUM"
+   ],
+   "has_bw": true,
+   "id": "5a0953ef-56b9-08cb-e063-6294a90a45b5",
+   "manufacturer": [
+    "Assertio Specialty Pharmaceuticals LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "ed2a8868-78eb-47b8-8f46-0f70e2891e07"
+  }
+ ],
+ "NDA022247": [
+  {
+   "dosage_form": null,
+   "effective_time": "20260731",
+   "generic_name": [
+    "CONJUGATED ESTROGENS/BAZEDOXIFENE"
+   ],
+   "has_bw": true,
+   "id": "7e3443ae-8aa6-473c-923c-aac11d3b30e9",
+   "manufacturer": [
+    "U.S. Pharmaceuticals"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "e16705d8-4472-4f83-96ac-69fa2be066cb"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20260428",
+   "generic_name": [
+    "CONJUGATED ESTROGENS/BAZEDOXIFENE"
+   ],
+   "has_bw": true,
+   "id": "3b6b80ea-b8f1-4a40-bd09-0fc3ff88b498",
+   "manufacturer": [
+    "Wyeth Pharmaceuticals LLC, a subsidiary of Pfizer Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "e1b75458-2e5b-46b9-92c6-fa6daba3770f"
+  }
+ ],
+ "NDA022262": [
+  {
+   "dosage_form": null,
+   "effective_time": "20241031",
+   "generic_name": [
+    "LEVONORGESTREL/ETHINYL ESTRADIOL AND ETHINYL ESTRADIOL"
+   ],
+   "has_bw": true,
+   "id": "e7096f2a-b121-4657-912b-4f4eddaa22f3",
+   "manufacturer": [
+    "Teva Pharmaceuticals USA, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [],
+   "set_id": "4a48e24c-9280-47fe-b200-9b79a7f6bd96"
+  }
+ ],
+ "NDA022275": [
+  {
+   "dosage_form": null,
+   "effective_time": "20260507",
+   "generic_name": [
+    "TOLVAPTAN"
+   ],
+   "has_bw": true,
+   "id": "96cac6b9-6a43-4a69-ae83-fa739f14237d",
+   "manufacturer": [
+    "Otsuka America Pharmaceutical, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "5526617c-c7b9-4556-886d-729bbabbc566"
+  }
+ ],
+ "NDA022291": [
+  {
+   "dosage_form": null,
+   "effective_time": "20251218",
+   "generic_name": [
+    "ELTROMBOPAG OLAMINE"
+   ],
+   "has_bw": true,
+   "id": "b8a1cc48-9aaf-486a-9305-090acccb5c02",
+   "manufacturer": [
+    "Novartis Pharmaceuticals Corporation"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "7714a0ed-34bb-46e6-a0a5-b363908b22c2"
+  }
+ ],
+ "NDA022348": [
+  {
+   "dosage_form": null,
+   "effective_time": "20260129",
+   "generic_name": [
+    "IBUPROFEN"
+   ],
+   "has_bw": true,
+   "id": "5ae546e7-3ced-49f9-8f17-c0bb0776ae8a",
+   "manufacturer": [
+    "Cumberland Pharmaceuticals Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAVENOUS"
+   ],
+   "set_id": "1eaa7790-f1a1-4f51-b10a-cbbaf033f684"
+  }
+ ],
+ "NDA022382": [
+  {
+   "dosage_form": null,
+   "effective_time": "20241205",
+   "generic_name": [
+    "KETOROLAC TROMETHAMINE"
+   ],
+   "has_bw": true,
+   "id": "6ec8c9cf-7780-4bb1-8233-8a4e28ab43f0",
+   "manufacturer": [
+    "Zyla Life Sciences US LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "NASAL"
+   ],
+   "set_id": "97005a1c-167e-4676-bae7-e49b38c36f9e"
+  }
+ ],
+ "NDA022549": [
+  {
+   "dosage_form": null,
+   "effective_time": "20261001",
+   "generic_name": [
+    "LOXAPINE"
+   ],
+   "has_bw": true,
+   "id": "5ccbaa84-c412-1acc-e063-6394a90a8110",
+   "manufacturer": [
+    "Alexza Pharmaceuticals, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "RESPIRATORY (INHALATION)"
+   ],
+   "set_id": "50e11732-7387-452d-b3e6-db3a431d5c4a"
+  }
+ ],
+ "NDA050317": [
+  {
+   "dosage_form": null,
+   "effective_time": "20250310",
+   "generic_name": [
+    "LINCOMYCIN HYDROCHLORIDE"
+   ],
+   "has_bw": true,
+   "id": "7e2f3780-88ee-4971-a4ab-3d6cd972c42c",
+   "manufacturer": [
+    "Pharmacia & Upjohn Company LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAMUSCULAR",
+    "INTRAVENOUS",
+    "SUBCONJUNCTIVAL"
+   ],
+   "set_id": "c01906fa-2c73-4c13-9765-2fd06628d263"
+  }
+ ],
+ "NDA050616": [
+  {
+   "dosage_form": null,
+   "effective_time": "20260722",
+   "generic_name": [
+    "TOBRAMYCIN AND DEXAMETHASONE"
+   ],
+   "has_bw": false,
+   "id": "81fcc79f-0170-4a8c-a938-f440a3d48dbf",
+   "manufacturer": [
+    "Novartis Pharmaceuticals Corporation"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "OPHTHALMIC"
+   ],
+   "set_id": "7f310e0e-0d3b-493d-b6c4-238493a2a9b9"
+  }
+ ],
+ "NDA050708": [
+  {
+   "dosage_form": null,
+   "effective_time": "20230825",
+   "generic_name": [
+    "TACROLIMUS"
+   ],
+   "has_bw": true,
+   "id": "e9157663-1515-4ba3-83b5-1622cf6f0f99",
+   "manufacturer": [
+    "Astellas Pharma US, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL",
+    "INTRAVENOUS"
+   ],
+   "set_id": "7f667de1-9dfa-4bd6-8ba0-15ee2d78873b"
+  }
+ ],
+ "NDA050709": [
+  {
+   "dosage_form": null,
+   "effective_time": "20230825",
+   "generic_name": [
+    "TACROLIMUS"
+   ],
+   "has_bw": true,
+   "id": "e9157663-1515-4ba3-83b5-1622cf6f0f99",
+   "manufacturer": [
+    "Astellas Pharma US, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL",
+    "INTRAVENOUS"
+   ],
+   "set_id": "7f667de1-9dfa-4bd6-8ba0-15ee2d78873b"
+  }
+ ],
+ "NDA050722": [
+  {
+   "dosage_form": null,
+   "effective_time": "20260805",
+   "generic_name": [
+    "MYCOPHENOLATE MOFETIL",
+    "MYCOPHENOLATE MOFETIL HYDROCHLORIDE"
+   ],
+   "has_bw": true,
+   "id": "1e79ff42-b246-420f-96af-a7b8cbf6e76e",
+   "manufacturer": [
+    "Genentech, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL",
+    "INTRAVENOUS"
+   ],
+   "set_id": "37241e87-4af4-4dc3-a1aa-ea6f20d8dc40"
+  }
+ ],
+ "NDA050723": [
+  {
+   "dosage_form": null,
+   "effective_time": "20260805",
+   "generic_name": [
+    "MYCOPHENOLATE MOFETIL",
+    "MYCOPHENOLATE MOFETIL HYDROCHLORIDE"
+   ],
+   "has_bw": true,
+   "id": "1e79ff42-b246-420f-96af-a7b8cbf6e76e",
+   "manufacturer": [
+    "Genentech, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL",
+    "INTRAVENOUS"
+   ],
+   "set_id": "37241e87-4af4-4dc3-a1aa-ea6f20d8dc40"
+  }
+ ],
+ "NDA050758": [
+  {
+   "dosage_form": null,
+   "effective_time": "20260805",
+   "generic_name": [
+    "MYCOPHENOLATE MOFETIL",
+    "MYCOPHENOLATE MOFETIL HYDROCHLORIDE"
+   ],
+   "has_bw": true,
+   "id": "1e79ff42-b246-420f-96af-a7b8cbf6e76e",
+   "manufacturer": [
+    "Genentech, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL",
+    "INTRAVENOUS"
+   ],
+   "set_id": "37241e87-4af4-4dc3-a1aa-ea6f20d8dc40"
+  }
+ ],
+ "NDA050759": [
+  {
+   "dosage_form": null,
+   "effective_time": "20260805",
+   "generic_name": [
+    "MYCOPHENOLATE MOFETIL",
+    "MYCOPHENOLATE MOFETIL HYDROCHLORIDE"
+   ],
+   "has_bw": true,
+   "id": "1e79ff42-b246-420f-96af-a7b8cbf6e76e",
+   "manufacturer": [
+    "Genentech, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL",
+    "INTRAVENOUS"
+   ],
+   "set_id": "37241e87-4af4-4dc3-a1aa-ea6f20d8dc40"
+  }
+ ],
+ "NDA050791": [
+  {
+   "dosage_form": null,
+   "effective_time": "20260729",
+   "generic_name": [
+    "MYCOPHENOLIC ACID"
+   ],
+   "has_bw": true,
+   "id": "dd888996-35e0-4e02-af87-7557820412bc",
+   "manufacturer": [
+    "Novartis Pharmaceuticals Corporation"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "eed26501-890d-4ff6-88e7-6dbea4726e53"
+  }
+ ],
+ "NDA200603": [
+  {
+   "dosage_form": null,
+   "effective_time": "20250131",
+   "generic_name": [
+    "LURASIDONE HYDROCHLORIDE"
+   ],
+   "has_bw": true,
+   "id": "7383b0e0-01e8-4778-96f0-6f2e0c9586ae",
+   "manufacturer": [
+    "Sumitomo Pharma America, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "afad3051-9df2-4c54-9684-e8262a133af8"
+  }
+ ],
+ "NDA201023": [
+  {
+   "dosage_form": null,
+   "effective_time": "20251007",
+   "generic_name": [
+    "CABAZITAXEL"
+   ],
+   "has_bw": true,
+   "id": "66314b60-5135-400e-933a-d4974397fdaa",
+   "manufacturer": [
+    "Sanofi-Aventis U.S. LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [],
+   "set_id": "de3d9c26-572b-4ea4-9b2d-dd58a2b3e8fa"
+  }
+ ],
+ "NDA201195": [
+  {
+   "dosage_form": null,
+   "effective_time": "20240815",
+   "generic_name": [
+    "DOCETAXEL"
+   ],
+   "has_bw": true,
+   "id": "1fbda3cb-1ba1-490d-e063-6294a90a6777",
+   "manufacturer": [
+    "Accord Healthcare Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAVENOUS"
+   ],
+   "set_id": "f59f7811-70b7-4c44-99f7-4f4fdce3ed22"
+  }
+ ],
+ "NDA201525": [
+  {
+   "dosage_form": null,
+   "effective_time": "20231121",
+   "generic_name": [
+    "DOCETAXEL"
+   ],
+   "has_bw": true,
+   "id": "ea75a39e-4a14-4785-b276-5094b5af1a35",
+   "manufacturer": [
+    "Baxter Healthcare Corporation"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAVENOUS"
+   ],
+   "set_id": "0e0f06bd-d190-45da-be8b-062e8de01970"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20231107",
+   "generic_name": [
+    "DOCETAXEL"
+   ],
+   "has_bw": true,
+   "id": "4142deb5-9110-4cb8-8319-8a9f1cd04647",
+   "manufacturer": [
+    "Sandoz Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAVENOUS"
+   ],
+   "set_id": "e03d1378-6889-43d5-a34c-f96132cffa88"
+  }
+ ],
+ "NDA202067": [
+  {
+   "dosage_form": null,
+   "effective_time": "20261016",
+   "generic_name": [
+    "CLOBAZAM"
+   ],
+   "has_bw": true,
+   "id": "d845552e-fc73-4f40-98b6-d7b1c9106269",
+   "manufacturer": [
+    "Lundbeck Pharmaceuticals LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "de03bd69-2dca-459c-93b4-541fd3e9571c"
+  }
+ ],
+ "NDA202714": [
+  {
+   "dosage_form": null,
+   "effective_time": "20250618",
+   "generic_name": [
+    "CARFILZOMIB"
+   ],
+   "has_bw": false,
+   "id": "600cd22c-3a74-442e-a65d-c06d47bb892a",
+   "manufacturer": [
+    "Onyx Pharmaceuticals, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAVENOUS"
+   ],
+   "set_id": "ea66eb30-e665-4693-99a1-a9d3b4bbe2d6"
+  }
+ ],
+ "NDA203479": [
+  {
+   "dosage_form": null,
+   "effective_time": "20260906",
+   "generic_name": [
+    "CLOZAPINE"
+   ],
+   "has_bw": true,
+   "id": "5ad93201-28d4-44d3-e063-6394a90ab9da",
+   "manufacturer": [
+    "TruPharma LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "2592c9a8-fd74-4e0d-a895-b07b014cf355"
+  }
+ ],
+ "NDA203505": [
+  {
+   "dosage_form": null,
+   "effective_time": "20261120",
+   "generic_name": [
+    "OSPEMIFENE"
+   ],
+   "has_bw": true,
+   "id": "5e103174-8712-4d19-b503-95ec2734404e",
+   "manufacturer": [
+    "Duchesnay USA, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "9accbcc9-78ee-4f84-9b7e-704f2ab1c413"
+  }
+ ],
+ "NDA203993": [
+  {
+   "dosage_form": null,
+   "effective_time": "20261016",
+   "generic_name": [
+    "CLOBAZAM"
+   ],
+   "has_bw": true,
+   "id": "d845552e-fc73-4f40-98b6-d7b1c9106269",
+   "manufacturer": [
+    "Lundbeck Pharmaceuticals LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "de03bd69-2dca-459c-93b4-541fd3e9571c"
+  }
+ ],
+ "NDA204168": [
+  {
+   "dosage_form": null,
+   "effective_time": "20240430",
+   "generic_name": [
+    "LEVOMILNACIPRAN HYDROCHLORIDE"
+   ],
+   "has_bw": true,
+   "id": "b4f9c587-d1eb-462b-bad2-ed0ce6d76c57",
+   "manufacturer": [
+    "Allergan, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "f371258d-91b3-4b6a-ac99-434a1964c3af"
+  }
+ ],
+ "NDA204410": [
+  {
+   "dosage_form": null,
+   "effective_time": "20250411",
+   "generic_name": [
+    "MACITENTAN"
+   ],
+   "has_bw": true,
+   "id": "3282790e-e454-3214-e063-6294a90a526b",
+   "manufacturer": [
+    "Actelion Pharmaceuticals US, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "1e484a50-55db-4b85-8c57-6cd1b0353abd"
+  }
+ ],
+ "NDA204447": [
+  {
+   "dosage_form": null,
+   "effective_time": "20250305",
+   "generic_name": [
+    "VORTIOXETINE"
+   ],
+   "has_bw": true,
+   "id": "186fcd68-438e-427f-ae19-8042c15baa78",
+   "manufacturer": [
+    "Takeda Pharmaceuticals America, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "1a5b68e2-14d0-419d-9ec6-1ca97145e838"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20260423",
+   "generic_name": [
+    "VORTIOXETINE"
+   ],
+   "has_bw": true,
+   "id": "50249818-e49f-9873-e063-6394a90ac7d9",
+   "manufacturer": [
+    "REMEDYREPACK INC."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "239215eb-be32-4286-9677-1e5556c6cccf"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20260423",
+   "generic_name": [
+    "VORTIOXETINE"
+   ],
+   "has_bw": true,
+   "id": "50254973-3e27-33a6-e063-6294a90aea61",
+   "manufacturer": [
+    "REMEDYREPACK INC."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "bd0107e5-1cb9-4b40-a6af-fa65fcbe6b4e"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20260217",
+   "generic_name": [
+    "VORTIOXETINE"
+   ],
+   "has_bw": true,
+   "id": "7b53e0ea-8161-474c-b623-734841128a9a",
+   "manufacturer": [
+    "Cardinal Health 107, LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "cb1e9df4-dd74-4073-9d78-bb55593dd000"
+  }
+ ],
+ "NDA204516": [
+  {
+   "dosage_form": null,
+   "effective_time": "20230901",
+   "generic_name": [
+    "PAROXETINE"
+   ],
+   "has_bw": true,
+   "id": "2da9c1a5-7b6c-4990-b6a5-1b06e1dd85cd",
+   "manufacturer": [
+    "Padagis US LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "1383d713-79b9-45bd-bd06-65707f28bc99"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20250428",
+   "generic_name": [
+    "PAROXETINE"
+   ],
+   "has_bw": true,
+   "id": "a33eb37f-c69b-41f3-9d18-540bfd226aa6",
+   "manufacturer": [
+    "Legacy Pharma USA, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "502311b3-b617-4cbd-a3ab-a60f2c62880a"
+  }
+ ],
+ "NDA204671": [
+  {
+   "dosage_form": null,
+   "effective_time": "20241226",
+   "generic_name": [
+    "SOFOSBUVIR"
+   ],
+   "has_bw": true,
+   "id": "74c52ec6-8358-4e63-b299-64ec1ff7f434",
+   "manufacturer": [
+    "Gilead Sciences, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "80beab2c-396e-4a37-a4dc-40fdb62859cf"
+  }
+ ],
+ "NDA204781": [
+  {
+   "dosage_form": null,
+   "effective_time": "20250312",
+   "generic_name": [
+    "GADOTERATE MEGLUMINE"
+   ],
+   "has_bw": true,
+   "id": "541cb475-4dbe-4348-a96b-593cd957a183",
+   "manufacturer": [
+    "Guerbet LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAVENOUS"
+   ],
+   "set_id": "82b83e61-6af8-4225-aa39-8cbf206f65b0"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20250314",
+   "generic_name": [
+    "GADOTERATE MEGLUMINE"
+   ],
+   "has_bw": true,
+   "id": "313093fe-89fb-4ca8-973c-f36175bb47df",
+   "manufacturer": [
+    "Guerbet LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAVENOUS"
+   ],
+   "set_id": "e2c4a5ac-2df2-4cf4-a2d3-6fbe2d898ebc"
+  }
+ ],
+ "NDA205572": [
+  {
+   "dosage_form": null,
+   "effective_time": "20240717",
+   "generic_name": [
+    "MOXIFLOXACIN HYDROCHLORIDE"
+   ],
+   "has_bw": true,
+   "id": "1d783072-b073-e384-e063-6394a90a7460",
+   "manufacturer": [
+    "Hp Halden Pharma AS"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAVENOUS"
+   ],
+   "set_id": "6067b2ee-2171-49bb-aa07-1d401ebf4f2e"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20240506",
+   "generic_name": [
+    "MOXIFLOXACIN HYDROCHLORIDE"
+   ],
+   "has_bw": true,
+   "id": "4070f637-059f-4e3d-8cf3-e5256a46ff3e",
+   "manufacturer": [
+    "Fresenius Kabi USA, LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAVENOUS"
+   ],
+   "set_id": "a4e28b09-714b-46e7-b4e6-0163cad78fc5"
+  }
+ ],
+ "NDA205776": [
+  {
+   "dosage_form": null,
+   "effective_time": "20251215",
+   "generic_name": [
+    "METHOTREXATE"
+   ],
+   "has_bw": true,
+   "id": "29d04017-dd64-4dea-a064-7b3b0805f423",
+   "manufacturer": [
+    "Medexus Pharma Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "SUBCUTANEOUS"
+   ],
+   "set_id": "d0075461-0e7e-4967-9c9b-d6440e912c0e"
+  }
+ ],
+ "NDA205834": [
+  {
+   "dosage_form": null,
+   "effective_time": "20250110",
+   "generic_name": [
+    "LEDIPASVIR AND SOFOSBUVIR"
+   ],
+   "has_bw": true,
+   "id": "bd8387fe-8338-4241-b084-aec76726f8a9",
+   "manufacturer": [
+    "Asegua Therapeutics LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "46f4a73b-0cd6-4902-9092-3ac79e882c1a"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20261106",
+   "generic_name": [
+    "LEDIPASVIR AND SOFOSBUVIR"
+   ],
+   "has_bw": true,
+   "id": "5fa2f6f7-935b-fb04-e063-6294a90afb0f",
+   "manufacturer": [
+    "Gilead Sciences, Inc"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "f4ec77e4-bae8-4db0-b3d5-bde09c5fa075"
+  }
+ ],
+ "NDA205858": [
+  {
+   "dosage_form": null,
+   "effective_time": "20260910",
+   "generic_name": [
+    "IDELALISIB"
+   ],
+   "has_bw": true,
+   "id": "131deed3-54eb-44c8-aab5-5e93c70db69f",
+   "manufacturer": [
+    "Gilead Sciences, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "efbdafa9-d18c-4e85-b4a2-1e620fc74e50"
+  }
+ ],
+ "NDA206910": [
+  {
+   "dosage_form": null,
+   "effective_time": "20251211",
+   "generic_name": [
+    "DEFERASIROX"
+   ],
+   "has_bw": true,
+   "id": "028e6158-3b78-41dd-99a8-6acb582f7245",
+   "manufacturer": [
+    "Novartis Pharmaceuticals Corporation"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "fee89140-fff1-4443-9f42-24ac004fcda1"
+  }
+ ],
+ "NDA207027": [
+  {
+   "dosage_form": null,
+   "effective_time": "20251218",
+   "generic_name": [
+    "ELTROMBOPAG OLAMINE"
+   ],
+   "has_bw": true,
+   "id": "b8a1cc48-9aaf-486a-9305-090acccb5c02",
+   "manufacturer": [
+    "Novartis Pharmaceuticals Corporation"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "7714a0ed-34bb-46e6-a0a5-b363908b22c2"
+  }
+ ],
+ "NDA207946": [
+  {
+   "dosage_form": null,
+   "effective_time": "20250218",
+   "generic_name": [
+    "PALIPERIDONE PALMITATE"
+   ],
+   "has_bw": true,
+   "id": "2e6ef0e1-19d2-7d78-e063-6394a90ae8a6",
+   "manufacturer": [
+    "Janssen Pharmaceuticals, Inc"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAMUSCULAR"
+   ],
+   "set_id": "6cd61892-d2cb-434d-83ed-5c1b2c4e7a0b"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20250214",
+   "generic_name": [
+    "PALIPERIDONE PALMITATE"
+   ],
+   "has_bw": true,
+   "id": "2e1c6fa0-3051-4a53-e063-6294a90ad1c3",
+   "manufacturer": [
+    "Janssen Pharmaceuticals, Inc"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAMUSCULAR"
+   ],
+   "set_id": "c39e65d7-fa44-4e4c-8b12-a654d3ed0eae"
+  }
+ ],
+ "NDA207968": [
+  {
+   "dosage_form": null,
+   "effective_time": "20251211",
+   "generic_name": [
+    "DEFERASIROX"
+   ],
+   "has_bw": true,
+   "id": "028e6158-3b78-41dd-99a8-6acb582f7245",
+   "manufacturer": [
+    "Novartis Pharmaceuticals Corporation"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "fee89140-fff1-4443-9f42-24ac004fcda1"
+  }
+ ],
+ "NDA208082": [
+  {
+   "dosage_form": null,
+   "effective_time": "20250228",
+   "generic_name": [
+    "DEUTETRABENAZINE"
+   ],
+   "has_bw": true,
+   "id": "56db9945-1fc1-421c-a311-32199bc98890",
+   "manufacturer": [
+    "Teva Neuroscience, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "7ea3c60a-45c7-44cc-afc2-d87fa53993c0"
+  }
+ ],
+ "NDA208215": [
+  {
+   "dosage_form": null,
+   "effective_time": "20260707",
+   "generic_name": [
+    "EMTRICITABINE AND TENOFOVIR ALAFENAMIDE"
+   ],
+   "has_bw": true,
+   "id": "136e06f8-479d-4ecf-99f4-2a000ae61412",
+   "manufacturer": [
+    "Gilead Sciences, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "06f66e98-e6ee-4538-9506-6c1282cc14c1"
+  }
+ ],
+ "NDA208261": [
+  {
+   "dosage_form": null,
+   "effective_time": "20260313",
+   "generic_name": [
+    "ELBASVIR AND GRAZOPREVIR"
+   ],
+   "has_bw": true,
+   "id": "227ae348-5f6f-44d8-a6dc-103e63d28102",
+   "manufacturer": [
+    "Merck Sharp & Dohme LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "164dc02a-9180-426a-b8b5-04ab39d2bbd4"
+  }
+ ],
+ "NDA208341": [
+  {
+   "dosage_form": null,
+   "effective_time": "20240605",
+   "generic_name": [
+    "VELPATASVIR AND SOFOSBUVIR"
+   ],
+   "has_bw": true,
+   "id": "4e28b652-df20-450d-9f6e-4cc6e355e223",
+   "manufacturer": [
+    "Gilead Sciences, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "7f30631a-ee3b-4cfe-866b-964df3f0a44f"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20250306",
+   "generic_name": [
+    "VELPATASVIR AND SOFOSBUVIR"
+   ],
+   "has_bw": true,
+   "id": "314b9ef7-c6e5-44c9-9fbf-b0d35a24cd7d",
+   "manufacturer": [
+    "Asegua Therapeutics LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "d0c1a945-4440-4b5c-81aa-693ed3db597c"
+  }
+ ],
+ "NDA208653": [
+  {
+   "dosage_form": null,
+   "effective_time": "20250107",
+   "generic_name": [
+    "BENZHYDROCODONE AND ACETAMINOPHEN"
+   ],
+   "has_bw": true,
+   "id": "29a56d99-ac58-69d0-e063-6394a90a32a0",
+   "manufacturer": [
+    "Zevra Therapeutics, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "0590d4e5-7107-4015-a6a8-deac14265aa2"
+  }
+ ],
+ "NDA208684": [
+  {
+   "dosage_form": null,
+   "effective_time": "20261013",
+   "generic_name": [
+    "DEFLAZACORT"
+   ],
+   "has_bw": false,
+   "id": "2b07ec82-2eb4-4a87-9787-9c2db6a0649b",
+   "manufacturer": [
+    "PTC Therapeutics, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "31b347d2-f156-4055-9d8f-7cf0df420296"
+  }
+ ],
+ "NDA208685": [
+  {
+   "dosage_form": null,
+   "effective_time": "20261013",
+   "generic_name": [
+    "DEFLAZACORT"
+   ],
+   "has_bw": false,
+   "id": "2b07ec82-2eb4-4a87-9787-9c2db6a0649b",
+   "manufacturer": [
+    "PTC Therapeutics, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "31b347d2-f156-4055-9d8f-7cf0df420296"
+  }
+ ],
+ "NDA209241": [
+  {
+   "dosage_form": null,
+   "effective_time": "20260417",
+   "generic_name": [
+    "VALBENAZINE"
+   ],
+   "has_bw": true,
+   "id": "bbfcd3d3-5b8b-411d-9cb6-3521a4e36e6b",
+   "manufacturer": [
+    "Neurocrine Biosciences, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "4c970164-cafb-421f-9eb5-c226ef0a3417"
+  }
+ ],
+ "NDA210115": [
+  {
+   "dosage_form": null,
+   "effective_time": "20230825",
+   "generic_name": [
+    "TACROLIMUS"
+   ],
+   "has_bw": true,
+   "id": "e9157663-1515-4ba3-83b5-1622cf6f0f99",
+   "manufacturer": [
+    "Astellas Pharma US, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL",
+    "INTRAVENOUS"
+   ],
+   "set_id": "7f667de1-9dfa-4bd6-8ba0-15ee2d78873b"
+  }
+ ],
+ "NDA210833": [
+  {
+   "dosage_form": null,
+   "effective_time": "20251201",
+   "generic_name": [
+    "CLOBAZAM"
+   ],
+   "has_bw": true,
+   "id": "4a004ed9-140a-4054-843c-4e31d42667ec",
+   "manufacturer": [
+    "Aquestive Therapeutics"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "5e3d8fcb-aa7d-4822-88fc-4f06264c3242"
+  }
+ ],
+ "NDA211155": [
+  {
+   "dosage_form": null,
+   "effective_time": "20251218",
+   "generic_name": [
+    "DUVELISIB"
+   ],
+   "has_bw": true,
+   "id": "30ff13f0-1e77-43de-99c9-c309834f1e63",
+   "manufacturer": [
+    "Secura Bio, Inc"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "e3c5ac56-e1f6-473a-bc73-687836534780"
+  }
+ ],
+ "NDA211321": [
+  {
+   "dosage_form": null,
+   "effective_time": "20261016",
+   "generic_name": [
+    "MIDAZOLAM"
+   ],
+   "has_bw": true,
+   "id": "5df98158-3d4e-e281-e063-6294a90ac623",
+   "manufacturer": [
+    "UCB, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "NASAL"
+   ],
+   "set_id": "2b29422e-54d5-4a49-8522-e9cf752368c3"
+  }
+ ],
+ "NDA211349": [
+  {
+   "dosage_form": null,
+   "effective_time": "20261001",
+   "generic_name": [
+    "GILTERITINIB"
+   ],
+   "has_bw": true,
+   "id": "cee167a0-32ac-4cc2-957b-a10b685ed206",
+   "manufacturer": [
+    "Astellas Pharma US, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "b5ff59aa-9c0d-49a8-9053-1f179b482383"
+  }
+ ],
+ "NDA211635": [
+  {
+   "dosage_form": null,
+   "effective_time": "20260603",
+   "generic_name": [
+    "DIAZEPAM"
+   ],
+   "has_bw": true,
+   "id": "6642d0cb-3186-4b4c-8a67-c3f92081fbd0",
+   "manufacturer": [
+    "Neurelis, Inc"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "NASAL"
+   ],
+   "set_id": "1a8bcc90-68fa-474d-832c-0df01e825f39"
+  }
+ ],
+ "NDA211810": [
+  {
+   "dosage_form": null,
+   "effective_time": "20250116",
+   "generic_name": [
+    "PEXIDARTINIB HYDROCHLORIDE"
+   ],
+   "has_bw": true,
+   "id": "00774850-56e9-4fb9-85e8-586967a9a5f1",
+   "manufacturer": [
+    "Daiichi Sankyo Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "7b0ec4bf-b2ac-49ee-96af-7740ad3f2e16"
+  }
+ ],
+ "NDA211962": [
+  {
+   "dosage_form": null,
+   "effective_time": "20230323",
+   "generic_name": [
+    "VANCOMYCIN"
+   ],
+   "has_bw": true,
+   "id": "e49b6589-caca-4c8f-8c57-55a1ee7774cc",
+   "manufacturer": [
+    "Xellia Pharmaceuticals USA LLC"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAVENOUS"
+   ],
+   "set_id": "60bee69b-be70-412c-9e83-a24a0a8a5e7b"
+  },
+  {
+   "dosage_form": null,
+   "effective_time": "20260819",
+   "generic_name": [
+    "VANCOMYCIN"
+   ],
+   "has_bw": false,
+   "id": "7bddeff1-1858-437c-b772-b063a7e7c6f8",
+   "manufacturer": [
+    "Hikma Pharmaceuticals USA Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "INTRAVENOUS"
+   ],
+   "set_id": "72e9c5e2-07cc-4a8b-ba64-b2e7619ea560"
+  }
+ ],
+ "NDA212477": [
+  {
+   "dosage_form": null,
+   "effective_time": "20261106",
+   "generic_name": [
+    "LEDIPASVIR AND SOFOSBUVIR"
+   ],
+   "has_bw": true,
+   "id": "5fa2f6f7-935b-fb04-e063-6294a90afb0f",
+   "manufacturer": [
+    "Gilead Sciences, Inc"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "f4ec77e4-bae8-4db0-b3d5-bde09c5fa075"
+  }
+ ],
+ "NDA212480": [
+  {
+   "dosage_form": null,
+   "effective_time": "20241226",
+   "generic_name": [
+    "SOFOSBUVIR"
+   ],
+   "has_bw": true,
+   "id": "74c52ec6-8358-4e63-b299-64ec1ff7f434",
+   "manufacturer": [
+    "Gilead Sciences, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "80beab2c-396e-4a37-a4dc-40fdb62859cf"
+  }
+ ],
+ "NDA214187": [
+  {
+   "dosage_form": null,
+   "effective_time": "20240605",
+   "generic_name": [
+    "VELPATASVIR AND SOFOSBUVIR"
+   ],
+   "has_bw": true,
+   "id": "4e28b652-df20-450d-9f6e-4cc6e355e223",
+   "manufacturer": [
+    "Gilead Sciences, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "7f30631a-ee3b-4cfe-866b-964df3f0a44f"
+  }
+ ],
+ "NDA216354": [
+  {
+   "dosage_form": null,
+   "effective_time": "20250228",
+   "generic_name": [
+    "DEUTETRABENAZINE"
+   ],
+   "has_bw": true,
+   "id": "56db9945-1fc1-421c-a311-32199bc98890",
+   "manufacturer": [
+    "Teva Neuroscience, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "7ea3c60a-45c7-44cc-afc2-d87fa53993c0"
+  }
+ ],
+ "NDA216578": [
+  {
+   "dosage_form": null,
+   "effective_time": "20260226",
+   "generic_name": [
+    "FEZOLINETANT"
+   ],
+   "has_bw": true,
+   "id": "462f0a23-98d6-4154-b113-322008069743",
+   "manufacturer": [
+    "Astellas Pharma US, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "cae9f798-24f9-4580-a4fc-e6c710cbda3c"
+  }
+ ],
+ "NDA217686": [
+  {
+   "dosage_form": null,
+   "effective_time": "20260814",
+   "generic_name": [
+    "APROCITENTAN"
+   ],
+   "has_bw": true,
+   "id": "44bb9bce-c692-4295-805a-14aed0e7fb04",
+   "manufacturer": [
+    "Idorsia Pharmaceuticals Ltd"
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "dfe7a2ee-612c-4aba-834a-d68e6b59a0a6"
+  }
+ ],
+ "NDA218390": [
+  {
+   "dosage_form": null,
+   "effective_time": "20260417",
+   "generic_name": [
+    "VALBENAZINE"
+   ],
+   "has_bw": true,
+   "id": "bbfcd3d3-5b8b-411d-9cb6-3521a4e36e6b",
+   "manufacturer": [
+    "Neurocrine Biosciences, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "4c970164-cafb-421f-9eb5-c226ef0a3417"
+  }
+ ],
+ "NDA218490": [
+  {
+   "dosage_form": null,
+   "effective_time": "20250411",
+   "generic_name": [
+    "MACITENTAN AND TADALAFIL"
+   ],
+   "has_bw": true,
+   "id": "32840e17-39b6-50b2-e063-6394a90a7a37",
+   "manufacturer": [
+    "Actelion Pharmaceuticals US, Inc."
+   ],
+   "product_type": [
+    "HUMAN PRESCRIPTION DRUG"
+   ],
+   "route": [
+    "ORAL"
+   ],
+   "set_id": "6945b183-18d3-40de-afd1-c88e33cc1a63"
+  }
+ ]
+}

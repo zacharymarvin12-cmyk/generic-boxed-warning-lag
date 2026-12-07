@@ -1,0 +1,201 @@
+{
+ "n_pairs": 246,
+ "n_events_with_pairs": 25,
+ "spl_form_matched": 443,
+ "prior_rulings_overriding_new": 2,
+ "pair_classes": {
+  "G": 42,
+  "A": 37,
+  "-": 163,
+  "U": 4
+ },
+ "G": {
+  "call": "GO",
+  "rule": "Wilson LB at n_eff >= 5%",
+  "labeler": {
+   "n": 246,
+   "k": 42,
+   "clusters": 128,
+   "icc": 0.2808543184003499,
+   "rho": 0.2808543184003499,
+   "n_eff": 156.83186953287725,
+   "wilson_lb": 0.1198928927988406
+  },
+  "event_clustered": {
+   "n": 246,
+   "k": 42,
+   "clusters": 25,
+   "icc": 0.23184078051728366,
+   "rho": 0.23184078051728366,
+   "n_eff": 48.256691006387534,
+   "wilson_lb": 0.08999111190379193
+  },
+  "benzo_collapsed_event_clustered": {
+   "n": 246,
+   "k": 42,
+   "clusters": 20,
+   "icc": 0.24749518727878747,
+   "rho": 0.24749518727878747,
+   "n_eff": 32.13921821930912,
+   "wilson_lb": 0.07801176144614874
+  }
+ },
+ "GU": {
+  "call": "GO",
+  "rule": "Wilson LB at n_eff >= 5%",
+  "labeler": {
+   "n": 246,
+   "k": 46,
+   "clusters": 128,
+   "icc": 0.25492595653536776,
+   "rho": 0.25492595653536776,
+   "n_eff": 162.26167773818278,
+   "wilson_lb": 0.1344955644702291
+  },
+  "event_clustered": {
+   "n": 246,
+   "k": 46,
+   "clusters": 25,
+   "icc": 0.2155288087520577,
+   "rho": 0.2155288087520577,
+   "n_eff": 51.14953498160517,
+   "wilson_lb": 0.10351014777732602
+  },
+  "benzo_collapsed_event_clustered": {
+   "n": 246,
+   "k": 46,
+   "clusters": 20,
+   "icc": 0.2278611174813978,
+   "rho": 0.2278611174813978,
+   "n_eff": 34.51994590136582,
+   "wilson_lb": 0.09103279033181749
+  }
+ },
+ "G_by_event": {
+  "ALPRAZOLAM": [
+   5,
+   1,
+   1
+  ],
+  "AMBRISENTAN": [
+   12,
+   2,
+   2
+  ],
+  "ARSENIC TRIOXIDE": [
+   16,
+   1,
+   1
+  ],
+  "BUPIVACAINE HYDROCHLORIDE": [
+   21,
+   3,
+   5
+  ],
+  "BUPIVACAINE HYDROCHLORIDE AND EPINEPHRINE": [
+   1,
+   0,
+   0
+  ],
+  "BUPIVACAINE HYDROCHLORIDE AND EPINEPHRINE BITARTRATE": [
+   2,
+   1,
+   1
+  ],
+  "CHLORDIAZEPOXIDE HYDROCHLORIDE AND CLIDINIUM BROMIDE": [
+   10,
+   1,
+   1
+  ],
+  "CITALOPRAM": [
+   21,
+   2,
+   2
+  ],
+  "CLONAZEPAM": [
+   28,
+   6,
+   7
+  ],
+  "DEXMETHYLPHENIDATE HYDROCHLORIDE": [
+   7,
+   2,
+   2
+  ],
+  "DEXTROAMPHETAMINE SULFATE": [
+   2,
+   0,
+   0
+  ],
+  "DIAZEPAM": [
+   3,
+   0,
+   0
+  ],
+  "DOCETAXEL": [
+   12,
+   0,
+   0
+  ],
+  "GADOTERATE MEGLUMINE": [
+   3,
+   0,
+   0
+  ],
+  "GADOTERIDOL": [
+   1,
+   0,
+   0
+  ],
+  "HYDROXYUREA": [
+   10,
+   10,
+   10
+  ],
+  "IOHEXOL": [
+   1,
+   0,
+   0
+  ],
+  "LORAZEPAM": [
+   4,
+   0,
+   0
+  ],
+  "MACITENTAN": [
+   14,
+   0,
+   0
+  ],
+  "METHOTREXATE": [
+   3,
+   0,
+   0
+  ],
+  "METHYLPHENIDATE HYDROCHLORIDE": [
+   8,
+   4,
+   4
+  ],
+  "MYCOPHENOLIC ACID": [
+   15,
+   0,
+   0
+  ],
+  "PAROXETINE": [
+   1,
+   0,
+   0
+  ],
+  "TRIAZOLAM": [
+   7,
+   1,
+   1
+  ],
+  "VENLAFAXINE HYDROCHLORIDE": [
+   39,
+   8,
+   9
+  ]
+ }
+}

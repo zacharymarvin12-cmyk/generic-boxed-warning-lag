@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software or paper, please cite it as below."
+title: "Superseded or Missing Boxed Warning Text on U.S. Generic Drug Labels after Brand Safety Labeling Changes, 2020-2025"
+type: software
+authors:
+  - family-names: Marvin
+    given-names: Zachary
+license: MIT
+date-released: "2026-12-07"
+year: 2026
+url: "https://github.com/zacharymarvin12-cmyk/generic-boxed-warning-lag"
+repository-code: "https://github.com/zacharymarvin12-cmyk/generic-boxed-warning-lag"
+# The paper text and figures are licensed CC BY 4.0 (see LICENSE-paper).
+# This file records the software licence as MIT, per the package split.
+# This local copy has not been pushed; the named repository is empty pending review.

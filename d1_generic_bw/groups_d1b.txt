@@ -1,0 +1,230 @@
+G000	ALPRAZOLAM	2	34631dbf,969acb29
+  PHRASE: ABUSE, MISUSE, AND ADDICTION; and DEPENDENCE AND WITHDRAWAL
+  RLDFORM: ['TABLET, EXTENDED RELEASE']
+  KEY: NO BW
+
+G001	AMBRISENTAN	1	0e3e3320
+  PHRASE: When pregnancy is detected, discontinue Letairis as soon
+  RLDFORM: ['TABLET']
+  KEY: NO BW
+
+G002	AMBRISENTAN	4	82e51c75,a4978a54,a7dcdea4,fda3e8b5
+  PHRASE: When pregnancy is detected, discontinue Letairis as soon
+  RLDFORM: ['TABLET']
+  KEY: warning: embryo fetal toxicity ambrisentan is contraindicated for use during pregnancy because it may cause major birth defects if used by pregnant patients, based on studies in animals [see contraind
+
+G003	AMBRISENTAN	2	291a782a,4396bab5
+  PHRASE: When pregnancy is detected, discontinue Letairis as soon
+  RLDFORM: ['TABLET']
+  KEY: warning: embryo fetal toxicity ambrisentan tablets are contraindicat ed for use during pregnancy because it may cause major birth defects if used by pregnant patients, based on studies in animals [see
+
+G004	AMBRISENTAN	2	0e418384,32549c43
+  PHRASE: When pregnancy is detected, discontinue Letairis as soon
+  RLDFORM: ['TABLET']
+  KEY: warning: embryo fetal toxicity ambrisentan tablets are contraindicated for use during pregnancy because it may cause major birth defects if used by pregnant patients, based on studies in animals [see 
+
+G005	AMBRISENTAN	1	8080b009
+  PHRASE: When pregnancy is detected, discontinue Letairis as soon
+  RLDFORM: ['TABLET']
+  KEY: warning: embryo fetal toxicity ambrisentan tablets are contraindicated for use during pregnancy because they may cause major birth defects if used by pregnant patients, based on studies in animals [se
+
+G006	AMBRISENTAN	1	e20ab2fe
+  PHRASE: When pregnancy is detected, discontinue Letairis as soon
+  RLDFORM: ['TABLET']
+  KEY: warning: embryo fetal toxicity do not administer ambrisentan to a pregnant female because it may cause fetal harm. ambrisentan is very likely to produce serious birth defects if used by pregnant femal
+
+G007	AMBRISENTAN	2	37af3191,6fc6032f
+  PHRASE: When pregnancy is detected, discontinue Letairis as soon
+  RLDFORM: ['TABLET']
+  KEY: warning: embryo fetal toxicity warning: embryo fetal toxicity ambrisentan is contraindicated for use during pregnancy because it may cause major birth defects if used by pregnant patients, based on st
+
+G008	ARSENIC TRIOXIDE	2	25e8295c,2ad7bb19
+  PHRASE: QTc interval. Withhold TRISENOX until resolution and resume
+  RLDFORM: ['INJECTION']
+  KEY: NO BW
+
+G009	ARSENIC TRIOXIDE	1	c99b01b4
+  PHRASE: QTc interval. Withhold TRISENOX until resolution and resume
+  RLDFORM: ['INJECTION']
+  KEY: boxed warning differentiation syndrome: patients with acute promyelocytic leukemia (apl) treated with arsenic trioxide injection have experienced differentiation syndrome, which may be life threatenin
+
+G010	ARSENIC TRIOXIDE	2	e1ad5d87,e9d27f88
+  PHRASE: QTc interval. Withhold TRISENOX until resolution and resume
+  RLDFORM: ['INJECTION']
+  KEY: boxed warning warning: differentiation syndrome, cardiac conduction abnormalities and encephalopathy including wernicke's differentiation syndrome: patients with acute promyelocytic leukemia (apl) tre
+
+G011	ARSENIC TRIOXIDE	2	3e1d2b63,ae5cae02
+  PHRASE: QTc interval. Withhold TRISENOX until resolution and resume
+  RLDFORM: ['INJECTION']
+  KEY: boxed warning warning: differentiation syndrome, cardiac conduction abnormalities, and encephalopathy including wernicke's differentiation syndrome: patients with acute promyelocytic leukemia (apl) tr
+
+G012	ARSENIC TRIOXIDE	1	a9008658
+  PHRASE: QTc interval. Withhold TRISENOX until resolution and resume
+  RLDFORM: ['INJECTION']
+  KEY: warning: differentiation syndrome, cardiac conduction abnormalities and encephalopathy differentiation syndrome: patients with acute promyelocytic leukemia (apl) treated with arsenic trioxide have exp
+
+G013	ARSENIC TRIOXIDE	8	2a999752,2b2a7ed9,48388282,5845022e,7fe0fe9f,8849c8f9,a482eccd,d1e2107c
+  PHRASE: QTc interval. Withhold TRISENOX until resolution and resume
+  RLDFORM: ['INJECTION']
+  KEY: warning: differentiation syndrome, cardiac conduction abnormalities and encephalopathy including wernicke's differentiation syndrome: patients with acute promyelocytic leukemia (apl) treated with arse
+
+G014	ARSENIC TRIOXIDE	2	3b007d59,d921f52f
+  PHRASE: QTc interval. Withhold TRISENOX until resolution and resume
+  RLDFORM: ['INJECTION']
+  KEY: warning: differentiation syndrome, cardiac conduction abnormalities and encephalopathy including wernickes differentiation syndrome: patients with acute promyelocytic leukemia (apl) treated with arsen
+
+G015	ARSENIC TRIOXIDE	1	2cb52683
+  PHRASE: QTc interval. Withhold TRISENOX until resolution and resume
+  RLDFORM: ['INJECTION']
+  KEY: warning: differentiation syndrome, cardiac conduction abnormalities andencephalopathy including wernicke's differentiation syndrome: patients with acute promyelocytic leukemia (apl) treated with arsen
+
+G016	ARSENIC TRIOXIDE	1	8dddfe9e
+  PHRASE: QTc interval. Withhold TRISENOX until resolution and resume
+  RLDFORM: ['INJECTION']
+  KEY: warning: differentiation syndrome, cardiac conduction abnormalities, and encephalopathy including wernicke's differentiation syndrome: patients with acute promyelocytic leukemia (apl) treated with ars
+
+G017	BUPIVACAINE HYDROCHLORIDE	2	3335dabe,ada6a9bf
+  PHRASE: WARNING: RISK OF CARDIAC ARREST WITH USE OF
+  RLDFORM: ['INJECTION']
+  KEY: NO BW
+
+G018	BUPIVACAINE HYDROCHLORIDE	1	950d82b6
+  PHRASE: WARNING: RISK OF CARDIAC ARREST WITH USE OF
+  RLDFORM: ['INJECTION']
+  KEY: boxed warning boxed warning
+
+G019	BUPIVACAINE HYDROCHLORIDE	4	3eefbefe,694926ac,a60303c2,d1642239
+  PHRASE: WARNING: RISK OF CARDIAC ARREST WITH USE OF
+  RLDFORM: ['INJECTION']
+  KEY: the 0.75% concentration of bupivacaine hydrochloride is not recommended for obstetrical anesthesia. there have been reports of cardiac arrest with difficult resuscitation or death during use of bupiva
+
+G020	BUPIVACAINE HYDROCHLORIDE	1	b6bfc04a
+  PHRASE: WARNING: RISK OF CARDIAC ARREST WITH USE OF
+  RLDFORM: ['INJECTION']
+  KEY: the 0.75% concentration of sensorcaine injection is not recommended for obstetrical anesthesia. there have been reports of cardiac arrest with difficult resuscitation or death during use of bupivacain
+
+G021	BUPIVACAINE HYDROCHLORIDE AND EPINEPHRINE BITARTRATE	1	b671015d
+  PHRASE: WARNING: RISK OF CARDIAC ARREST WITH USE OF
+  RLDFORM: ['INJECTION']
+  KEY: the 0.75% concentration of sensorcaine injection is not recommended for obstetrical anesthesia. there have been reports of cardiac arrest with difficult resuscitation or death during use of bupivacain
+
+G022	CHLORDIAZEPOXIDE HYDROCHLORIDE AND CLIDINIUM BROMIDE	1	a0d735c2
+  PHRASE: ABUSE, MISUSE, AND ADDICTION; and DEPENDENCE AND WITHDRAWAL
+  RLDFORM: ['CAPSULE']
+  KEY: warning: risks from concomitant use with opioids concomitant use of benzodiazepines and opioids may result in profound sedation, respiratory depression, coma, and death (see warnings and precautions )
+
+G023	CITALOPRAM	1	b3541f26
+  PHRASE: WARNING: Suicidal Thoughts and Behaviors
+  RLDFORM: ['TABLET']
+  KEY: boxed warning suicidality and antidepressant drugs antidepressants increased the risk compared to placebo of suicidal thinking and behavior (suicidality) in children, adolescents, and young adults in 
+
+G024	CITALOPRAM	4	0867140e,3d70380f,7307df53,d05f4e71
+  PHRASE: WARNING: Suicidal Thoughts and Behaviors
+  RLDFORM: ['TABLET']
+  KEY: suicidality and antidepressant drugs antidepressants increased the risk compared to placebo of suicidal thinking and behavior (suicidality) in children, adolescents, and young adults in short term stu
+
+G025	CLONAZEPAM	22	254a03c9,263f99eb,31a7ed52,4dcb6785,555061d4,56175c25,5ae98718,5f3a2f64,63286201,66bf60fa,6960e994,7b0d716c,96518266,a821f647,b12661a6,b83009c2,c68420a9,cc14bb7b,d65c9a1e,d732be07,f06dc5fc,f2662808
+  PHRASE: ABUSE, MISUSE, AND ADDICTION; and DEPENDENCE AND WITHDRAWAL
+  RLDFORM: ['TABLET']
+  KEY: NO BW
+
+G026	CLONAZEPAM	1	a4882077
+  PHRASE: ABUSE, MISUSE, AND ADDICTION; and DEPENDENCE AND WITHDRAWAL
+  RLDFORM: ['TABLET']
+  KEY: warning: risks from concomitant use with opioids concomitant use of benzodiazepines and opioids may result in profound sedation, respiratory depression, coma, and death (see warnings and precautions )
+
+G027	CLONAZEPAM	1	429a15d1
+  PHRASE: ABUSE, MISUSE, AND ADDICTION; and DEPENDENCE AND WITHDRAWAL
+  RLDFORM: ['TABLET']
+  KEY: warning: risks from concomitant use with opioids concomitant use of benzodiazepines and opioids may result in profound sedation, respiratory depression, coma, and death (see warnings and precautions).
+
+G028	CLONAZEPAM	12	017534e6,19475112,2cdb55a7,2e970dc2,30d674f9,401cb3c0,54789918,8891c5aa,8bb69bbe,9c3b1b37,c4b87c17,fa50aceb
+  PHRASE: ABUSE, MISUSE, AND ADDICTION; and DEPENDENCE AND WITHDRAWAL
+  RLDFORM: ['TABLET']
+  KEY: warning: risks from concomitant use with opioids; abuse, misuse, and addiction, and dependence and withdrawal reactions concomitant use of benzodiazepines and opioids may result in profound sedation, 
+
+G029	CLONAZEPAM	1	f803fefc
+  PHRASE: ABUSE, MISUSE, AND ADDICTION; and DEPENDENCE AND WITHDRAWAL
+  RLDFORM: ['TABLET']
+  KEY: warning: risks from concomitant use with opioids; abuse, misuse, and addiction, and dependence and withdrawal reactions • concomitant use of benzodiazepines and opioids may result in profound sedation
+
+G030	DEXMETHYLPHENIDATE HYDROCHLORIDE	3	194bb3a5,f88da72d,f930af78
+  PHRASE: misuse, which can lead to the development of
+  RLDFORM: ['TABLET']
+  KEY: warning: abuse and dependence cns stimulants, including dexmethylphenidate hydrochloride, other methylphenidate containing products, and amphetamines, have a high potential for abuse and dependence. a
+
+G031	DEXMETHYLPHENIDATE HYDROCHLORIDE	1	830df993
+  PHRASE: misuse, which can lead to the development of
+  RLDFORM: ['TABLET']
+  KEY: warning: abuse and dependence warning: abuse and dependence cns stimulants, including dexmethylphenidate hydrochloride, other methylphenidate containing products, and amphetamines, have a high potenti
+
+G032	HYDROXYUREA	10	1b42f2b4,44fd5379,4c4e1c2f,4cd244d4,862583ff,9752a347,9e1bdd4b,b9514ae5,c84a2241,e76fd60e
+  PHRASE: Do not give if bone marrow function is
+  RLDFORM: ['CAPSULE']
+  KEY: NO BW
+
+G033	IOHEXOL	1	ff9456ef
+  PHRASE: Use only the OMNIPAQUE iodine concentrations and presentations
+  RLDFORM: ['INJECTION']
+  KEY: warning: risks associated with intrathecal administration of iohexol injection 140 mg iodine/ml and 350 mg iodine/ml use only the iohexol, iodine concentrations and presentations recommended for intra
+
+G034	METHOTREXATE	1	63bb6fbf
+  PHRASE: Methotrexate can cause embryo-fetal toxicity, including fetal death
+  RLDFORM: ['INJECTION']
+  KEY: warning: embryo fetal toxicity, hypersensitivity reactions, benzyl alcohol toxicity, and other serious adverse reactions methotrexate injection can cause embryo fetal toxicity, including fetal death. 
+
+G035	METHOTREXATE	2	a63364d5,e98b2abd
+  PHRASE: Methotrexate can cause embryo-fetal toxicity, including fetal death
+  RLDFORM: ['INJECTION']
+  KEY: warning: embryo fetal toxicity, hypersensitivity reactions, benzyl alcohol toxicity, andother serious adverse reactions methotrexate injection can cause embryo fetal toxicity, including fetal death. f
+
+G036	METHYLPHENIDATE HYDROCHLORIDE	2	45ebb59c,b49863bd
+  PHRASE: and misuse, which can lead to the development
+  RLDFORM: ['SOLUTION']
+  KEY: NO BW
+
+G037	METHYLPHENIDATE HYDROCHLORIDE	1	59de488c
+  PHRASE: and misuse, which can lead to the development
+  RLDFORM: ['SOLUTION']
+  KEY: drug abuse and dependence methylphenidate hcl oral solution should be given cautiously to emotionally unstable patients, such as those with a history of drug dependence or alcoholism, because such pat
+
+G038	METHYLPHENIDATE HYDROCHLORIDE	1	5fa3da25
+  PHRASE: and misuse, which can lead to the development
+  RLDFORM: ['SOLUTION']
+  KEY: warning: abuse and dependence cns stimulants, including methylphenidate hydrochloride oral solution, other methylphenidate containing products, and amphetamines, have a high potential for abuse and de
+
+G039	TRIAZOLAM	1	4084da13
+  PHRASE: WARNING: RISKS FROM CONCOMITANT USE WITH OPIOIDS; ABUSE
+  RLDFORM: ['TABLET']
+  KEY: NO BW
+
+G040	VENLAFAXINE HYDROCHLORIDE	2	1349bace,1be1be3a
+  PHRASE: Closely monitor all antidepressant-treated patients for clinical worsening
+  RLDFORM: ['CAPSULE, EXTENDED RELEASE']
+  KEY: NO BW
+
+G041	VENLAFAXINE HYDROCHLORIDE	1	7f224c88
+  PHRASE: Closely monitor all antidepressant-treated patients for clinical worsening
+  RLDFORM: ['CAPSULE, EXTENDED RELEASE']
+  KEY: antidepressants increased the risk of suicidal thoughts and behavior in children, adolescents, and young adults in short term studies. these studies did not show an increase in the risk of suicidal th
+
+G042	VENLAFAXINE HYDROCHLORIDE	3	613658d3,9f697c00,adeba7dd
+  PHRASE: Closely monitor all antidepressant-treated patients for clinical worsening
+  RLDFORM: ['CAPSULE, EXTENDED RELEASE']
+  KEY: suicidality and antidepressant drugs antidepressants increased the risk compared to placebo of suicidal thinking and behavior (suicidality) in children, adolescents, and young adults in short term stu
+
+G043	VENLAFAXINE HYDROCHLORIDE	1	7027be98
+  PHRASE: Closely monitor all antidepressant-treated patients for clinical worsening
+  RLDFORM: ['CAPSULE, EXTENDED RELEASE']
+  KEY: warning: suicidal thoughts and behaviors a n tidepressants increased the risk of suicidal thoughts and behavior in children, adolescents, and young adults in short term studies. these studies did not 
+
+G044	VENLAFAXINE HYDROCHLORIDE	11	18e77a42,52319578,8906ed5a,8f9d3d30,922388b3,9d38eac0,aaa14e95,c0fa9a3b,df7e0982,e901e476,f7a9741b
+  PHRASE: Closely monitor all antidepressant-treated patients for clinical worsening
+  RLDFORM: ['CAPSULE, EXTENDED RELEASE']
+  KEY: warning: suicidal thoughts and behaviors antidepressants increased the risk of suicidal thoughts and behavior in children, adolescents, and young adults in short term studies. these studies did not sh
+
+G045	VENLAFAXINE HYDROCHLORIDE	2	6cb943a8,f02cc6e8
+  PHRASE: Closely monitor all antidepressant-treated patients for clinical worsening
+  RLDFORM: ['CAPSULE, EXTENDED RELEASE']
+  KEY: warning: suicidal thoughts and behaviors see full prescribing information for complete boxed warning. increased risk of suicidal thinking and behavior in children, adolescents and young adults taking 
+

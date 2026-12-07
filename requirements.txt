@@ -1,0 +1,4 @@
+# Minimal Python dependencies for offline reproduction of the headline numbers
+# and unit tests. Tested with CPython 3.13 and numpy 2.x.
+numpy
+pytest

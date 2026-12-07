@@ -1,0 +1,47 @@
+id	ruling	reason
+G000	G	NO BW in label; change phrase absent from every openFDA field
+G001	G	NO BW; phrase absent anywhere
+G002	A	generic BW has 'when pregnancy is detected, discontinue ambrisentan as soon as possible' (name variant)
+G003	A	phrase present with product-name variant; extra garbled contraception sentence only
+G004	A	phrase present (name variant)
+G005	A	phrase present (name variant)
+G006	G	old REMS/monthly pregnancy test BW; no discontinue-when-pregnancy-detected text
+G007	A	phrase present (name variant)
+G008	G	NO BW; phrase absent from all fields
+G009	A	QTc 'withhold arsenic trioxide injection until resolution and resume at reduced dose' present (name variant)
+G010	A	same QTc text present (name variant)
+G011	A	same QTc text present
+G012	A	same QTc text present
+G013	A	same QTc text present
+G014	A	same QTc text present
+G015	A	same QTc text present
+G016	A	same QTc text present
+G017	G	NO BW; phrase absent from all fields
+G018	G	BW section is only the heading 'boxed warning boxed warning', no content
+G019	A	BW content (0.75% not recommended obstetrical anesthesia; cardiac arrest reports) present; only the new title/format absent
+G020	A	same cardiac-arrest/0.75% obstetrical content present (Sensorcaine name)
+G021	A	same content present (bupivacaine+epinephrine generic, Sensorcaine name)
+G022	G	BW has only the opioid-concomitant-use risk; abuse/misuse/addiction and dependence/withdrawal content absent
+G023	G	old 'suicidality and antidepressant drugs' BW; superseded wording
+G024	G	old 'suicidality and antidepressant drugs' BW; superseded wording
+G025	G	NO BW; phrase absent from all fields
+G026	G	BW only opioid-concomitant-use; abuse/misuse/addiction and dependence/withdrawal absent
+G027	G	BW only opioid-concomitant-use; abuse/misuse/addiction and dependence/withdrawal absent
+G028	A	full new BW incl. abuse/misuse/addiction and dependence/withdrawal (punctuation/name variant)
+G029	A	full new BW incl. abuse/misuse/addiction and dependence/withdrawal (name variant)
+G030	G	old 'abuse and dependence' BW; new 'abuse, misuse, and addiction' wording absent
+G031	G	old 'abuse and dependence' BW; new wording absent
+G032	G	NO BW section; phrase appears only in Warnings and Precautions text, not boxed-warning-headed
+G033	A	intrathecal wrong-concentration BW present (name variant)
+G034	A	'methotrexate injection can cause embryo fetal toxicity, including fetal death ... contraindicated in pregnancy' present (product-name variant)
+G035	A	same embryo-fetal toxicity/contraindicated-in-pregnancy BW present (name variant)
+G036	G	NO BW; phrase absent from all fields
+G037	G	old 'drug abuse and dependence / drug dependence' text; new 'abuse, misuse, and addiction' wording absent
+G038	G	old 'abuse and dependence' BW; new wording absent
+G039	G	NO BW; phrase absent from all fields
+G040	G	NO BW; phrase absent from all fields
+G041	A	current-format BW: 'monitor closely for clinical worsening and emergence of suicidal thoughts and behaviors' + not approved in pediatric (wording variant)
+G042	G	old-format 'suicidality and antidepressant drugs' BW (monitored appropriately/observed closely); superseded wording
+G043	A	current-format BW, monitor-closely sentence present
+G044	A	current-format BW, monitor-closely sentence present
+G045	A	current-format BW, monitor-closely sentence present

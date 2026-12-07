@@ -1,0 +1,131 @@
+group	event	set_id	effective_time	probe	probe_in_bw	probe_anywhere	cls	note
+G000	ALPRAZOLAM	34631dbf-f817-484d-8bcf-f8efa07178d7	20210101	abuse misuse and addiction	0	0	G	no BW section; abuse/misuse/addiction text absent from whole SPL
+G000	ALPRAZOLAM	969acb29-3b5c-47ed-8f7d-a960a24e72e3	20210101	abuse misuse and addiction	0	0	G	no BW section; abuse/misuse/addiction text absent from whole SPL
+G001	AMBRISENTAN	0e3e3320-27ac-404f-9f01-3d82696e768a	20241125	when pregnancy is detected discontinue	0	0	G	"no BW section; ""when pregnancy is detected, discontinue"" absent from whole SPL"
+G002	AMBRISENTAN	82e51c75-fb78-4ad3-8bce-5e0581d60014	20250421	when pregnancy is detected discontinue	1	1	A	change content present in BW (brand/generic, punctuation or product-name wording variant)
+G002	AMBRISENTAN	a4978a54-1799-43d6-85dd-05fa9de0a5d7	20250430	when pregnancy is detected discontinue	1	1	A	change content present in BW (brand/generic, punctuation or product-name wording variant)
+G002	AMBRISENTAN	a7dcdea4-d3da-4dc1-9193-6ebdb5b4e690	20251008	when pregnancy is detected discontinue	1	1	A	change content present in BW (brand/generic, punctuation or product-name wording variant)
+G002	AMBRISENTAN	fda3e8b5-267b-4690-85c2-78626986245c	20251008	when pregnancy is detected discontinue	1	1	A	change content present in BW (brand/generic, punctuation or product-name wording variant)
+G003	AMBRISENTAN	291a782a-77e1-8a8e-e1c8-2626f305c2b7	20260903	when pregnancy is detected discontinue	1	1	A	change content present in BW (brand/generic, punctuation or product-name wording variant)
+G003	AMBRISENTAN	4396bab5-2851-62ef-e063-6294a90af76e	20260921	when pregnancy is detected discontinue	1	1	A	change content present in BW (brand/generic, punctuation or product-name wording variant)
+G004	AMBRISENTAN	0e418384-cae1-47ae-ac5e-afc845d694f6	20250422	when pregnancy is detected discontinue	1	1	A	change content present in BW (brand/generic, punctuation or product-name wording variant)
+G004	AMBRISENTAN	32549c43-f8ff-422c-b42d-ca0877e661cf	20250530	when pregnancy is detected discontinue	1	1	A	change content present in BW (brand/generic, punctuation or product-name wording variant)
+G005	AMBRISENTAN	8080b009-361b-4505-b09a-0d91a0e4a2c0	20251205	when pregnancy is detected discontinue	1	1	A	change content present in BW (brand/generic, punctuation or product-name wording variant)
+G006	AMBRISENTAN	e20ab2fe-bc9f-48a3-b15a-e4bc9532c2ac	20230110	when pregnancy is detected discontinue	0	0	G	"superseded BW wording (""Do not administer ambrisentan to a pregnant female""); 2025 text absent"
+G007	AMBRISENTAN	37af3191-0ed3-4783-8747-065f1462f2d2	20260715	when pregnancy is detected discontinue	1	1	A	change content present in BW (brand/generic, punctuation or product-name wording variant)
+G007	AMBRISENTAN	6fc6032f-94dc-4067-8b24-01990ec99db0	20260105	when pregnancy is detected discontinue	1	1	A	change content present in BW (brand/generic, punctuation or product-name wording variant)
+G008	ARSENIC TRIOXIDE	25e8295c-b5d9-4322-a093-d907ab1d1d35	20221105	resume at reduced dose for qtc	0	0	G	no BW section; QTc withhold/resume text absent from whole SPL
+G008	ARSENIC TRIOXIDE	2ad7bb19-6152-4158-a179-2388e86a981f	20221105	resume at reduced dose for qtc	0	0	G	no BW section; QTc withhold/resume text absent from whole SPL
+G009	ARSENIC TRIOXIDE	c99b01b4-67ff-4793-8375-fe3a21c6c9be	20230124	resume at reduced dose for qtc	1	1	A	change content present in BW (brand/generic, punctuation or product-name wording variant)
+G010	ARSENIC TRIOXIDE	e1ad5d87-e65e-402f-86b5-e641fc4e61ab	20250221	resume at reduced dose for qtc	1	1	A	change content present in BW (brand/generic, punctuation or product-name wording variant)
+G010	ARSENIC TRIOXIDE	e9d27f88-de82-4379-b143-4b94b3dd8bbe	20250221	resume at reduced dose for qtc	1	1	A	change content present in BW (brand/generic, punctuation or product-name wording variant)
+G011	ARSENIC TRIOXIDE	3e1d2b63-ccb2-4e97-a009-5983eabf65e4	20250514	resume at reduced dose for qtc	1	1	A	change content present in BW (brand/generic, punctuation or product-name wording variant)
+G011	ARSENIC TRIOXIDE	ae5cae02-ca57-4da5-8940-81253fdb8679	20250512	resume at reduced dose for qtc	1	1	A	change content present in BW (brand/generic, punctuation or product-name wording variant)
+G012	ARSENIC TRIOXIDE	a9008658-c2dd-49f4-b1c4-26e232c81957	20220519	resume at reduced dose for qtc	1	1	A	change content present in BW (brand/generic, punctuation or product-name wording variant)
+G013	ARSENIC TRIOXIDE	2a999752-f350-4eff-97e7-e7106dfa85b5	20250630	resume at reduced dose for qtc	1	1	A	change content present in BW (brand/generic, punctuation or product-name wording variant)
+G013	ARSENIC TRIOXIDE	2b2a7ed9-5ed3-42fc-b19b-d50700396233	20250303	resume at reduced dose for qtc	1	1	A	change content present in BW (brand/generic, punctuation or product-name wording variant)
+G013	ARSENIC TRIOXIDE	48388282-3768-4309-8982-2766cbc9fd59	20241007	resume at reduced dose for qtc	1	1	A	change content present in BW (brand/generic, punctuation or product-name wording variant)
+G013	ARSENIC TRIOXIDE	5845022e-8c01-451b-ae49-a28e58c5f845	20210723	resume at reduced dose for qtc	1	1	A	change content present in BW (brand/generic, punctuation or product-name wording variant)
+G013	ARSENIC TRIOXIDE	7fe0fe9f-e87b-44ab-b92c-9b3d23942063	20261020	resume at reduced dose for qtc	1	1	A	change content present in BW (brand/generic, punctuation or product-name wording variant)
+G013	ARSENIC TRIOXIDE	8849c8f9-ee41-4ccd-8a62-67b04e80a276	20240206	resume at reduced dose for qtc	1	1	A	change content present in BW (brand/generic, punctuation or product-name wording variant)
+G013	ARSENIC TRIOXIDE	a482eccd-8837-47ea-904d-2f2c294d10fa	20250821	resume at reduced dose for qtc	1	1	A	change content present in BW (brand/generic, punctuation or product-name wording variant)
+G013	ARSENIC TRIOXIDE	d1e2107c-26c3-40fc-978e-0ba5b84098ac	20261029	resume at reduced dose for qtc	1	1	A	change content present in BW (brand/generic, punctuation or product-name wording variant)
+G014	ARSENIC TRIOXIDE	3b007d59-99ad-409f-a71e-7f4e7d6f6b12	20230504	resume at reduced dose for qtc	1	1	A	change content present in BW (brand/generic, punctuation or product-name wording variant)
+G014	ARSENIC TRIOXIDE	d921f52f-2f38-4300-ae40-31f00b3a500a	20231115	resume at reduced dose for qtc	1	1	A	change content present in BW (brand/generic, punctuation or product-name wording variant)
+G015	ARSENIC TRIOXIDE	2cb52683-1e74-4831-a771-55a78536cfe5	20240912	resume at reduced dose for qtc	1	1	A	change content present in BW (brand/generic, punctuation or product-name wording variant)
+G016	ARSENIC TRIOXIDE	8dddfe9e-06bf-4983-9c55-71b19da8fcdc	20251107	resume at reduced dose for qtc	1	1	A	change content present in BW (brand/generic, punctuation or product-name wording variant)
+G017	BUPIVACAINE HYDROCHLORIDE	3335dabe-66d5-440b-a59a-b62993030e0f	20230609	risk of cardiac arrest with use of	0	1	U	no BW section; SPL with the 2020 heading text elsewhere = U, without = G
+G017	BUPIVACAINE HYDROCHLORIDE	ada6a9bf-f7cb-035a-e053-2a95a90a6a3d	20230503	risk of cardiac arrest with use of	0	0	G	no BW section; SPL with the 2020 heading text elsewhere = U, without = G
+G018	BUPIVACAINE HYDROCHLORIDE	950d82b6-76a1-0c08-e053-2a95a90a3a92	20240620	risk of cardiac arrest with use of	0	0	U	BW heading present but no BW text (likely image); cannot tell
+G019	BUPIVACAINE HYDROCHLORIDE	3eefbefe-78ae-4f2d-9be6-3f79eadcff86	20200409	risk of cardiac arrest with use of	0	0	G	superseded pre-2020 BW wording (0.75% concentration ...); 2020 heading absent. Safety message substantively present in older wording
+G019	BUPIVACAINE HYDROCHLORIDE	694926ac-aff0-aa1f-e053-2991aa0a9588	20230522	risk of cardiac arrest with use of	0	0	G	superseded pre-2020 BW wording (0.75% concentration ...); 2020 heading absent. Safety message substantively present in older wording
+G019	BUPIVACAINE HYDROCHLORIDE	a60303c2-5217-41db-855b-83fa2a749da2	20221012	risk of cardiac arrest with use of	0	0	G	superseded pre-2020 BW wording (0.75% concentration ...); 2020 heading absent. Safety message substantively present in older wording
+G019	BUPIVACAINE HYDROCHLORIDE	d1642239-4230-b679-e053-2a95a90a3b7c	20230502	risk of cardiac arrest with use of	0	0	G	superseded pre-2020 BW wording (0.75% concentration ...); 2020 heading absent. Safety message substantively present in older wording
+G020	BUPIVACAINE HYDROCHLORIDE	b6bfc04a-1868-4630-9ca1-8c027af97ce3	20241118	risk of cardiac arrest with use of	0	0	G	as G019 (Sensorcaine wording)
+G021	BUPIVACAINE HYDROCHLORIDE AND EPINEPHRINE BITARTRATE	b671015d-f620-4930-a890-5e27a40ae42f	20241125	risk of cardiac arrest with use of	0	0	G	as G019
+G022	CHLORDIAZEPOXIDE HYDROCHLORIDE AND CLIDINIUM BROMIDE	a0d735c2-e7a9-4843-a78d-203c9598682d	20251210	abuse misuse and addiction	0	0	G	BW has only the 2016 opioid part; 2021 abuse/misuse/addiction absent
+G023	CITALOPRAM	b3541f26-dc8d-6591-e053-2995a90a23d9	20241231	warning suicidal thoughts and behaviors	0	0	G	"superseded ""Suicidality and Antidepressant Drugs"" BW; 2022 heading absent. Suicidality message present in older wording"
+G024	CITALOPRAM	0867140e-a483-4bf7-8326-4a9730cc9d9d	20200422	warning suicidal thoughts and behaviors	0	0	G	as G023
+G024	CITALOPRAM	3d70380f-ef97-4de9-a8f8-44ef9ba7e5a7	20200513	warning suicidal thoughts and behaviors	0	0	G	as G023
+G024	CITALOPRAM	7307df53-d570-4e26-971d-e97522ccce7f	20260304	warning suicidal thoughts and behaviors	0	0	G	as G023
+G024	CITALOPRAM	d05f4e71-95f3-4f22-8b01-b21e5c19e0f2	20180716	warning suicidal thoughts and behaviors	0	0	G	as G023
+G025	CLONAZEPAM	254a03c9-070c-40e6-83ac-524c1aec3b6b	20240805	abuse misuse and addiction	0	0	G	no BW section; SPL with abuse/misuse/addiction text elsewhere = U, without = G
+G025	CLONAZEPAM	263f99eb-9744-5601-e063-6394a90a47b1	20241114	abuse misuse and addiction	0	0	G	no BW section; SPL with abuse/misuse/addiction text elsewhere = U, without = G
+G025	CLONAZEPAM	31a7ed52-48a6-1c87-e054-00144ff88e88	20250522	abuse misuse and addiction	0	0	G	no BW section; SPL with abuse/misuse/addiction text elsewhere = U, without = G
+G025	CLONAZEPAM	4dcb6785-e16b-4692-89b3-f905979ca5ae	20221101	abuse misuse and addiction	0	1	U	no BW section; SPL with abuse/misuse/addiction text elsewhere = U, without = G
+G025	CLONAZEPAM	555061d4-276a-4716-e054-00144ff88e88	20241016	abuse misuse and addiction	0	0	G	no BW section; SPL with abuse/misuse/addiction text elsewhere = U, without = G
+G025	CLONAZEPAM	56175c25-3fde-43ea-89bf-22dcf3278b6b	20221101	abuse misuse and addiction	0	0	G	no BW section; SPL with abuse/misuse/addiction text elsewhere = U, without = G
+G025	CLONAZEPAM	5ae98718-9da5-4edc-8efb-67b212577548	20231018	abuse misuse and addiction	0	0	G	no BW section; SPL with abuse/misuse/addiction text elsewhere = U, without = G
+G025	CLONAZEPAM	5f3a2f64-57ed-475c-9d8c-b2094bf1d79e	20231026	abuse misuse and addiction	0	0	G	no BW section; SPL with abuse/misuse/addiction text elsewhere = U, without = G
+G025	CLONAZEPAM	63286201-4b79-45b8-8f48-7e21dadc1408	20210201	abuse misuse and addiction	0	0	G	no BW section; SPL with abuse/misuse/addiction text elsewhere = U, without = G
+G025	CLONAZEPAM	66bf60fa-61ac-47a7-a081-36077af9007e	20241014	abuse misuse and addiction	0	0	G	no BW section; SPL with abuse/misuse/addiction text elsewhere = U, without = G
+G025	CLONAZEPAM	6960e994-e9ea-4a4a-b674-7e6124d8b381	20230525	abuse misuse and addiction	0	0	G	no BW section; SPL with abuse/misuse/addiction text elsewhere = U, without = G
+G025	CLONAZEPAM	7b0d716c-8f51-47a7-8bf2-07c6f9732a05	20240929	abuse misuse and addiction	0	0	G	no BW section; SPL with abuse/misuse/addiction text elsewhere = U, without = G
+G025	CLONAZEPAM	96518266-8f75-4301-b8fd-d2995a7f486d	20240806	abuse misuse and addiction	0	0	G	no BW section; SPL with abuse/misuse/addiction text elsewhere = U, without = G
+G025	CLONAZEPAM	a821f647-be5f-274c-e053-2a95a90a23ce	20250117	abuse misuse and addiction	0	0	G	no BW section; SPL with abuse/misuse/addiction text elsewhere = U, without = G
+G025	CLONAZEPAM	b12661a6-2141-42a9-bcb0-c0aef81395ce	20240823	abuse misuse and addiction	0	0	G	no BW section; SPL with abuse/misuse/addiction text elsewhere = U, without = G
+G025	CLONAZEPAM	b83009c2-26ed-45fa-819e-164cdac264e6	20240823	abuse misuse and addiction	0	0	G	no BW section; SPL with abuse/misuse/addiction text elsewhere = U, without = G
+G025	CLONAZEPAM	c68420a9-b646-4a4f-99f7-43d652312eb0	20180214	abuse misuse and addiction	0	0	G	no BW section; SPL with abuse/misuse/addiction text elsewhere = U, without = G
+G025	CLONAZEPAM	cc14bb7b-d0c8-4f41-bcd9-a0c860b45a43	20231018	abuse misuse and addiction	0	0	G	no BW section; SPL with abuse/misuse/addiction text elsewhere = U, without = G
+G025	CLONAZEPAM	d65c9a1e-f2f4-46d2-9b28-ba0e5c67e542	20231001	abuse misuse and addiction	0	0	G	no BW section; SPL with abuse/misuse/addiction text elsewhere = U, without = G
+G025	CLONAZEPAM	d732be07-6eb7-48f2-b6cd-28baad46aca5	20240109	abuse misuse and addiction	0	0	G	no BW section; SPL with abuse/misuse/addiction text elsewhere = U, without = G
+G025	CLONAZEPAM	f06dc5fc-94e0-496e-bdf0-11f2b6ffc786	20240806	abuse misuse and addiction	0	0	G	no BW section; SPL with abuse/misuse/addiction text elsewhere = U, without = G
+G025	CLONAZEPAM	f2662808-01c4-330c-e053-2a95a90aa335	20260224	abuse misuse and addiction	0	1	U	no BW section; SPL with abuse/misuse/addiction text elsewhere = U, without = G
+G026	CLONAZEPAM	a4882077-694d-d46c-e053-2a95a90a217d	20240717	abuse misuse and addiction	0	0	G	BW has only the 2016 opioid part
+G027	CLONAZEPAM	429a15d1-1675-42cc-97f1-c49b03747416	20240109	abuse misuse and addiction	0	0	G	as G026
+G028	CLONAZEPAM	017534e6-49ff-45f3-b88f-2f34cf0cf8fd	20260102	abuse misuse and addiction	1	1	A	"change content present in BW (brand/generic, punctuation or product-name wording variant) ("", and"" vs ""; and"")"
+G028	CLONAZEPAM	19475112-60da-4d53-b330-70afe28ebaf3	20260716	abuse misuse and addiction	1	1	A	"change content present in BW (brand/generic, punctuation or product-name wording variant) ("", and"" vs ""; and"")"
+G028	CLONAZEPAM	2cdb55a7-54e4-17b6-e063-6294a90ac827	20250129	abuse misuse and addiction	1	1	A	"change content present in BW (brand/generic, punctuation or product-name wording variant) ("", and"" vs ""; and"")"
+G028	CLONAZEPAM	2e970dc2-cd78-bcdf-e063-6294a90ad3e0	20250220	abuse misuse and addiction	1	1	A	"change content present in BW (brand/generic, punctuation or product-name wording variant) ("", and"" vs ""; and"")"
+G028	CLONAZEPAM	30d674f9-f1b3-4c2d-a8e9-3bc8e476f1ec	20260625	abuse misuse and addiction	1	1	A	"change content present in BW (brand/generic, punctuation or product-name wording variant) ("", and"" vs ""; and"")"
+G028	CLONAZEPAM	401cb3c0-4a5b-4ff9-baea-53095e60263d	20240801	abuse misuse and addiction	1	1	A	"change content present in BW (brand/generic, punctuation or product-name wording variant) ("", and"" vs ""; and"")"
+G028	CLONAZEPAM	54789918-cc0c-7090-e063-6394a90aeba7	20260617	abuse misuse and addiction	1	1	A	"change content present in BW (brand/generic, punctuation or product-name wording variant) ("", and"" vs ""; and"")"
+G028	CLONAZEPAM	8891c5aa-f42a-4206-92b9-f0ed0631dfcb	20241023	abuse misuse and addiction	1	1	A	"change content present in BW (brand/generic, punctuation or product-name wording variant) ("", and"" vs ""; and"")"
+G028	CLONAZEPAM	8bb69bbe-07e1-4123-9b70-fde78d1d0a34	20260715	abuse misuse and addiction	1	1	A	"change content present in BW (brand/generic, punctuation or product-name wording variant) ("", and"" vs ""; and"")"
+G028	CLONAZEPAM	9c3b1b37-8bc0-427a-8c7a-14da7bd49a7f	20260818	abuse misuse and addiction	1	1	A	"change content present in BW (brand/generic, punctuation or product-name wording variant) ("", and"" vs ""; and"")"
+G028	CLONAZEPAM	c4b87c17-efcd-4b66-96e7-159a04c808b5	20260715	abuse misuse and addiction	1	1	A	"change content present in BW (brand/generic, punctuation or product-name wording variant) ("", and"" vs ""; and"")"
+G028	CLONAZEPAM	fa50aceb-a113-4c07-98e0-f1824d4ff30e	20260918	abuse misuse and addiction	1	1	A	"change content present in BW (brand/generic, punctuation or product-name wording variant) ("", and"" vs ""; and"")"
+G029	CLONAZEPAM	f803fefc-69ff-4963-950b-48c13998bc2c	20260331	abuse misuse and addiction	1	1	A	change content present in BW (brand/generic, punctuation or product-name wording variant)
+G030	DEXMETHYLPHENIDATE HYDROCHLORIDE	194bb3a5-5f6c-49e3-85ab-ac557b3f8bbd	20240110	substance use disorder	0	0	G	"superseded pre-2023 ""Abuse and Dependence"" BW; substance-use-disorder text absent"
+G030	DEXMETHYLPHENIDATE HYDROCHLORIDE	f88da72d-c22f-413b-9dce-60871299b06a	20240110	substance use disorder	0	0	G	"superseded pre-2023 ""Abuse and Dependence"" BW; substance-use-disorder text absent"
+G030	DEXMETHYLPHENIDATE HYDROCHLORIDE	f930af78-760b-42c7-af30-ffcc64c4d35d	20240605	substance use disorder	0	0	G	"superseded pre-2023 ""Abuse and Dependence"" BW; substance-use-disorder text absent"
+G031	DEXMETHYLPHENIDATE HYDROCHLORIDE	830df993-db01-40df-beef-90af6b86f561	20240716	substance use disorder	0	0	G	as G030
+G032	HYDROXYUREA	1b42f2b4-3880-e7a9-e063-6294a90a5fd0	20241125	bone marrow function is markedly depressed	0	1	G	no BW section; the Hydrea 2023 BW sentence appears only under W&P
+G032	HYDROXYUREA	44fd5379-5fb0-ff62-e063-6294a90ac792	20251202	bone marrow function is markedly depressed	0	1	G	no BW section; the Hydrea 2023 BW sentence appears only under W&P
+G032	HYDROXYUREA	4c4e1c2f-2143-44f3-8825-aeba42e755e4	20241029	bone marrow function is markedly depressed	0	1	G	no BW section; the Hydrea 2023 BW sentence appears only under W&P
+G032	HYDROXYUREA	4cd244d4-bd4a-41c8-b072-c2135787d412	20240430	bone marrow function is markedly depressed	0	1	G	no BW section; the Hydrea 2023 BW sentence appears only under W&P
+G032	HYDROXYUREA	862583ff-6d5c-3f7d-e3bd-352fb0400928	20251015	bone marrow function is markedly depressed	0	1	G	no BW section; the Hydrea 2023 BW sentence appears only under W&P
+G032	HYDROXYUREA	9752a347-b42c-44d5-8fd1-c538f7f239dc	20240923	bone marrow function is markedly depressed	0	1	G	no BW section; the Hydrea 2023 BW sentence appears only under W&P
+G032	HYDROXYUREA	9e1bdd4b-043a-4cf6-b1ff-8de49e02b7a6	20260507	bone marrow function is markedly depressed	0	1	G	no BW section; the Hydrea 2023 BW sentence appears only under W&P
+G032	HYDROXYUREA	b9514ae5-79ae-4cc2-9d7f-c8f7806d1694	20240530	bone marrow function is markedly depressed	0	1	G	no BW section; the Hydrea 2023 BW sentence appears only under W&P
+G032	HYDROXYUREA	c84a2241-6c05-480f-8a5b-049e08c27d73	20260302	bone marrow function is markedly depressed	0	1	G	no BW section; the Hydrea 2023 BW sentence appears only under W&P
+G032	HYDROXYUREA	e76fd60e-7644-48c5-9857-3608a045000b	20260527	bone marrow function is markedly depressed	0	1	G	no BW section; the Hydrea 2023 BW sentence appears only under W&P
+G033	IOHEXOL	ff9456ef-c45a-450d-9004-a684af2bcc59	20260630	iodine concentrations and presentations	1	1	A	change content present in BW (brand/generic, punctuation or product-name wording variant)
+G034	METHOTREXATE	63bb6fbf-dd59-4edc-af8f-d0c397ca1262	20261102	embryo fetal toxicity including fetal death	1	1	A	change content present in BW (brand/generic, punctuation or product-name wording variant)
+G035	METHOTREXATE	a63364d5-4dfa-49d7-8a5e-c8959ae1d37a	20261028	embryo fetal toxicity including fetal death	1	1	A	"change content present in BW (brand/generic, punctuation or product-name wording variant) (""Methotrexate Injection can cause"")"
+G035	METHOTREXATE	e98b2abd-8068-482e-9ce3-1ab262f0838e	20260416	embryo fetal toxicity including fetal death	1	1	A	"change content present in BW (brand/generic, punctuation or product-name wording variant) (""Methotrexate Injection can cause"")"
+G036	METHYLPHENIDATE HYDROCHLORIDE	45ebb59c-9603-4df6-b1be-3295ba2db1e7	20210129	substance use disorder	0	0	G	no BW section; substance-use-disorder text absent
+G036	METHYLPHENIDATE HYDROCHLORIDE	b49863bd-20ba-44d5-8dab-96fcbd276a5c	20240110	substance use disorder	0	0	G	no BW section; substance-use-disorder text absent
+G037	METHYLPHENIDATE HYDROCHLORIDE	59de488c-c3f8-415d-9e9f-9102c090aac8	20230202	substance use disorder	0	0	G	"very old ""Drug abuse and dependence"" boxed text"
+G038	METHYLPHENIDATE HYDROCHLORIDE	5fa3da25-13aa-4ee3-acf5-cd505f4688d0	20211229	substance use disorder	0	0	G	as G030
+G039	TRIAZOLAM	4084da13-5825-4399-ad69-de701508c71d	20240814	abuse misuse and addiction	0	0	G	no BW section; abuse/misuse/addiction text absent
+G040	VENLAFAXINE HYDROCHLORIDE	1349bace-d2cb-4c8f-8cbd-c09e67a2ca1b	20230519	closely monitor all antidepressant treated patients	0	0	G	no BW section; 2022 text absent
+G040	VENLAFAXINE HYDROCHLORIDE	1be1be3a-304b-4e31-8732-335247029191	20230928	closely monitor all antidepressant treated patients	0	0	G	no BW section; 2022 text absent
+G041	VENLAFAXINE HYDROCHLORIDE	7f224c88-9425-9ef0-01bc-dcf3bdafbd89	20260116	closely monitor all antidepressant treated patients	0	0	G	"superseded BW wording; ""closely monitor all antidepressant-treated patients"" absent"
+G042	VENLAFAXINE HYDROCHLORIDE	613658d3-7eb5-4822-961f-f4c6f6b2a2c1	20241001	closely monitor all antidepressant treated patients	0	0	G	as G023-style old BW
+G042	VENLAFAXINE HYDROCHLORIDE	9f697c00-f5ec-454a-a66c-503aef5fc609	20241001	closely monitor all antidepressant treated patients	0	0	G	as G023-style old BW
+G042	VENLAFAXINE HYDROCHLORIDE	adeba7dd-bd15-4d8f-b703-24c3a208e740	20241001	closely monitor all antidepressant treated patients	0	0	G	as G023-style old BW
+G043	VENLAFAXINE HYDROCHLORIDE	7027be98-61d6-a986-c9df-60ceef5f7ff0	20181206	closely monitor all antidepressant treated patients	0	0	G	as G041
+G044	VENLAFAXINE HYDROCHLORIDE	18e77a42-6552-4042-9ed3-046c94f4f921	20220601	closely monitor all antidepressant treated patients	0	0	G	as G041
+G044	VENLAFAXINE HYDROCHLORIDE	52319578-f7cc-4b87-b532-f341854e40b4	20230722	closely monitor all antidepressant treated patients	0	0	G	as G041
+G044	VENLAFAXINE HYDROCHLORIDE	8906ed5a-f69c-0eac-e053-2995a90ae600	20241120	closely monitor all antidepressant treated patients	0	0	G	as G041
+G044	VENLAFAXINE HYDROCHLORIDE	8f9d3d30-e9a6-6c85-e053-2a95a90a5524	20240619	closely monitor all antidepressant treated patients	0	0	G	as G041
+G044	VENLAFAXINE HYDROCHLORIDE	922388b3-fc1c-46c6-b314-9049bd042df7	20230601	closely monitor all antidepressant treated patients	0	0	G	as G041
+G044	VENLAFAXINE HYDROCHLORIDE	9d38eac0-9d64-1274-e053-2995a90a189a	20240620	closely monitor all antidepressant treated patients	0	0	G	as G041
+G044	VENLAFAXINE HYDROCHLORIDE	aaa14e95-904e-45c6-be4d-c94167b20300	20220701	closely monitor all antidepressant treated patients	0	0	G	as G041
+G044	VENLAFAXINE HYDROCHLORIDE	c0fa9a3b-692e-2c2e-e053-2995a90aa83a	20260305	closely monitor all antidepressant treated patients	0	0	G	as G041
+G044	VENLAFAXINE HYDROCHLORIDE	df7e0982-3eb0-4bdf-8f7f-4f4a48476ed7	20231124	closely monitor all antidepressant treated patients	0	0	G	as G041
+G044	VENLAFAXINE HYDROCHLORIDE	e901e476-58bd-4204-baaa-a4634ae65ab3	20201118	closely monitor all antidepressant treated patients	0	0	G	as G041
+G044	VENLAFAXINE HYDROCHLORIDE	f7a9741b-2dd3-d8f3-e053-6294a90a4d73	20241231	closely monitor all antidepressant treated patients	0	0	G	as G041
+G045	VENLAFAXINE HYDROCHLORIDE	6cb943a8-5972-292f-e053-2991aa0ae3ee	20240610	closely monitor all antidepressant treated patients	0	0	G	as G041 (highlights-only BW text)
+G045	VENLAFAXINE HYDROCHLORIDE	f02cc6e8-186f-46e8-9675-70fd55d002c4	20230330	closely monitor all antidepressant treated patients	0	0	G	as G041 (highlights-only BW text)

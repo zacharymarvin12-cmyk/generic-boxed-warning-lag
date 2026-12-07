@@ -1,0 +1,149 @@
+appl	supp_date	generic_name	route	reason
+BLA761052	2024-07-24			RLD openFDA record lacks generic_name/route
+BLA761178	2023-08-30			RLD application not on openFDA
+NDA005378	2024-09-24			RLD application not on openFDA
+NDA006134	2021-06-02			RLD application not on openFDA
+NDA011522	2023-10-13			RLD application not on openFDA
+NDA016059	2024-11-21			RLD application not on openFDA
+NDA016949	2025-06-24			RLD application not on openFDA
+NDA017105	2023-01-13			RLD application not on openFDA
+NDA017581	2024-11-21			RLD application not on openFDA
+NDA017604	2024-11-21			RLD application not on openFDA
+NDA017814	2024-11-21			RLD application not on openFDA
+NDA018053	2021-03-09			RLD application not on openFDA
+NDA018082	2020-05-19			RLD application not on openFDA
+NDA018147	2024-11-21			RLD application not on openFDA
+NDA018164	2024-11-21			RLD application not on openFDA
+NDA018185	2024-11-21			RLD application not on openFDA
+NDA018206	2022-04-29			RLD application not on openFDA
+NDA018401	2023-12-15			RLD application not on openFDA
+NDA018841	2024-11-21			RLD application not on openFDA
+NDA018851	2024-11-21			RLD application not on openFDA
+NDA018858	2024-11-21			RLD application not on openFDA
+NDA019201	2021-04-28			RLD application not on openFDA
+NDA019429	2021-04-28			RLD application not on openFDA
+NDA019813	2021-03-04			RLD application not on openFDA
+NDA019847	2024-09-20			RLD application not on openFDA
+NDA019857	2020-03-05			RLD application not on openFDA
+NDA020130	2022-04-29			RLD application not on openFDA
+NDA020142	2021-04-28			RLD application not on openFDA
+NDA020254	2021-04-28			RLD application not on openFDA
+NDA020281	2023-02-13			RLD application not on openFDA
+NDA020438	2024-10-04			RLD application not on openFDA
+NDA020593	2020-05-19			RLD application not on openFDA
+NDA020616	2021-03-04			RLD application not on openFDA
+NDA020631	2023-12-15			RLD application not on openFDA
+NDA020634	2020-06-22			RLD application not on openFDA
+NDA020636	2022-06-10			RLD application not on openFDA
+NDA020683	2024-07-16			RLD application not on openFDA
+NDA020776	2024-11-21			RLD application not on openFDA
+NDA020829	2021-02-22	MONTELUKAST SODIUM	ORAL	excluded drug (PREREG 1b)
+NDA020830	2021-02-22	MONTELUKAST SODIUM	ORAL	excluded drug (PREREG 1b)
+NDA020933	2024-07-22			RLD application not on openFDA
+NDA020938	2024-11-21			RLD application not on openFDA
+NDA020977	2020-11-24			RLD application not on openFDA
+NDA021003	2021-12-22			RLD application not on openFDA
+NDA021004	2021-12-22			RLD application not on openFDA
+NDA021005	2024-11-21			RLD application not on openFDA
+NDA021065	2023-05-18			RLD application not on openFDA
+NDA021123	2023-02-13			RLD application not on openFDA
+NDA021205	2021-02-17			RLD application not on openFDA
+NDA021299	2023-08-18			RLD application not on openFDA
+NDA021371	2024-09-10			RLD application not on openFDA
+NDA021409	2021-02-22	MONTELUKAST SODIUM	ORAL	excluded drug (PREREG 1b)
+NDA021473	2020-05-08			RLD application not on openFDA
+NDA021475	2025-01-10			RLD application not on openFDA
+NDA021544	2023-01-27			RLD openFDA record lacks generic_name/route
+NDA021590	2020-04-14			RLD application not on openFDA
+NDA021610	2023-12-15			RLD application not on openFDA
+NDA021652	2021-12-10			RLD application not on openFDA
+NDA021775	2020-11-17			RLD application not on openFDA
+NDA021956	2022-01-14			RLD application not on openFDA
+NDA022066	2025-03-05			RLD application not on openFDA
+NDA022160	2024-10-31			RLD application not on openFDA
+NDA022205	2021-11-01			RLD application not on openFDA
+NDA022262	2023-01-27			RLD openFDA record lacks generic_name/route
+NDA022266	2021-03-04			RLD application not on openFDA
+NDA022511	2024-11-21			RLD application not on openFDA
+NDA022519	2024-11-21			RLD application not on openFDA
+NDA022569	2021-03-04			RLD application not on openFDA
+NDA050095	2023-01-17			RLD application not on openFDA
+NDA201023	2023-07-07			RLD openFDA record lacks generic_name/route
+NDA201152	2024-07-22			RLD application not on openFDA
+NDA202133	2023-08-18			RLD application not on openFDA
+NDA202788	2021-03-04			RLD application not on openFDA
+NDA202880	2021-03-04			RLD application not on openFDA
+NDA204592	2024-11-21			RLD application not on openFDA
+NDA204623	2024-11-21			RLD application not on openFDA
+NDA204630	2024-01-08			RLD application not on openFDA
+NDA204768	2021-04-28			RLD application not on openFDA
+NDA205934	2023-07-05			RLD application not on openFDA
+NDA207949	2024-10-10			RLD application not on openFDA
+NDA207999	2021-05-26			RLD application not on openFDA
+NDA209210	2025-05-28			RLD application not on openFDA
+NDA209566	2023-01-13			RLD application not on openFDA
+NDA209905	2023-10-13			RLD application not on openFDA
+NDA213426	2024-11-21			RLD application not on openFDA
+BLA125427	2022-02-02	ADO-TRASTUZUMAB EMTANSINE	INTRAVENOUS	no current ANDA SPL same generic_name+route
+BLA103979	2024-07-10	AGALSIDASE BETA	INTRAVENOUS	no current ANDA SPL same generic_name+route
+BLA103948	2024-02-08	ALEMTUZUMAB	INTRAVENOUS	no current ANDA SPL same generic_name+route
+BLA125291	2024-12-30	ALGLUCOSIDASE ALFA	INTRAVENOUS	no current ANDA SPL same generic_name+route
+NDA217686	2025-04-02	APROCITENTAN	ORAL	no current ANDA SPL same generic_name+route
+BLA125513	2024-07-10	ASFOTASE ALFA	SUBCUTANEOUS	no current ANDA SPL same generic_name+route
+NDA208653	2023-12-15	BENZHYDROCODONE AND ACETAMINOPHEN	ORAL	no current ANDA SPL same generic_name+route
+BLA125085	2022-09-18	BEVACIZUMAB	INTRAVENOUS	no current ANDA SPL same generic_name+route
+NDA016964	2020-08-21	BUPIVACINE HYDROCHLORIDE	EPIDURAL|INTRACAUDAL|PERINEURAL	no current ANDA SPL same generic_name+route
+NDA202714	2025-05-22	CARFILZOMIB	INTRAVENOUS	no current ANDA SPL same generic_name+route
+BLA125084	2021-09-24	CETUXIMAB	INTRAVENOUS	no current ANDA SPL same generic_name+route
+NDA022247	2024-03-04	CONJUGATED ESTROGENS/BAZEDOXIFENE	ORAL	no current ANDA SPL same generic_name+route
+NDA208082	2024-11-26	DEUTETRABENAZINE	ORAL	no current ANDA SPL same generic_name+route
+NDA211635	2025-04-15	DIAZEPAM	NASAL	no current ANDA SPL same generic_name+route
+NDA021234	2024-11-21	DICLOFENAC EPOLAMINE	TOPICAL	no current ANDA SPL same generic_name+route
+NDA021234	2024-11-21	DICLOFENAC EPOLAMINE 1.3% PATCH	TOPICAL	no current ANDA SPL same generic_name+route
+BLA125516	2020-09-29	DINUTUXIMAB	INTRAVENOUS	no current ANDA SPL same generic_name+route
+NDA021355	2024-02-15	DROSPIRENONE AND ESTRADIOL	ORAL	no current ANDA SPL same generic_name+route
+NDA211155	2024-07-26	DUVELISIB	ORAL	no current ANDA SPL same generic_name+route
+BLA125166	2025-02-28	ECULIZUMAB	INTRAVENOUS	no current ANDA SPL same generic_name+route
+NDA208261	2021-12-09	ELBASVIR AND GRAZOPREVIR	ORAL	no current ANDA SPL same generic_name+route
+NDA208215	2025-06-20	EMTRICITABINE AND TENOFOVIR ALAFENAMIDE	ORAL	no current ANDA SPL same generic_name+route
+BLA125545	2024-06-04	EPOETIN ALFA-EPBX	INTRAVENOUS|SUBCUTANEOUS	no current ANDA SPL same generic_name+route
+NDA216578	2024-12-16	FEZOLINETANT	ORAL	no current ANDA SPL same generic_name+route
+NDA021357	2025-03-05	GADOBENATE DIMEGLUMINE	INTRAVENOUS	no current ANDA SPL same generic_name+route
+NDA021358	2025-03-05	GADOBENATE DIMEGLUMINE	INTRAVENOUS	no current ANDA SPL same generic_name+route
+NDA020123	2025-03-05	GADODIAMIDE	INTRAVENOUS	no current ANDA SPL same generic_name+route
+BLA125117	2024-09-12	GALSULFASE	INTRAVENOUS	no current ANDA SPL same generic_name+route
+NDA211349	2022-01-12	GILTERITINIB	ORAL	no current ANDA SPL same generic_name+route
+NDA022348	2024-11-21	IBUPROFEN	INTRAVENOUS	no current ANDA SPL same generic_name+route
+NDA205858	2022-02-18	IDELALISIB	ORAL	no current ANDA SPL same generic_name+route
+NDA019710	2023-04-25	IOVERSOL	INTRA-ARTERIAL|INTRAVENOUS	no current ANDA SPL same generic_name+route
+NDA020923	2023-04-25	IOVERSOL	INTRA-ARTERIAL|INTRAVENOUS	no current ANDA SPL same generic_name+route
+NDA022382	2024-11-21	KETOROLAC TROMETHAMINE	NASAL	no current ANDA SPL same generic_name+route
+BLA125058	2023-12-14	LARONIDASE	INTRAVENOUS	no current ANDA SPL same generic_name+route
+NDA205834	2024-12-19	LEDIPASVIR AND SOFOSBUVIR	ORAL	no current ANDA SPL same generic_name+route
+NDA204168	2024-04-19	LEVOMILNACIPRAN HYDROCHLORIDE	ORAL	no current ANDA SPL same generic_name+route
+NDA022549	2021-10-27	LOXAPINE	RESPIRATORY (INHALATION)	no current ANDA SPL same generic_name+route
+NDA218490	2025-04-02	MACITENTAN AND TADALAFIL	ORAL	no current ANDA SPL same generic_name+route
+NDA211321	2023-01-13	MIDAZOLAM	NASAL	no current ANDA SPL same generic_name+route
+NDA016885	2024-10-28	MITOTANE	ORAL	no current ANDA SPL same generic_name+route
+BLA125104	2025-03-18	NATALIZUMAB	INTRAVENOUS	no current ANDA SPL same generic_name+route
+BLA761261	2023-12-05	OLIPUDASE ALFA-RPCP	INTRAVENOUS	no current ANDA SPL same generic_name+route
+NDA203505	2025-02-07	OSPEMIFENE	ORAL	no current ANDA SPL same generic_name+route
+NDA207946	2025-01-23	PALIPERIDONE PALMITATE	INTRAMUSCULAR	no current ANDA SPL same generic_name+route
+BLA103964	2023-12-11	PEGINTERFERON ALFA-2A	SUBCUTANEOUS	no current ANDA SPL same generic_name+route
+BLA125293	2022-07-07	PEGLOTICASE	INTRAVENOUS	no current ANDA SPL same generic_name+route
+NDA211810	2025-01-03	PEXIDARTINIB HYDROCHLORIDE	ORAL	no current ANDA SPL same generic_name+route
+NDA018708	2023-01-13	QUAZEPAM	ORAL	no current ANDA SPL same generic_name+route
+BLA761108	2024-09-19	RAVULIZUMAB	INTRAVENOUS	no current ANDA SPL same generic_name+route
+BLA125349	2021-06-02	RAXIBACUMAB	INTRAVENOUS	no current ANDA SPL same generic_name+route
+BLA103705	2021-12-02	RITUXIMAB	INTRAVENOUS	no current ANDA SPL same generic_name+route
+NDA019414	2024-12-23	RUBIDIUM CHLORIDE RB-82	INTRAVENOUS	no current ANDA SPL same generic_name+route
+BLA125561	2024-07-10	SEBELIPASE ALFA	INTRAVENOUS	no current ANDA SPL same generic_name+route
+NDA204671	2024-12-23	SOFOSBUVIR	ORAL	no current ANDA SPL same generic_name+route
+NDA021926	2024-11-21	SUMATRIPTAN SUCCINATE AND NAPROXEN SODIUM	ORAL	no current ANDA SPL same generic_name+route
+NDA022110	2020-07-07	TELAVANCIN HYDROCHLORIDE	INTRAVENOUS	no current ANDA SPL same generic_name+route
+NDA209241	2025-02-04	VALBENAZINE	ORAL	no current ANDA SPL same generic_name+route
+NDA211962	2025-06-27	VANCOMYCIN	INTRAVENOUS	no current ANDA SPL same generic_name+route
+BLA022575	2024-07-10	VELAGLUCERASE ALFA	INTRAVENOUS	no current ANDA SPL same generic_name+route
+NDA208341	2022-04-27	VELPATASVIR AND SOFOSBUVIR	ORAL	no current ANDA SPL same generic_name+route
+NDA204447	2023-08-23	VORTIOXETINE	ORAL	no current ANDA SPL same generic_name+route
+BLA125418	2023-12-13	ZIV-AFLIBERCEPT	INTRAVENOUS	no current ANDA SPL same generic_name+route
