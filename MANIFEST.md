@@ -1,7 +1,7 @@
-# Manifest — generic-boxed-warning-lag (local release candidate)
+# Manifest — generic-boxed-warning-lag
 
 Package root: this directory.
-Intended public home (not pushed from this copy):
+Public repository:
 https://github.com/zacharymarvin12-cmyk/generic-boxed-warning-lag
 
 Author and copyright: Zachary Marvin, 2026.

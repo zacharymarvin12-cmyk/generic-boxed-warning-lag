@@ -2,7 +2,7 @@
 
 Working paper, 7 December 2026 (America/New_York).
 
-This package is a **local release candidate**. Copyright and authorship: Zachary Marvin. The intended public home is [https://github.com/zacharymarvin12-cmyk/generic-boxed-warning-lag](https://github.com/zacharymarvin12-cmyk/generic-boxed-warning-lag). That repository is empty; this copy has **not** been pushed and nothing has been posted from this machine.
+Public release. Copyright and authorship: Zachary Marvin. The public repository is [https://github.com/zacharymarvin12-cmyk/generic-boxed-warning-lag](https://github.com/zacharymarvin12-cmyk/generic-boxed-warning-lag).
 
 **This is not medical advice, not regulatory advice, and not a policy recommendation.** The study measures whether generic Structured Product Label text matches the corresponding brand boxed warning after a dated change. It does not study dispensing, prescribing, or patient outcomes, and it does not demonstrate patient harm.
 
