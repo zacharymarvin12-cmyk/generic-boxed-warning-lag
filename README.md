@@ -43,23 +43,24 @@ Registered one-decimal figures after Critic resolution of the blind coding, with
 
 ## How to reproduce
 
-Python 3.10+ with `numpy` and `pytest` is enough for the numbers. No network is required.
+Python 3.10+ with `numpy` and `pytest` is enough for the numbers (tested with CPython 3.13.5, numpy 2.5.5, pytest 9.2.0, which `requirements.txt` pins). The reproduction itself needs no network; installing the two packages does. Install them into a virtual environment: a system-wide `pip install` is refused on current Debian/Ubuntu (PEP 668, `externally-managed-environment`).
 
 ```bash
 # From the repository root.
-python3 -m pip install -r requirements.txt
-./scripts/reproduce.sh
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+./scripts/reproduce.sh      # uses .venv/bin/python when .venv exists
 ```
 
 That command runs the unit tests, replays `analyze_d1b.py` against the shipped tables (first-coder 42/246, matching `result_d1b.json`), replays `blind_f1/critic_resolution/resolve_f1_d1p.py` (resolved 43/246; labeler LB 12.3%; event LB 9.4%; benzo-collapsed 8.1%; kappa 0.665), and runs `paper/check_numbers.py` (every numeric token in `PAPER.md` mapped, 0 misses). Equivalent explicit commands:
 
 ```bash
-python3 -m pytest -q d1_generic_bw/tests _lib/test_icc.py _lib/test_stats.py
-python3 scripts/reproduce.py
-cd paper && python3 check_numbers.py
+.venv/bin/python -m pytest -q d1_generic_bw/tests _lib/test_icc.py _lib/test_stats.py
+.venv/bin/python scripts/reproduce.py
+cd paper && ../.venv/bin/python check_numbers.py
 ```
 
-To rebuild the PDF (optional; needs pandoc 3.14, tectonic 0.17, and the DejaVu fonts):
+To rebuild the PDF (optional; needs pandoc 3.14, tectonic 0.17, and the DejaVu fonts). pandoc 3.14 is not in most distributions: download the `pandoc-3.14-linux-amd64.tar.gz` release from https://github.com/jgm/pandoc/releases/tag/3.14 (sha256 `c5f4720cdefb3f7bdc5d07202ef579feef0d1370773c873804dd8fdaa8c4f1b8`), unpack it and put `pandoc-3.14/bin` on `PATH`; tectonic 0.17.0 must also be on `PATH` (its first run downloads TeX support files). With those tools the PDF rebuilds byte for byte (sha256 `219059d475f1f78d126d427838da22bc44cf302bd785f6dbe9b8e6b863e823e0`). Without pandoc, `build.sh` stops with an error message. `D1_OFFLINE_KIT=/path` can point at a local offline kit; there is no implicit default location.
 
 ```bash
 cd paper && ./build.sh
@@ -67,11 +68,13 @@ cd paper && ./build.sh
 # same sources are byte-identical.
 ```
 
-To download the original FDA/NLM HTTP bodies and verify checksums (optional; needs a network; about 219 MB):
+To download the original FDA/NLM HTTP bodies and verify checksums (optional; needs a network; about 219 MB; about 25 minutes at the polite 2 s per request):
 
 ```bash
 python3 scripts/fetch_raw.py
 ```
+
+**Expect drift after the snapshot date (7 December 2026).** These are live API responses. Many bodies embed a per-day stamp (DailyMed `metadata.db_published_date`, openFDA `meta.last_updated`), so their sha256 stops matching even when nothing else changed; other bodies change for real as FDA updates labels. On 9 December 2026, two days after the snapshot, 320 of 587 matched and 266 differed: 201 differed only by that stamp, and 65 differed in ways the stamp does not explain (openFDA NDC, label and drug-label queries, and two Safety Labeling Change pages; most likely real upstream updates). The script reports the two kinds separately, printing `MISMATCH-STAMP` or `MISMATCH-CONTENT` for each file as it goes, retries network errors (URL, timeout, SSL, HTTP 429/5xx) and continues after a file that still fails. Exit code 0 means every checksum matched, 3 means only stamp drift, 1 means content drift or missing/unfetchable files. The published numbers do not depend on this download: they reproduce offline from the shipped derived tables.
 
 A few analysis scripts in this package differ from the frozen laboratory copies only by relative-path rewrites, so the package runs outside the original directory layout. `decide.py` and the derived data files are byte-identical. See `scripts/PATH_REWRITES.md`.
 

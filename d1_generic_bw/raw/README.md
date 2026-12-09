@@ -15,8 +15,11 @@ To fetch the bodies into this directory and verify checksums:
     python3 scripts/fetch_raw.py
 
 from the repository root. The script is polite (>= 2 s between requests),
-read-only, and exits non-zero on a checksum mismatch or an unexpected
-HTTP error. It needs a network; the headline-number reproduction in
+read-only, retries network errors, and exits non-zero on a checksum
+mismatch or an unexpected HTTP error. Live bodies embed a per-day stamp
+and drift after the 2026-12-07 snapshot: stamp-only drift (exit 3) is
+reported separately from content drift (exit 1); see the repository
+README, "How to reproduce". It needs a network; the headline-number reproduction in
 `scripts/reproduce.sh` does **not**.
 
 These files are U.S. government works (public domain in the United

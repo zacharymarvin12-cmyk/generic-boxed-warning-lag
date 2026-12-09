@@ -9,11 +9,9 @@ cd "$(dirname "$0")"
 export SOURCE_DATE_EPOCH=1796662800
 export FORCE_SOURCE_DATE=1
 
-# Prefer tools on PATH. Fall back to a local lab offline kit if present (not shipped).
+# Prefer tools on PATH. Optionally, set D1_OFFLINE_KIT=/path to a local offline kit (not shipped) holding
+# pandoc/pandoc-3.14/bin/pandoc, tectonic-0.17.0/tectonic and tectonic_cache/. There is no implicit default location.
 KIT="${D1_OFFLINE_KIT:-}"
-if [ -z "$KIT" ] && [ -d /workspace/lab/tools/offline ]; then
-  KIT=/workspace/lab/tools/offline
-fi
 if [ -z "${TECTONIC_CACHE_DIR:-}" ] && [ -n "${KIT}" ] && [ -d "$KIT/tectonic_cache" ]; then
   export TECTONIC_CACHE_DIR="$KIT/tectonic_cache"
 fi
@@ -23,7 +21,7 @@ if command -v pandoc >/dev/null 2>&1; then
 elif [ -n "${KIT}" ] && [ -x "$KIT/pandoc/pandoc-3.14/bin/pandoc" ]; then
   PANDOC="$KIT/pandoc/pandoc-3.14/bin/pandoc"
 else
-  echo "build.sh: pandoc not found on PATH (need pandoc 3.14)." >&2
+  echo "build.sh: pandoc not found on PATH (need pandoc 3.14: https://github.com/jgm/pandoc/releases/tag/3.14 ; linux-amd64 tarball, put pandoc-3.14/bin on PATH)." >&2
   exit 1
 fi
 if command -v tectonic >/dev/null 2>&1; then

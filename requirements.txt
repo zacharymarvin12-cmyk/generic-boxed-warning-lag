@@ -1,4 +1,5 @@
-# Minimal Python dependencies for offline reproduction of the headline numbers
-# and unit tests. Tested with CPython 3.13 and numpy 2.x.
-numpy
-pytest
+# Python dependencies for offline reproduction of the headline numbers and unit tests.
+# Pinned to the versions that passed the fresh-clone check on 2026-12-09 (CPython 3.13.5, Linux x86_64).
+# Install into a virtual environment: python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+numpy==2.5.5
+pytest==9.2.0
